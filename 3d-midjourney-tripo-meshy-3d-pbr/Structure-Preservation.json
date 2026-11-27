@@ -1,0 +1,37 @@
+{
+  "passed": true,
+  "scope": "Existing spatial hierarchy, transforms and triangle positions/normals; surface maps intentionally upgraded",
+  "preserved_groups": [
+    "01_Shell",
+    "02_Sliding_Doors",
+    "03_Glazing",
+    "04_Neon_Sign",
+    "07 Ceiling Lights",
+    "08 Store Shelves",
+    "09 Grocery",
+    "10 Chest Freezer",
+    "11 Checkout",
+    "12 Oden Warmer",
+    "13 Cozy Details",
+    "14 Vending Machine",
+    "16_Palms",
+    "20_Ocean_Static",
+    "25_Diorama_Base",
+    "21_Island_Architecture",
+    "22_Interior_Lighting",
+    "26_Hawaiian_Beverage_Shop",
+    "29_Hanging_Open_Sign"
+  ],
+  "changed_spatial_groups": [],
+  "allowed_changes": [
+    "18_Boardwalk raised platform and two side stairs",
+    "19_Beach_Details smaller original meadow tufts",
+    "27_Beach_Expansion sand apron matched to existing terrain planes",
+    "27_Marine_Life dispersed fish and added perimeter juveniles",
+    "30_Grass_Clumps shorter blended meadow",
+    "31_Store_Substructure new open timber foundation",
+    "Store, furnishings and lights translated together +0.32m",
+    "Original floor slab thinned to .10m with unchanged top face and footprint"
+  ],
+  "comparison": "Previous surface-detail scene against current layered terrain and raised lanai; store elevation normalised"
+}

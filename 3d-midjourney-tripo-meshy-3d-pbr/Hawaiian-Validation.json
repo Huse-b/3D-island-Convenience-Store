@@ -1,0 +1,1147 @@
+{
+  "preserved_environment": {
+    "scope": "Palms preserved; circular shoreline and beach fixture placement intentionally updated",
+    "groups": [
+      "16_Palms"
+    ],
+    "missing": [],
+    "changed": [],
+    "intentional_spatial_updates": [
+      "15_Tropical_Island",
+      "23_Beach_Lounge",
+      "24_Surf_Equipment"
+    ],
+    "before_hashes": {
+      "16_Palms": "d7982c76874debb8b551273681d91a1105ea0c007684e59a4bdf2598d2b429fa"
+    },
+    "after_hashes": {
+      "16_Palms": "d7982c76874debb8b551273681d91a1105ea0c007684e59a4bdf2598d2b429fa"
+    },
+    "passed": true
+  },
+  "lanai_and_catalog": {
+    "active_mesh_count": 1637,
+    "active_legacy_meshes": [],
+    "shell_meshes": [
+      "01_Shell/Floor_Platform",
+      "01_Shell/Interior_Tile",
+      "01_Shell/Walls/Back"
+    ],
+    "half_open": {
+      "detached_original_roof_children": 7,
+      "architectural_primitives_restyled": 31,
+      "material_variants_added": 5,
+      "interactive_store_coordinates_preserved": true,
+      "removed_enclosure_groups": [
+        "02_Sliding_Doors",
+        "03_Glazing",
+        "04_Neon_Sign"
+      ],
+      "old_side_walls_and_front_fascia_removed": true,
+      "front_open_ratio": 0.95,
+      "half_open_lanai": true
+    },
+    "categories": {
+      "店铺设施": 5,
+      "酒类": 33,
+      "清凉饮料": 16,
+      "现调鸡尾酒": 5,
+      "吧台设备": 3
+    },
+    "drink_and_alcohol_products": 54,
+    "catalog_items": 62,
+    "metadata_nodes": 62,
+    "label_textures": 23,
+    "vending_slots": 15,
+    "fridge_door_fit": {
+      "shelf_to_glass_gap_m": 0.003,
+      "glass_inside_frame": true,
+      "handle_to_glass_gap_m": 0.001
+    },
+    "passed": true
+  },
+  "beach_fauna": {
+    "sand_width_m": 3.85,
+    "shells": 34,
+    "crabs": 7,
+    "all_centers_on_dry_beach": true,
+    "passed": true
+  },
+  "geometry_and_marine_life": {
+    "geometry": {
+      "active_nodes": 2144,
+      "active_meshes": 1637,
+      "active_triangles": 182236,
+      "all_accessors_finite": true,
+      "all_indices_valid": true,
+      "normals_unit_length": true,
+      "nondegenerate_triangles": true,
+      "removed_scene_groups": [
+        "05_Pavement",
+        "06_Streetlight"
+      ],
+      "removed_glass_water_trails": true
+    },
+    "fish_count": 52,
+    "schools": 8,
+    "animation": {
+      "name": "Island reef fish / 18 second swimming loop",
+      "duration_seconds": 18.0,
+      "channels": 156,
+      "samplers": 156,
+      "tail_rotation_tracks": 52,
+      "loop_inputs": [
+        7931
+      ],
+      "loop_checks": [
+        {
+          "node": 2010,
+          "path": "translation",
+          "keyframes": 361
+        },
+        {
+          "node": 2010,
+          "path": "rotation",
+          "keyframes": 361
+        },
+        {
+          "node": 2020,
+          "path": "rotation",
+          "keyframes": 361
+        },
+        {
+          "node": 2022,
+          "path": "translation",
+          "keyframes": 361
+        },
+        {
+          "node": 2022,
+          "path": "rotation",
+          "keyframes": 361
+        },
+        {
+          "node": 2035,
+          "path": "rotation",
+          "keyframes": 361
+        },
+        {
+          "node": 2037,
+          "path": "translation",
+          "keyframes": 361
+        },
+        {
+          "node": 2037,
+          "path": "rotation",
+          "keyframes": 361
+        },
+        {
+          "node": 2049,
+          "path": "rotation",
+          "keyframes": 361
+        },
+        {
+          "node": 2051,
+          "path": "translation",
+          "keyframes": 361
+        },
+        {
+          "node": 2051,
+          "path": "rotation",
+          "keyframes": 361
+        },
+        {
+          "node": 2061,
+          "path": "rotation",
+          "keyframes": 361
+        },
+        {
+          "node": 2063,
+          "path": "translation",
+          "keyframes": 361
+        },
+        {
+          "node": 2063,
+          "path": "rotation",
+          "keyframes": 361
+        },
+        {
+          "node": 2076,
+          "path": "rotation",
+          "keyframes": 361
+        },
+        {
+          "node": 2078,
+          "path": "translation",
+          "keyframes": 361
+        },
+        {
+          "node": 2078,
+          "path": "rotation",
+          "keyframes": 361
+        },
+        {
+          "node": 2090,
+          "path": "rotation",
+          "keyframes": 361
+        },
+        {
+          "node": 2092,
+          "path": "translation",
+          "keyframes": 361
+        },
+        {
+          "node": 2092,
+          "path": "rotation",
+          "keyframes": 361
+        },
+        {
+          "node": 2102,
+          "path": "rotation",
+          "keyframes": 361
+        },
+        {
+          "node": 2104,
+          "path": "translation",
+          "keyframes": 361
+        },
+        {
+          "node": 2104,
+          "path": "rotation",
+          "keyframes": 361
+        },
+        {
+          "node": 2114,
+          "path": "rotation",
+          "keyframes": 361
+        },
+        {
+          "node": 2116,
+          "path": "translation",
+          "keyframes": 361
+        },
+        {
+          "node": 2116,
+          "path": "rotation",
+          "keyframes": 361
+        },
+        {
+          "node": 2128,
+          "path": "rotation",
+          "keyframes": 361
+        },
+        {
+          "node": 2130,
+          "path": "translation",
+          "keyframes": 361
+        },
+        {
+          "node": 2130,
+          "path": "rotation",
+          "keyframes": 361
+        },
+        {
+          "node": 2143,
+          "path": "rotation",
+          "keyframes": 361
+        },
+        {
+          "node": 2145,
+          "path": "translation",
+          "keyframes": 361
+        },
+        {
+          "node": 2145,
+          "path": "rotation",
+          "keyframes": 361
+        },
+        {
+          "node": 2155,
+          "path": "rotation",
+          "keyframes": 361
+        },
+        {
+          "node": 2157,
+          "path": "translation",
+          "keyframes": 361
+        },
+        {
+          "node": 2157,
+          "path": "rotation",
+          "keyframes": 361
+        },
+        {
+          "node": 2167,
+          "path": "rotation",
+          "keyframes": 361
+        },
+        {
+          "node": 2169,
+          "path": "translation",
+          "keyframes": 361
+        },
+        {
+          "node": 2169,
+          "path": "rotation",
+          "keyframes": 361
+        },
+        {
+          "node": 2181,
+          "path": "rotation",
+          "keyframes": 361
+        },
+        {
+          "node": 2183,
+          "path": "translation",
+          "keyframes": 361
+        },
+        {
+          "node": 2183,
+          "path": "rotation",
+          "keyframes": 361
+        },
+        {
+          "node": 2196,
+          "path": "rotation",
+          "keyframes": 361
+        },
+        {
+          "node": 2198,
+          "path": "translation",
+          "keyframes": 361
+        },
+        {
+          "node": 2198,
+          "path": "rotation",
+          "keyframes": 361
+        },
+        {
+          "node": 2208,
+          "path": "rotation",
+          "keyframes": 361
+        },
+        {
+          "node": 2210,
+          "path": "translation",
+          "keyframes": 361
+        },
+        {
+          "node": 2210,
+          "path": "rotation",
+          "keyframes": 361
+        },
+        {
+          "node": 2222,
+          "path": "rotation",
+          "keyframes": 361
+        },
+        {
+          "node": 2224,
+          "path": "translation",
+          "keyframes": 361
+        },
+        {
+          "node": 2224,
+          "path": "rotation",
+          "keyframes": 361
+        },
+        {
+          "node": 2237,
+          "path": "rotation",
+          "keyframes": 361
+        },
+        {
+          "node": 2239,
+          "path": "translation",
+          "keyframes": 361
+        },
+        {
+          "node": 2239,
+          "path": "rotation",
+          "keyframes": 361
+        },
+        {
+          "node": 2249,
+          "path": "rotation",
+          "keyframes": 361
+        },
+        {
+          "node": 2251,
+          "path": "translation",
+          "keyframes": 361
+        },
+        {
+          "node": 2251,
+          "path": "rotation",
+          "keyframes": 361
+        },
+        {
+          "node": 2263,
+          "path": "rotation",
+          "keyframes": 361
+        },
+        {
+          "node": 2265,
+          "path": "translation",
+          "keyframes": 361
+        },
+        {
+          "node": 2265,
+          "path": "rotation",
+          "keyframes": 361
+        },
+        {
+          "node": 2278,
+          "path": "rotation",
+          "keyframes": 361
+        },
+        {
+          "node": 2280,
+          "path": "translation",
+          "keyframes": 361
+        },
+        {
+          "node": 2280,
+          "path": "rotation",
+          "keyframes": 361
+        },
+        {
+          "node": 2290,
+          "path": "rotation",
+          "keyframes": 361
+        },
+        {
+          "node": 2292,
+          "path": "translation",
+          "keyframes": 361
+        },
+        {
+          "node": 2292,
+          "path": "rotation",
+          "keyframes": 361
+        },
+        {
+          "node": 2304,
+          "path": "rotation",
+          "keyframes": 361
+        },
+        {
+          "node": 2306,
+          "path": "translation",
+          "keyframes": 361
+        },
+        {
+          "node": 2306,
+          "path": "rotation",
+          "keyframes": 361
+        },
+        {
+          "node": 2319,
+          "path": "rotation",
+          "keyframes": 361
+        },
+        {
+          "node": 2321,
+          "path": "translation",
+          "keyframes": 361
+        },
+        {
+          "node": 2321,
+          "path": "rotation",
+          "keyframes": 361
+        },
+        {
+          "node": 2331,
+          "path": "rotation",
+          "keyframes": 361
+        },
+        {
+          "node": 2333,
+          "path": "translation",
+          "keyframes": 361
+        },
+        {
+          "node": 2333,
+          "path": "rotation",
+          "keyframes": 361
+        },
+        {
+          "node": 2341,
+          "path": "rotation",
+          "keyframes": 361
+        },
+        {
+          "node": 2343,
+          "path": "translation",
+          "keyframes": 361
+        },
+        {
+          "node": 2343,
+          "path": "rotation",
+          "keyframes": 361
+        },
+        {
+          "node": 2351,
+          "path": "rotation",
+          "keyframes": 361
+        },
+        {
+          "node": 2353,
+          "path": "translation",
+          "keyframes": 361
+        },
+        {
+          "node": 2353,
+          "path": "rotation",
+          "keyframes": 361
+        },
+        {
+          "node": 2361,
+          "path": "rotation",
+          "keyframes": 361
+        },
+        {
+          "node": 2363,
+          "path": "translation",
+          "keyframes": 361
+        },
+        {
+          "node": 2363,
+          "path": "rotation",
+          "keyframes": 361
+        },
+        {
+          "node": 2371,
+          "path": "rotation",
+          "keyframes": 361
+        },
+        {
+          "node": 2373,
+          "path": "translation",
+          "keyframes": 361
+        },
+        {
+          "node": 2373,
+          "path": "rotation",
+          "keyframes": 361
+        },
+        {
+          "node": 2383,
+          "path": "rotation",
+          "keyframes": 361
+        },
+        {
+          "node": 2385,
+          "path": "translation",
+          "keyframes": 361
+        },
+        {
+          "node": 2385,
+          "path": "rotation",
+          "keyframes": 361
+        },
+        {
+          "node": 2395,
+          "path": "rotation",
+          "keyframes": 361
+        },
+        {
+          "node": 2397,
+          "path": "translation",
+          "keyframes": 361
+        },
+        {
+          "node": 2397,
+          "path": "rotation",
+          "keyframes": 361
+        },
+        {
+          "node": 2410,
+          "path": "rotation",
+          "keyframes": 361
+        },
+        {
+          "node": 2412,
+          "path": "translation",
+          "keyframes": 361
+        },
+        {
+          "node": 2412,
+          "path": "rotation",
+          "keyframes": 361
+        },
+        {
+          "node": 2424,
+          "path": "rotation",
+          "keyframes": 361
+        },
+        {
+          "node": 2426,
+          "path": "translation",
+          "keyframes": 361
+        },
+        {
+          "node": 2426,
+          "path": "rotation",
+          "keyframes": 361
+        },
+        {
+          "node": 2438,
+          "path": "rotation",
+          "keyframes": 361
+        },
+        {
+          "node": 2440,
+          "path": "translation",
+          "keyframes": 361
+        },
+        {
+          "node": 2440,
+          "path": "rotation",
+          "keyframes": 361
+        },
+        {
+          "node": 2448,
+          "path": "rotation",
+          "keyframes": 361
+        },
+        {
+          "node": 2450,
+          "path": "translation",
+          "keyframes": 361
+        },
+        {
+          "node": 2450,
+          "path": "rotation",
+          "keyframes": 361
+        },
+        {
+          "node": 2458,
+          "path": "rotation",
+          "keyframes": 361
+        },
+        {
+          "node": 2460,
+          "path": "translation",
+          "keyframes": 361
+        },
+        {
+          "node": 2460,
+          "path": "rotation",
+          "keyframes": 361
+        },
+        {
+          "node": 2470,
+          "path": "rotation",
+          "keyframes": 361
+        },
+        {
+          "node": 2472,
+          "path": "translation",
+          "keyframes": 361
+        },
+        {
+          "node": 2472,
+          "path": "rotation",
+          "keyframes": 361
+        },
+        {
+          "node": 2482,
+          "path": "rotation",
+          "keyframes": 361
+        },
+        {
+          "node": 2484,
+          "path": "translation",
+          "keyframes": 361
+        },
+        {
+          "node": 2484,
+          "path": "rotation",
+          "keyframes": 361
+        },
+        {
+          "node": 2497,
+          "path": "rotation",
+          "keyframes": 361
+        },
+        {
+          "node": 2499,
+          "path": "translation",
+          "keyframes": 361
+        },
+        {
+          "node": 2499,
+          "path": "rotation",
+          "keyframes": 361
+        },
+        {
+          "node": 2511,
+          "path": "rotation",
+          "keyframes": 361
+        },
+        {
+          "node": 2513,
+          "path": "translation",
+          "keyframes": 361
+        },
+        {
+          "node": 2513,
+          "path": "rotation",
+          "keyframes": 361
+        },
+        {
+          "node": 2525,
+          "path": "rotation",
+          "keyframes": 361
+        },
+        {
+          "node": 2527,
+          "path": "translation",
+          "keyframes": 361
+        },
+        {
+          "node": 2527,
+          "path": "rotation",
+          "keyframes": 361
+        },
+        {
+          "node": 2535,
+          "path": "rotation",
+          "keyframes": 361
+        },
+        {
+          "node": 2537,
+          "path": "translation",
+          "keyframes": 361
+        },
+        {
+          "node": 2537,
+          "path": "rotation",
+          "keyframes": 361
+        },
+        {
+          "node": 2545,
+          "path": "rotation",
+          "keyframes": 361
+        },
+        {
+          "node": 2547,
+          "path": "translation",
+          "keyframes": 361
+        },
+        {
+          "node": 2547,
+          "path": "rotation",
+          "keyframes": 361
+        },
+        {
+          "node": 2557,
+          "path": "rotation",
+          "keyframes": 361
+        },
+        {
+          "node": 2559,
+          "path": "translation",
+          "keyframes": 361
+        },
+        {
+          "node": 2559,
+          "path": "rotation",
+          "keyframes": 361
+        },
+        {
+          "node": 2569,
+          "path": "rotation",
+          "keyframes": 361
+        },
+        {
+          "node": 2571,
+          "path": "translation",
+          "keyframes": 361
+        },
+        {
+          "node": 2571,
+          "path": "rotation",
+          "keyframes": 361
+        },
+        {
+          "node": 2584,
+          "path": "rotation",
+          "keyframes": 361
+        },
+        {
+          "node": 2586,
+          "path": "translation",
+          "keyframes": 361
+        },
+        {
+          "node": 2586,
+          "path": "rotation",
+          "keyframes": 361
+        },
+        {
+          "node": 2598,
+          "path": "rotation",
+          "keyframes": 361
+        },
+        {
+          "node": 2600,
+          "path": "translation",
+          "keyframes": 361
+        },
+        {
+          "node": 2600,
+          "path": "rotation",
+          "keyframes": 361
+        },
+        {
+          "node": 2612,
+          "path": "rotation",
+          "keyframes": 361
+        },
+        {
+          "node": 2614,
+          "path": "translation",
+          "keyframes": 361
+        },
+        {
+          "node": 2614,
+          "path": "rotation",
+          "keyframes": 361
+        },
+        {
+          "node": 2627,
+          "path": "rotation",
+          "keyframes": 361
+        },
+        {
+          "node": 2629,
+          "path": "translation",
+          "keyframes": 361
+        },
+        {
+          "node": 2629,
+          "path": "rotation",
+          "keyframes": 361
+        },
+        {
+          "node": 2637,
+          "path": "rotation",
+          "keyframes": 361
+        },
+        {
+          "node": 2639,
+          "path": "translation",
+          "keyframes": 361
+        },
+        {
+          "node": 2639,
+          "path": "rotation",
+          "keyframes": 361
+        },
+        {
+          "node": 2647,
+          "path": "rotation",
+          "keyframes": 361
+        },
+        {
+          "node": 2649,
+          "path": "translation",
+          "keyframes": 361
+        },
+        {
+          "node": 2649,
+          "path": "rotation",
+          "keyframes": 361
+        },
+        {
+          "node": 2659,
+          "path": "rotation",
+          "keyframes": 361
+        },
+        {
+          "node": 2661,
+          "path": "translation",
+          "keyframes": 361
+        },
+        {
+          "node": 2661,
+          "path": "rotation",
+          "keyframes": 361
+        },
+        {
+          "node": 2671,
+          "path": "rotation",
+          "keyframes": 361
+        }
+      ]
+    },
+    "underwater": {
+      "max_path_sdf": -0.7199354171752926,
+      "fish": [
+        {
+          "name": "Yellow butterflyfish 01",
+          "max_surface_y": -1.4079279319834153,
+          "path_sdf_max": -1.8162422180175795
+        },
+        {
+          "name": "Moorish idol 01",
+          "max_surface_y": -1.3244536796165858,
+          "path_sdf_max": -1.961997985839845
+        },
+        {
+          "name": "Clownfish 01",
+          "max_surface_y": -1.1983860713124845,
+          "path_sdf_max": -2.6265544891357435
+        },
+        {
+          "name": "Yellow butterflyfish 02",
+          "max_surface_y": -1.2348943884216141,
+          "path_sdf_max": -0.9742593765258786
+        },
+        {
+          "name": "Moorish idol 02",
+          "max_surface_y": -1.2954754499992935,
+          "path_sdf_max": -1.04804515838623
+        },
+        {
+          "name": "Clownfish 02",
+          "max_surface_y": -1.363950110517602,
+          "path_sdf_max": -0.9530067443847653
+        },
+        {
+          "name": "Yellow butterflyfish 03",
+          "max_surface_y": -1.3268730491066132,
+          "path_sdf_max": -0.9192476272583004
+        },
+        {
+          "name": "Blue tang 01",
+          "max_surface_y": -1.2933080196027487,
+          "path_sdf_max": -0.8817939758300778
+        },
+        {
+          "name": "Parrotfish 01",
+          "max_surface_y": -1.4961150796189517,
+          "path_sdf_max": -1.0053215026855464
+        },
+        {
+          "name": "Sergeant major 01",
+          "max_surface_y": -1.5613839813775277,
+          "path_sdf_max": -1.0783948898315425
+        },
+        {
+          "name": "Blue tang 02",
+          "max_surface_y": -1.4448977322992707,
+          "path_sdf_max": -0.8638515472412106
+        },
+        {
+          "name": "Blue tang 03",
+          "max_surface_y": -1.2004104169388001,
+          "path_sdf_max": -2.6865310668945326
+        },
+        {
+          "name": "Parrotfish 02",
+          "max_surface_y": -1.5049908603067559,
+          "path_sdf_max": -2.045460700988771
+        },
+        {
+          "name": "Sergeant major 02",
+          "max_surface_y": -1.2132439318263455,
+          "path_sdf_max": -2.7744760513305677
+        },
+        {
+          "name": "Blue tang 04",
+          "max_surface_y": -1.4240538524480315,
+          "path_sdf_max": -4.516155242919924
+        },
+        {
+          "name": "Parrotfish 03",
+          "max_surface_y": -1.4130523865424478,
+          "path_sdf_max": -2.8426399230957045
+        },
+        {
+          "name": "Sergeant major 03",
+          "max_surface_y": -1.582069562126445,
+          "path_sdf_max": -1.7359428405761732
+        },
+        {
+          "name": "Blue tang 05",
+          "max_surface_y": -1.481651036900092,
+          "path_sdf_max": -3.729897499084474
+        },
+        {
+          "name": "Parrotfish 04",
+          "max_surface_y": -1.5051752808740944,
+          "path_sdf_max": -1.9700489044189449
+        },
+        {
+          "name": "Sergeant major 04",
+          "max_surface_y": -1.3346137596396694,
+          "path_sdf_max": -2.547775268554687
+        },
+        {
+          "name": "Blue tang 06",
+          "max_surface_y": -1.4412831084838211,
+          "path_sdf_max": -3.604120254516603
+        },
+        {
+          "name": "Parrotfish 05",
+          "max_surface_y": -1.4470773944450324,
+          "path_sdf_max": -2.3047952651977535
+        },
+        {
+          "name": "Sergeant major 05",
+          "max_surface_y": -1.5318938618770463,
+          "path_sdf_max": -4.027191162109375
+        },
+        {
+          "name": "Blue tang 07",
+          "max_surface_y": -1.3547200786124316,
+          "path_sdf_max": -3.4846220016479506
+        },
+        {
+          "name": "Lagoon silverside 01",
+          "max_surface_y": -1.5805936168302086,
+          "path_sdf_max": -1.7975978851318373
+        },
+        {
+          "name": "Blue chromis 01",
+          "max_surface_y": -1.7199489181183405,
+          "path_sdf_max": -2.6587486267089857
+        },
+        {
+          "name": "Lagoon silverside 02",
+          "max_surface_y": -1.6454022499098255,
+          "path_sdf_max": -1.6009855270385738
+        },
+        {
+          "name": "Blue chromis 02",
+          "max_surface_y": -1.478880805302177,
+          "path_sdf_max": -0.7503347396850583
+        },
+        {
+          "name": "Yellow butterflyfish 04",
+          "max_surface_y": -1.6432277273759257,
+          "path_sdf_max": -1.5892772674560542
+        },
+        {
+          "name": "Blue tang 08",
+          "max_surface_y": -1.6315774432382137,
+          "path_sdf_max": -0.7733182907104489
+        },
+        {
+          "name": "Moorish idol 03",
+          "max_surface_y": -1.5846110290507318,
+          "path_sdf_max": -0.7199354171752926
+        },
+        {
+          "name": "Parrotfish 06",
+          "max_surface_y": -1.3882092007617173,
+          "path_sdf_max": -2.025957107543945
+        },
+        {
+          "name": "Clownfish 03",
+          "max_surface_y": -1.1686353450811713,
+          "path_sdf_max": -1.0002069473266597
+        },
+        {
+          "name": "Lagoon silverside 03",
+          "max_surface_y": -1.0730031751816833,
+          "path_sdf_max": -1.8425731658935542
+        },
+        {
+          "name": "Blue chromis 03",
+          "max_surface_y": -1.7724242168021351,
+          "path_sdf_max": -1.8249187469482417
+        },
+        {
+          "name": "Yellow butterflyfish 05",
+          "max_surface_y": -1.608263127699133,
+          "path_sdf_max": -0.8527803421020504
+        },
+        {
+          "name": "Blue tang 09",
+          "max_surface_y": -1.5606865928274327,
+          "path_sdf_max": -1.1559085845947261
+        },
+        {
+          "name": "Moorish idol 04",
+          "max_surface_y": -1.5423328534381635,
+          "path_sdf_max": -1.0181035995483394
+        },
+        {
+          "name": "Parrotfish 07",
+          "max_surface_y": -1.1980574730049856,
+          "path_sdf_max": -1.2590970993041988
+        },
+        {
+          "name": "Clownfish 04",
+          "max_surface_y": -1.3760780772002654,
+          "path_sdf_max": -1.6415081024169917
+        },
+        {
+          "name": "Lagoon silverside 04",
+          "max_surface_y": -1.6784845593915376,
+          "path_sdf_max": -4.889168739318849
+        },
+        {
+          "name": "Blue chromis 04",
+          "max_surface_y": -1.283109002751888,
+          "path_sdf_max": -3.0820264816284193
+        },
+        {
+          "name": "Yellow butterflyfish 06",
+          "max_surface_y": -1.349785952309897,
+          "path_sdf_max": -2.9586038589477535
+        },
+        {
+          "name": "Blue tang 10",
+          "max_surface_y": -1.5689218904330846,
+          "path_sdf_max": -2.689050674438478
+        },
+        {
+          "name": "Moorish idol 05",
+          "max_surface_y": -1.5777063605422503,
+          "path_sdf_max": -3.5670499801635756
+        },
+        {
+          "name": "Parrotfish 08",
+          "max_surface_y": -1.6580037827893748,
+          "path_sdf_max": -4.67570209503174
+        },
+        {
+          "name": "Clownfish 05",
+          "max_surface_y": -1.5416020949520193,
+          "path_sdf_max": -2.793129920959474
+        },
+        {
+          "name": "Sergeant major 06",
+          "max_surface_y": -1.670168245832569,
+          "path_sdf_max": -5.457848548889162
+        },
+        {
+          "name": "Lagoon silverside 05",
+          "max_surface_y": -1.7056751760950646,
+          "path_sdf_max": -3.2265863418579097
+        },
+        {
+          "name": "Blue chromis 05",
+          "max_surface_y": -1.3237139460341023,
+          "path_sdf_max": -4.702806472778322
+        },
+        {
+          "name": "Yellow butterflyfish 07",
+          "max_surface_y": -1.1083101825678823,
+          "path_sdf_max": -2.3429441452026363
+        },
+        {
+          "name": "Blue tang 11",
+          "max_surface_y": -1.7702467822237464,
+          "path_sdf_max": -3.434224128723146
+        }
+      ]
+    },
+    "passed": true
+  },
+  "passed": true
+}

@@ -1,0 +1,1317 @@
+{
+  "title": "ALOHA 24 / Hawaiian open-air drinks and swimming reef fish",
+  "source_store": "C:\\Users\\cds\\Documents\\Codex\\2026-11-25\\new-chat\\outputs\\海岛便利店\\source\\Rain24-Base.glb",
+  "units": "meters",
+  "up_axis": "Y",
+  "store_front": "+Z",
+  "layout": {
+    "store_xz_bounds": [
+      [
+        -4,
+        -6
+      ],
+      [
+        4,
+        0
+      ]
+    ],
+    "island_center_xz": [
+      0,
+      2.0
+    ],
+    "island_shape": "circle",
+    "island_radius_m": 12.65,
+    "island_radii_xz": [
+      12.65,
+      12.65
+    ],
+    "island_scale": 1.1,
+    "nominal_dimensions_xz_m": [
+      25.3,
+      25.3
+    ],
+    "ocean_y": -0.455,
+    "old_circular_park_removed": true,
+    "palms": 8,
+    "ocean_patch": {
+      "shape": "rounded_rectangle",
+      "center_xz": [
+        0,
+        2.0
+      ],
+      "half_extents_xz_m": [
+        15.0,
+        17.0
+      ],
+      "corner_radius_m": 0.65,
+      "bounds_xz_m": [
+        [
+          -15.0,
+          -15.0
+        ],
+        [
+          15.0,
+          19.0
+        ]
+      ],
+      "bottom_y": -0.98,
+      "boundary_segments": 160
+    },
+    "coastline_function": "2 + sqrt(12.65^2 - x^2)",
+    "front_crescent_indentation_filled": true,
+    "front_beach_angle_degrees": 140,
+    "bay_open_to_ocean": false,
+    "bay_beach_width_m": 3.85,
+    "store_on_grass_side": true
+  },
+  "terrain_cover": {
+    "metric": "Projected base-terrain triangle area above sea level, excluding store and timber terrace footprints; old park removed",
+    "exposed_terrain_m2": 431.67,
+    "grass_m2": 270.171,
+    "sand_m2": 161.499,
+    "grass_fraction": 0.6259,
+    "excluded_building_walk_area_m2": 70.995
+  },
+  "terrain_topology": {
+    "dry_terrain_triangles_checked": 12968,
+    "max_circle_shore_overlap_m": -0.00088,
+    "shore_water_samples_connected_to_ocean": true,
+    "sample_spacing_m": 0.5,
+    "removed_old_circular_park": true,
+    "static_ocean_surface_included": true,
+    "finite_ocean_boundary_verified": true,
+    "ocean_surface_triangles": 160,
+    "ocean_boundary_triangles": 320,
+    "ocean_boundary_shape": "rounded_rectangle",
+    "diorama_base_included": true
+  },
+  "environment_triangles": {
+    "15_Tropical_Island": 15940,
+    "18_Boardwalk": 1384,
+    "16_Palms": 32224,
+    "19_Beach_Details": 3396,
+    "20_Ocean_Static": 480,
+    "25_Diorama_Base": 2240,
+    "31_Store_Substructure": 300,
+    "27_Beach_Expansion": 4094,
+    "28_Beach_Fauna": 14856,
+    "21_Island_Architecture": 6806,
+    "22_Interior_Lighting": 288,
+    "23_Beach_Lounge": 8256,
+    "24_Surf_Equipment": 592,
+    "26_Hawaiian_Beverage_Shop": 14438,
+    "27_Marine_Life": 50304,
+    "29_Hanging_Open_Sign": 784,
+    "30_Grass_Clumps": 19390
+  },
+  "checks": {
+    "active_nodes": 2144,
+    "active_meshes": 1637,
+    "active_triangles": 182236,
+    "all_accessors_finite": true,
+    "all_indices_valid": true,
+    "normals_unit_length": true,
+    "nondegenerate_triangles": true,
+    "removed_scene_groups": [
+      "05_Pavement",
+      "06_Streetlight"
+    ],
+    "removed_glass_water_trails": true
+  },
+  "note": "Circular island with complete northern arc and no crescent-shaped indentation. Front 140-degree beach sector is 3.85 m wide; beach furnishings are placed by shoreline offset. Store and lights stay raised over the supported .436 m timber terrace.",
+  "architecture": {
+    "style": "Hawaiian half-open lanai drinks store with palm shingles, teak posts and rattan half walls",
+    "structure": "Front fully open between slim veranda columns; side elevations open above 1.1 m rattan rails; rear wall retained",
+    "front_clear_opening_m": 7.6,
+    "side_half_wall_height_m": 1.1,
+    "entry_clear_zone_xz": [
+      [
+        -1.85,
+        -0.3
+      ],
+      [
+        0.35,
+        0.8
+      ]
+    ],
+    "sign": {
+      "text": "ALOHA",
+      "face_path": "21_Island_Architecture/Aloha sign face",
+      "center_xyz": [
+        0,
+        2.98,
+        0.9
+      ],
+      "face_size_xy_m": [
+        4.86,
+        0.6
+      ],
+      "subtitle_clear_rect_xyz": [
+        [
+          -1.25,
+          2.74,
+          0.921
+        ],
+        [
+          1.25,
+          2.84,
+          0.921
+        ]
+      ]
+    },
+    "roof_group": "Island_Roof",
+    "roof_height_range_m": [
+      3.435,
+      4.97
+    ],
+    "roof_eave_xz_bounds": [
+      [
+        -4.6,
+        -6.55
+      ],
+      [
+        4.6,
+        0.87
+      ]
+    ],
+    "ceiling_y_m": 3.36,
+    "veranda_columns_xz": [
+      [
+        -3.88,
+        0.72
+      ],
+      [
+        3.88,
+        0.72
+      ]
+    ]
+  },
+  "store_finish": {
+    "detached_original_roof_children": 7,
+    "architectural_primitives_restyled": 31,
+    "material_variants_added": 5,
+    "interactive_store_coordinates_preserved": true,
+    "removed_enclosure_groups": [
+      "02_Sliding_Doors",
+      "03_Glazing",
+      "04_Neon_Sign"
+    ],
+    "old_side_walls_and_front_fascia_removed": true,
+    "front_open_ratio": 0.95,
+    "half_open_lanai": true
+  },
+  "interior_lighting": {
+    "design": "Four broad linen ceiling diffusers in teak frames, shaded pendants and low-power task lighting",
+    "temperature": "warm neutral / approx 3000 K",
+    "lights": 20,
+    "point_intensity_sum_cd": 19.6,
+    "ceiling_panel_size_m": [
+      1.58,
+      0.4
+    ],
+    "diffuser_emission_factor": 0.06,
+    "exposure_in_viewer": 0.85
+  },
+  "beach_facilities": {
+    "shade_sets": [
+      {
+        "parasol_center_xz": [
+          -6.2,
+          10.826
+        ],
+        "parasol_radius_m": 1.62,
+        "table_radius_m": 0.39,
+        "chair_centers_xz": [
+          [
+            -7.165,
+            10.238
+          ],
+          [
+            -5.195,
+            11.345
+          ]
+        ],
+        "orientation_radians": 0.5122
+      },
+      {
+        "parasol_center_xz": [
+          6.2,
+          10.826
+        ],
+        "parasol_radius_m": 1.62,
+        "table_radius_m": 0.39,
+        "chair_centers_xz": [
+          [
+            5.195,
+            11.345
+          ],
+          [
+            7.165,
+            10.238
+          ]
+        ],
+        "orientation_radians": -0.5122
+      }
+    ],
+    "parasol_count": 2,
+    "table_count": 2,
+    "beach_chair_count": 4,
+    "surfboard_count": 2,
+    "surfboard_rack_center_xz": [
+      -2.8,
+      12.836
+    ],
+    "chairs_face": "bay / seaward shoreline normal",
+    "furniture_grounding": "Each support samples the current terrain height"
+  },
+  "diorama_base": {
+    "group": "25_Diorama_Base",
+    "shape": "rounded_rectangle",
+    "center_xz": [
+      0,
+      2.0
+    ],
+    "dimensions_xz_m": [
+      30.9,
+      34.9
+    ],
+    "corner_radius_m": 1.1,
+    "frame_width_m": 0.4499999999999993,
+    "top_y": -0.36,
+    "shoulder_y": -0.76,
+    "body_bottom_y": -1.9,
+    "bottom_y": -2.12,
+    "bottom_bevel_inset_m": 0.12,
+    "island_content_unchanged": true
+  },
+  "entry_cleanup": {
+    "entry_umbrellas_removed": 3,
+    "entry_umbrella_stand_removed": true,
+    "removed_nodes": 19
+  },
+  "beach_expansion": {
+    "group": "27_Beach_Expansion",
+    "bay_beach_width_m": 3.85,
+    "expansion_method": "clipped directly from original terrain planes; no independently sampled mesh intersections",
+    "surface_offset_m": 0.004,
+    "source_triangles": 3741,
+    "triangles": 4094
+  },
+  "beach_fauna": {
+    "expanded_bay_beach_m": 3.85,
+    "sand_apron_group": "27_Beach_Expansion",
+    "fauna_group": "28_Beach_Fauna",
+    "shell_count": 34,
+    "open_shell_groups": [
+      8,
+      21,
+      30
+    ],
+    "crab_count": 7,
+    "shell_center_xz": [
+      [
+        2.623,
+        12.176
+      ],
+      [
+        -8.947,
+        9.585
+      ],
+      [
+        -10.009,
+        6.93
+      ],
+      [
+        9.073,
+        9.656
+      ],
+      [
+        -8.951,
+        7.556
+      ],
+      [
+        3.466,
+        11.535
+      ],
+      [
+        9.579,
+        8.395
+      ],
+      [
+        -9.109,
+        7.94
+      ],
+      [
+        -7.695,
+        7.352
+      ],
+      [
+        0.303,
+        13.789
+      ],
+      [
+        0.26,
+        12.659
+      ],
+      [
+        -8.444,
+        7.178
+      ],
+      [
+        8.171,
+        7.855
+      ],
+      [
+        8.517,
+        7.623
+      ],
+      [
+        -9.585,
+        7.649
+      ],
+      [
+        0.906,
+        12.52
+      ],
+      [
+        3.631,
+        12.058
+      ],
+      [
+        -8.504,
+        8.02
+      ],
+      [
+        0.881,
+        12.928
+      ],
+      [
+        10.024,
+        8.276
+      ],
+      [
+        3.03,
+        10.994
+      ],
+      [
+        8.632,
+        9.534
+      ],
+      [
+        -0.332,
+        12.281
+      ],
+      [
+        2.725,
+        11.192
+      ],
+      [
+        -0.473,
+        13.159
+      ],
+      [
+        8.021,
+        7.535
+      ],
+      [
+        -8.807,
+        8.353
+      ],
+      [
+        -9.261,
+        8.388
+      ],
+      [
+        9.083,
+        7.634
+      ],
+      [
+        8.899,
+        7.21
+      ],
+      [
+        -7.346,
+        7.908
+      ],
+      [
+        9.215,
+        8.109
+      ],
+      [
+        -0.192,
+        13.589
+      ],
+      [
+        -9.113,
+        8.753
+      ]
+    ],
+    "crab_center_xz": [
+      [
+        1.366,
+        13.62
+      ],
+      [
+        2.113,
+        12.093
+      ],
+      [
+        8.895,
+        7.082
+      ],
+      [
+        -8.711,
+        9.208
+      ],
+      [
+        0.779,
+        12.153
+      ],
+      [
+        7.837,
+        7.819
+      ],
+      [
+        -0.3,
+        13.299
+      ]
+    ],
+    "crab_actors": [
+      {
+        "asset_path": "28_Beach_Fauna/Sand crabs/Crab 01",
+        "id": 1,
+        "radius_scale": 1.0593063067637134,
+        "center_xyz": [
+          1.3658931733133919,
+          0.016,
+          13.619521611566416
+        ],
+        "heading_y": -2.3423819701852513
+      },
+      {
+        "asset_path": "28_Beach_Fauna/Sand crabs/Crab 02",
+        "id": 2,
+        "radius_scale": 0.8795558375133277,
+        "center_xyz": [
+          2.1125472715242832,
+          0.016,
+          12.093255184728985
+        ],
+        "heading_y": -1.0103830478281297
+      },
+      {
+        "asset_path": "28_Beach_Fauna/Sand crabs/Crab 03",
+        "id": 3,
+        "radius_scale": 1.1588581386670525,
+        "center_xyz": [
+          8.895156035946027,
+          0.016,
+          7.081806828959536
+        ],
+        "heading_y": 1.5802582875383113
+      },
+      {
+        "asset_path": "28_Beach_Fauna/Sand crabs/Crab 04",
+        "id": 4,
+        "radius_scale": 1.0556704174426337,
+        "center_xyz": [
+          -8.71098439351367,
+          0.016,
+          9.208112157368966
+        ],
+        "heading_y": 2.0483227421081533
+      },
+      {
+        "asset_path": "28_Beach_Fauna/Sand crabs/Crab 05",
+        "id": 5,
+        "radius_scale": 0.8352063641714924,
+        "center_xyz": [
+          0.7786384815618614,
+          0.016,
+          12.152987646114653
+        ],
+        "heading_y": 2.3518972120285375
+      },
+      {
+        "asset_path": "28_Beach_Fauna/Sand crabs/Crab 06",
+        "id": 6,
+        "radius_scale": 0.9345365443047575,
+        "center_xyz": [
+          7.836720822710461,
+          0.016,
+          7.818739926603311
+        ],
+        "heading_y": -0.997304084575939
+      },
+      {
+        "asset_path": "28_Beach_Fauna/Sand crabs/Crab 07",
+        "id": 7,
+        "radius_scale": 0.8713491146932263,
+        "center_xyz": [
+          -0.3002177115074929,
+          0.016,
+          13.29892969104849
+        ],
+        "heading_y": 0.6483629135956844
+      }
+    ],
+    "placement_checks": "All centers lie on dry sand; shells and crabs avoid tables, chairs, parasols and surfboard rack"
+  },
+  "beverages": {
+    "group": "26_Hawaiian_Beverage_Shop",
+    "style": "Hawaiian open-air drinks and cocktail bar",
+    "products": [
+      {
+        "assetPath": "26_Hawaiian_Beverage_Shop/Fixtures/Spirits display",
+        "title": "热带酒类陈列架",
+        "category": "店铺设施",
+        "description": "木质分区酒架，陈列啤酒、朗姆、威士忌、葡萄酒及金酒。"
+      },
+      {
+        "assetPath": "26_Hawaiian_Beverage_Shop/Spirits/Left row 1/Bottle 01",
+        "title": "海岛啤酒",
+        "category": "酒类",
+        "description": "海岛啤酒瓶装陈列，木架分区摆放；适合查看瓶型与标签。"
+      },
+      {
+        "assetPath": "26_Hawaiian_Beverage_Shop/Spirits/Left row 1/Bottle 02",
+        "title": "海岛啤酒",
+        "category": "酒类",
+        "description": "海岛啤酒瓶装陈列，木架分区摆放；适合查看瓶型与标签。"
+      },
+      {
+        "assetPath": "26_Hawaiian_Beverage_Shop/Spirits/Left row 1/Bottle 03",
+        "title": "海岛啤酒",
+        "category": "酒类",
+        "description": "海岛啤酒瓶装陈列，木架分区摆放；适合查看瓶型与标签。"
+      },
+      {
+        "assetPath": "26_Hawaiian_Beverage_Shop/Spirits/Left row 1/Bottle 04",
+        "title": "海岛啤酒",
+        "category": "酒类",
+        "description": "海岛啤酒瓶装陈列，木架分区摆放；适合查看瓶型与标签。"
+      },
+      {
+        "assetPath": "26_Hawaiian_Beverage_Shop/Spirits/Left row 1/Bottle 05",
+        "title": "海岛啤酒",
+        "category": "酒类",
+        "description": "海岛啤酒瓶装陈列，木架分区摆放；适合查看瓶型与标签。"
+      },
+      {
+        "assetPath": "26_Hawaiian_Beverage_Shop/Spirits/Right row 1/Bottle 01",
+        "title": "岛风威士忌",
+        "category": "酒类",
+        "description": "岛风威士忌瓶装陈列，标签与封口独立建模。"
+      },
+      {
+        "assetPath": "26_Hawaiian_Beverage_Shop/Spirits/Right row 1/Bottle 02",
+        "title": "岛风威士忌",
+        "category": "酒类",
+        "description": "岛风威士忌瓶装陈列，标签与封口独立建模。"
+      },
+      {
+        "assetPath": "26_Hawaiian_Beverage_Shop/Spirits/Right row 1/Bottle 03",
+        "title": "岛风威士忌",
+        "category": "酒类",
+        "description": "岛风威士忌瓶装陈列，标签与封口独立建模。"
+      },
+      {
+        "assetPath": "26_Hawaiian_Beverage_Shop/Spirits/Right row 1/Bottle 04",
+        "title": "岛风威士忌",
+        "category": "酒类",
+        "description": "岛风威士忌瓶装陈列，标签与封口独立建模。"
+      },
+      {
+        "assetPath": "26_Hawaiian_Beverage_Shop/Spirits/Right row 1/Bottle 05",
+        "title": "岛风威士忌",
+        "category": "酒类",
+        "description": "岛风威士忌瓶装陈列，标签与封口独立建模。"
+      },
+      {
+        "assetPath": "26_Hawaiian_Beverage_Shop/Spirits/Right row 1/Bottle 06",
+        "title": "岛风威士忌",
+        "category": "酒类",
+        "description": "岛风威士忌瓶装陈列，标签与封口独立建模。"
+      },
+      {
+        "assetPath": "26_Hawaiian_Beverage_Shop/Spirits/Left row 2/Bottle 01",
+        "title": "深色朗姆",
+        "category": "酒类",
+        "description": "深色朗姆瓶装陈列，木架分区摆放；适合查看瓶型与标签。"
+      },
+      {
+        "assetPath": "26_Hawaiian_Beverage_Shop/Spirits/Left row 2/Bottle 02",
+        "title": "深色朗姆",
+        "category": "酒类",
+        "description": "深色朗姆瓶装陈列，木架分区摆放；适合查看瓶型与标签。"
+      },
+      {
+        "assetPath": "26_Hawaiian_Beverage_Shop/Spirits/Left row 2/Bottle 03",
+        "title": "深色朗姆",
+        "category": "酒类",
+        "description": "深色朗姆瓶装陈列，木架分区摆放；适合查看瓶型与标签。"
+      },
+      {
+        "assetPath": "26_Hawaiian_Beverage_Shop/Spirits/Left row 2/Bottle 04",
+        "title": "深色朗姆",
+        "category": "酒类",
+        "description": "深色朗姆瓶装陈列，木架分区摆放；适合查看瓶型与标签。"
+      },
+      {
+        "assetPath": "26_Hawaiian_Beverage_Shop/Spirits/Left row 2/Bottle 05",
+        "title": "深色朗姆",
+        "category": "酒类",
+        "description": "深色朗姆瓶装陈列，木架分区摆放；适合查看瓶型与标签。"
+      },
+      {
+        "assetPath": "26_Hawaiian_Beverage_Shop/Spirits/Right row 2/Bottle 01",
+        "title": "热带红葡萄酒",
+        "category": "酒类",
+        "description": "热带红葡萄酒瓶装陈列，标签与封口独立建模。"
+      },
+      {
+        "assetPath": "26_Hawaiian_Beverage_Shop/Spirits/Right row 2/Bottle 02",
+        "title": "热带红葡萄酒",
+        "category": "酒类",
+        "description": "热带红葡萄酒瓶装陈列，标签与封口独立建模。"
+      },
+      {
+        "assetPath": "26_Hawaiian_Beverage_Shop/Spirits/Right row 2/Bottle 03",
+        "title": "热带红葡萄酒",
+        "category": "酒类",
+        "description": "热带红葡萄酒瓶装陈列，标签与封口独立建模。"
+      },
+      {
+        "assetPath": "26_Hawaiian_Beverage_Shop/Spirits/Right row 2/Bottle 04",
+        "title": "热带红葡萄酒",
+        "category": "酒类",
+        "description": "热带红葡萄酒瓶装陈列，标签与封口独立建模。"
+      },
+      {
+        "assetPath": "26_Hawaiian_Beverage_Shop/Spirits/Right row 2/Bottle 05",
+        "title": "热带红葡萄酒",
+        "category": "酒类",
+        "description": "热带红葡萄酒瓶装陈列，标签与封口独立建模。"
+      },
+      {
+        "assetPath": "26_Hawaiian_Beverage_Shop/Spirits/Right row 2/Bottle 06",
+        "title": "热带红葡萄酒",
+        "category": "酒类",
+        "description": "热带红葡萄酒瓶装陈列，标签与封口独立建模。"
+      },
+      {
+        "assetPath": "26_Hawaiian_Beverage_Shop/Spirits/Left row 3/Bottle 01",
+        "title": "深色朗姆",
+        "category": "酒类",
+        "description": "深色朗姆瓶装陈列，木架分区摆放；适合查看瓶型与标签。"
+      },
+      {
+        "assetPath": "26_Hawaiian_Beverage_Shop/Spirits/Left row 3/Bottle 02",
+        "title": "深色朗姆",
+        "category": "酒类",
+        "description": "深色朗姆瓶装陈列，木架分区摆放；适合查看瓶型与标签。"
+      },
+      {
+        "assetPath": "26_Hawaiian_Beverage_Shop/Spirits/Left row 3/Bottle 03",
+        "title": "深色朗姆",
+        "category": "酒类",
+        "description": "深色朗姆瓶装陈列，木架分区摆放；适合查看瓶型与标签。"
+      },
+      {
+        "assetPath": "26_Hawaiian_Beverage_Shop/Spirits/Left row 3/Bottle 04",
+        "title": "深色朗姆",
+        "category": "酒类",
+        "description": "深色朗姆瓶装陈列，木架分区摆放；适合查看瓶型与标签。"
+      },
+      {
+        "assetPath": "26_Hawaiian_Beverage_Shop/Spirits/Left row 3/Bottle 05",
+        "title": "深色朗姆",
+        "category": "酒类",
+        "description": "深色朗姆瓶装陈列，木架分区摆放；适合查看瓶型与标签。"
+      },
+      {
+        "assetPath": "26_Hawaiian_Beverage_Shop/Spirits/Right row 3/Bottle 01",
+        "title": "植物金酒",
+        "category": "酒类",
+        "description": "植物金酒瓶装陈列，标签与封口独立建模。"
+      },
+      {
+        "assetPath": "26_Hawaiian_Beverage_Shop/Spirits/Right row 3/Bottle 02",
+        "title": "植物金酒",
+        "category": "酒类",
+        "description": "植物金酒瓶装陈列，标签与封口独立建模。"
+      },
+      {
+        "assetPath": "26_Hawaiian_Beverage_Shop/Spirits/Right row 3/Bottle 03",
+        "title": "植物金酒",
+        "category": "酒类",
+        "description": "植物金酒瓶装陈列，标签与封口独立建模。"
+      },
+      {
+        "assetPath": "26_Hawaiian_Beverage_Shop/Spirits/Right row 3/Bottle 04",
+        "title": "植物金酒",
+        "category": "酒类",
+        "description": "植物金酒瓶装陈列，标签与封口独立建模。"
+      },
+      {
+        "assetPath": "26_Hawaiian_Beverage_Shop/Spirits/Right row 3/Bottle 05",
+        "title": "植物金酒",
+        "category": "酒类",
+        "description": "植物金酒瓶装陈列，标签与封口独立建模。"
+      },
+      {
+        "assetPath": "26_Hawaiian_Beverage_Shop/Spirits/Right row 3/Bottle 06",
+        "title": "植物金酒",
+        "category": "酒类",
+        "description": "植物金酒瓶装陈列，标签与封口独立建模。"
+      },
+      {
+        "assetPath": "26_Hawaiian_Beverage_Shop/Fixtures/Cold drinks cabinet",
+        "title": "冷饮展示柜",
+        "category": "店铺设施",
+        "description": "浅色通风冷饮柜，透明柜门内陈列果汁、椰子水、苏打水与矿泉水。"
+      },
+      {
+        "assetPath": "26_Hawaiian_Beverage_Shop/Cold drinks/Chilled row 1/Can 01",
+        "title": "菠萝果汁",
+        "category": "清凉饮料",
+        "description": "冰镇菠萝果汁，罐身与拉环独立建模。"
+      },
+      {
+        "assetPath": "26_Hawaiian_Beverage_Shop/Cold drinks/Chilled row 1/Can 02",
+        "title": "椰子水",
+        "category": "清凉饮料",
+        "description": "冰镇椰子水，罐身与拉环独立建模。"
+      },
+      {
+        "assetPath": "26_Hawaiian_Beverage_Shop/Cold drinks/Chilled row 1/Can 03",
+        "title": "番石榴果汁",
+        "category": "清凉饮料",
+        "description": "冰镇番石榴果汁，罐身与拉环独立建模。"
+      },
+      {
+        "assetPath": "26_Hawaiian_Beverage_Shop/Cold drinks/Chilled row 1/Can 04",
+        "title": "海岛苏打",
+        "category": "清凉饮料",
+        "description": "冰镇海岛苏打，罐身与拉环独立建模。"
+      },
+      {
+        "assetPath": "26_Hawaiian_Beverage_Shop/Cold drinks/Chilled row 2/Can 01",
+        "title": "椰子水",
+        "category": "清凉饮料",
+        "description": "冰镇椰子水，罐身与拉环独立建模。"
+      },
+      {
+        "assetPath": "26_Hawaiian_Beverage_Shop/Cold drinks/Chilled row 2/Can 02",
+        "title": "番石榴果汁",
+        "category": "清凉饮料",
+        "description": "冰镇番石榴果汁，罐身与拉环独立建模。"
+      },
+      {
+        "assetPath": "26_Hawaiian_Beverage_Shop/Cold drinks/Chilled row 2/Can 03",
+        "title": "海岛苏打",
+        "category": "清凉饮料",
+        "description": "冰镇海岛苏打，罐身与拉环独立建模。"
+      },
+      {
+        "assetPath": "26_Hawaiian_Beverage_Shop/Cold drinks/Chilled row 2/Can 04",
+        "title": "菠萝果汁",
+        "category": "清凉饮料",
+        "description": "冰镇菠萝果汁，罐身与拉环独立建模。"
+      },
+      {
+        "assetPath": "26_Hawaiian_Beverage_Shop/Cold drinks/Chilled row 3/Can 01",
+        "title": "番石榴果汁",
+        "category": "清凉饮料",
+        "description": "冰镇番石榴果汁，罐身与拉环独立建模。"
+      },
+      {
+        "assetPath": "26_Hawaiian_Beverage_Shop/Cold drinks/Chilled row 3/Can 02",
+        "title": "海岛苏打",
+        "category": "清凉饮料",
+        "description": "冰镇海岛苏打，罐身与拉环独立建模。"
+      },
+      {
+        "assetPath": "26_Hawaiian_Beverage_Shop/Cold drinks/Chilled row 3/Can 03",
+        "title": "菠萝果汁",
+        "category": "清凉饮料",
+        "description": "冰镇菠萝果汁，罐身与拉环独立建模。"
+      },
+      {
+        "assetPath": "26_Hawaiian_Beverage_Shop/Cold drinks/Chilled row 3/Can 04",
+        "title": "椰子水",
+        "category": "清凉饮料",
+        "description": "冰镇椰子水，罐身与拉环独立建模。"
+      },
+      {
+        "assetPath": "26_Hawaiian_Beverage_Shop/Cold drinks/Water/Bottle 01",
+        "title": "矿泉水",
+        "category": "清凉饮料",
+        "description": "清爽瓶装矿泉水，浅蓝色瓶身。"
+      },
+      {
+        "assetPath": "26_Hawaiian_Beverage_Shop/Cold drinks/Water/Bottle 02",
+        "title": "矿泉水",
+        "category": "清凉饮料",
+        "description": "清爽瓶装矿泉水，浅蓝色瓶身。"
+      },
+      {
+        "assetPath": "26_Hawaiian_Beverage_Shop/Cold drinks/Water/Bottle 03",
+        "title": "矿泉水",
+        "category": "清凉饮料",
+        "description": "清爽瓶装矿泉水，浅蓝色瓶身。"
+      },
+      {
+        "assetPath": "26_Hawaiian_Beverage_Shop/Cold drinks/Water/Bottle 04",
+        "title": "矿泉水",
+        "category": "清凉饮料",
+        "description": "清爽瓶装矿泉水，浅蓝色瓶身。"
+      },
+      {
+        "assetPath": "26_Hawaiian_Beverage_Shop/Fixtures/Tiki service bar",
+        "title": "夏威夷调酒吧台",
+        "category": "店铺设施",
+        "description": "竹编饰面与木质工作台，设有水槽、调酒壶、冰桶与鸡尾酒展示。"
+      },
+      {
+        "assetPath": "26_Hawaiian_Beverage_Shop/Fixtures/Cocktail menu",
+        "title": "热带调酒菜单",
+        "category": "店铺设施",
+        "description": "Mai Tai、Blue Hawaii、Piña Colada 三款热带调制酒。"
+      },
+      {
+        "assetPath": "26_Hawaiian_Beverage_Shop/Cocktails/Mai Tai",
+        "title": "Mai Tai 迈泰",
+        "category": "现调鸡尾酒",
+        "description": "朗姆酒与热带果香，琥珀色酒液、冰块、柑橘与纸伞装饰。"
+      },
+      {
+        "assetPath": "26_Hawaiian_Beverage_Shop/Cocktails/Blue Hawaii",
+        "title": "Blue Hawaii 蓝色夏威夷",
+        "category": "现调鸡尾酒",
+        "description": "蓝色热带调制酒，飓风杯、青柠片与吸管。"
+      },
+      {
+        "assetPath": "26_Hawaiian_Beverage_Shop/Cocktails/Colada",
+        "title": "Piña Colada 椰林飘香",
+        "category": "现调鸡尾酒",
+        "description": "奶油色椰香菠萝调制酒，圆杯配菠萝装饰和纸伞。"
+      },
+      {
+        "assetPath": "26_Hawaiian_Beverage_Shop/Bar tools/Cocktail shaker",
+        "title": "不锈钢调酒壶",
+        "category": "吧台设备",
+        "description": "三段式调酒壶与量酒器，放在吧台工作区。"
+      },
+      {
+        "assetPath": "26_Hawaiian_Beverage_Shop/Bar tools/Ice bucket",
+        "title": "冰桶与夹钳",
+        "category": "吧台设备",
+        "description": "木质把手冰桶，内有冰块；与调酒壶组成调制酒工作区。"
+      },
+      {
+        "assetPath": "26_Hawaiian_Beverage_Shop/Bar tools/Bar sink",
+        "title": "小型调酒水槽",
+        "category": "吧台设备",
+        "description": "台面内嵌水槽和弯管水龙头。"
+      },
+      {
+        "assetPath": "26_Hawaiian_Beverage_Shop/Fixtures/Lanai counter supports",
+        "title": "临海座位木吧台",
+        "category": "店铺设施",
+        "description": "保留原有窗边木吧台和高脚凳，并以落地木腿支撑半开放侧面的桌板。"
+      },
+      {
+        "assetPath": "26_Hawaiian_Beverage_Shop/Lanai drinks/Prepared glass 1",
+        "title": "海风座位上的蓝色夏威夷",
+        "category": "现调鸡尾酒",
+        "description": "左侧海风座位的热带冷饮。"
+      },
+      {
+        "assetPath": "26_Hawaiian_Beverage_Shop/Lanai drinks/Prepared glass 2",
+        "title": "海风座位上的椰林飘香",
+        "category": "现调鸡尾酒",
+        "description": "左侧海风座位的热带冷饮。"
+      }
+    ],
+    "stocked_bottles": 33,
+    "cold_drinks": 16,
+    "prepared_cocktails": 5,
+    "interactive_items": 62,
+    "categories": {
+      "店铺设施": 5,
+      "酒类": 33,
+      "清凉饮料": 16,
+      "现调鸡尾酒": 5,
+      "吧台设备": 3
+    },
+    "geometry_triangles": 14438,
+    "circulation_aisle_xz": [
+      [
+        -1.35,
+        -4.65
+      ],
+      [
+        -0.1,
+        0.65
+      ]
+    ],
+    "fridge_door_fit": {
+      "shelf_to_glass_gap_m": 0.003,
+      "glass_inside_frame": true,
+      "handle_to_glass_gap_m": 0.001
+    },
+    "replaced_legacy_groups": [
+      "08 Store Shelves",
+      "09 Grocery",
+      "10 Chest Freezer",
+      "11 Checkout",
+      "12 Oden Warmer",
+      "13/Counter Objects"
+    ],
+    "product_label_textures": 23,
+    "clickable_items": 62,
+    "vending_soft_drinks": {
+      "A1": {
+        "title": "椰子水",
+        "kind": "bottle",
+        "alcohol": false
+      },
+      "A2": {
+        "title": "椰子水",
+        "kind": "bottle",
+        "alcohol": false
+      },
+      "A3": {
+        "title": "椰子水",
+        "kind": "bottle",
+        "alcohol": false
+      },
+      "B1": {
+        "title": "菠萝苏打",
+        "kind": "can",
+        "alcohol": false
+      },
+      "B2": {
+        "title": "菠萝苏打",
+        "kind": "can",
+        "alcohol": false
+      },
+      "B3": {
+        "title": "菠萝苏打",
+        "kind": "can",
+        "alcohol": false
+      },
+      "C1": {
+        "title": "番石榴果汁",
+        "kind": "pouch",
+        "alcohol": false
+      },
+      "C2": {
+        "title": "番石榴果汁",
+        "kind": "pouch",
+        "alcohol": false
+      },
+      "C3": {
+        "title": "番石榴果汁",
+        "kind": "pouch",
+        "alcohol": false
+      },
+      "D1": {
+        "title": "热带果汁",
+        "kind": "box",
+        "alcohol": false
+      },
+      "D2": {
+        "title": "热带果汁",
+        "kind": "box",
+        "alcohol": false
+      },
+      "D3": {
+        "title": "热带果汁",
+        "kind": "box",
+        "alcohol": false
+      },
+      "E1": {
+        "title": "番石榴果汁",
+        "kind": "pouch",
+        "alcohol": false
+      },
+      "E2": {
+        "title": "热带果汁",
+        "kind": "box",
+        "alcohol": false
+      },
+      "E3": {
+        "title": "番石榴果汁",
+        "kind": "pouch",
+        "alcohol": false
+      }
+    }
+  },
+  "marine_life": {
+    "group": "27_Marine_Life",
+    "fish_count": 52,
+    "schools": 8,
+    "adult_fish_count": 24,
+    "small_fish_count": 28,
+    "distribution_zones": {
+      "Front channel": 5,
+      "West shore": 11,
+      "East shore": 11,
+      "Rear shore": 25
+    },
+    "species_counts": {
+      "Yellow butterflyfish": 7,
+      "Moorish idol": 5,
+      "Clownfish": 5,
+      "Blue tang": 11,
+      "Parrotfish": 8,
+      "Sergeant major": 6,
+      "Lagoon silverside": 5,
+      "Blue chromis": 5
+    },
+    "length_range_m": [
+      0.162,
+      0.646
+    ],
+    "path_style": "independent irregular smooth waypoint loops with variable pace",
+    "lowest_fish_bottom_y": -0.954,
+    "minimum_sand_or_basin_clearance_m": 0.025,
+    "species": [
+      "Yellow butterflyfish",
+      "Blue tang",
+      "Moorish idol",
+      "Parrotfish",
+      "Clownfish",
+      "Sergeant major",
+      "Lagoon silverside",
+      "Blue chromis"
+    ],
+    "loop_duration_seconds": 18.0,
+    "shore_clearance_m": 0.555,
+    "highest_fish_surface_y": -0.517,
+    "water_surface_y": -0.455,
+    "all_paths_submerged_and_clear_of_land": true,
+    "clip": "Island reef fish / 18 second swimming loop",
+    "duration_seconds": 18.0,
+    "animation_channels": 156,
+    "tail_animation": true,
+    "portable_gltf_animation": true
+  },
+  "hanging_open_sign": {
+    "group": "29_Hanging_Open_Sign",
+    "text": [
+      "OPEN",
+      "营业中"
+    ],
+    "style": "teak frame and lagoon painted timber",
+    "center_xyz_m": [
+      -2.96,
+      2.38,
+      0.78
+    ],
+    "board_size_xy_m": [
+      1.02,
+      0.56
+    ],
+    "bottom_clearance_m": 2.1,
+    "suspension": "two natural ropes with brass eyelets",
+    "ceiling_attachment_y_m": 3.34,
+    "double_sided_lettering": true,
+    "replaces": "13 Cozy Details/Entry Welcome Plaque",
+    "old_low_plaque_removed": true,
+    "removed_old_nodes": 7,
+    "label_texture_embedded": true
+  },
+  "grass_clusters": {
+    "group": "30_Grass_Clumps",
+    "grass_clumps": 450,
+    "broadleaf_clumps": 55,
+    "total_clumps": 505,
+    "grass_blades": 1587,
+    "broad_leaves": 220,
+    "geometry_triangles": 19390,
+    "spatial_batches": 12,
+    "root_xz_bounds_m": [
+      [
+        -10.78,
+        -9.1
+      ],
+      [
+        10.976,
+        5.286
+      ]
+    ],
+    "max_leaf_height_m": 0.138,
+    "median_leaf_height_m": 0.085,
+    "leaf_height_p90_m": 0.12,
+    "taller_edge_clumps": 0,
+    "geometry": "low fine three-segment V-fold blades with lawn-coloured roots and small creeping leaves; no billboards",
+    "placement_checks": "all roots on dry grassland beyond the 3.85m beach apron; store, raised terrace, both side stairs, beach furniture and palm trunks excluded",
+    "seed": 73129
+  },
+  "crab_behavior": {
+    "individual_crab_roots": 7,
+    "articulated_legs": 42,
+    "articulated_claws": 14,
+    "articulated_eyestalks": 14,
+    "click_escape": true,
+    "idle_bubble_blowing": true,
+    "browser_animation": "beach-life.js",
+    "animations_respect_reduced_motion": true
+  },
+  "surface_details": {
+    "generator": "Fixed-seed procedural seamless PBR surface maps; no network assets",
+    "resolution_px": [
+      512,
+      512
+    ],
+    "families": [
+      "bamboo",
+      "canvas",
+      "carapace",
+      "endgrain",
+      "grass_ground",
+      "leaf",
+      "palm_bark",
+      "palm_roof",
+      "plaster",
+      "rope",
+      "sand",
+      "stone",
+      "timber",
+      "woven_bamboo"
+    ],
+    "material_count": 47,
+    "texture_count": 42,
+    "embedded_png_bytes": 3838635,
+    "textured_primitives": 455,
+    "uv_vertex_count": 182892,
+    "deindexed_primitives": 1,
+    "family_primitives": {
+      "plaster": 1,
+      "sand": 4,
+      "grass_ground": 4,
+      "timber": 89,
+      "endgrain": 12,
+      "stone": 31,
+      "palm_bark": 24,
+      "leaf": 200,
+      "carapace": 63,
+      "palm_roof": 3,
+      "bamboo": 2,
+      "woven_bamboo": 5,
+      "canvas": 16,
+      "rope": 1
+    },
+    "palette_preserved_by_mean_linear_compensation": true,
+    "all_uv_finite": true,
+    "existing_label_textures_preserved": true,
+    "original_materials_retained_for_retired_meshes": true,
+    "grass_blade_and_broadleaf_materials_preserved": true
+  },
+  "raised_terrace": {
+    "group": "18_Boardwalk",
+    "type": "raised timber lanai with exposed posts, bearers and open side stairs",
+    "bounds_xz_m": [
+      [
+        -4.55,
+        -0.1
+      ],
+      [
+        5.55,
+        2.28
+      ]
+    ],
+    "deck_top_y_m": 0.436,
+    "ground_y_m": 0.004,
+    "height_above_ground_m": 0.432,
+    "flush_shop_floor_y_m": 0.436,
+    "plank_thickness_m": 0.075,
+    "structural_post_count": 8,
+    "bearer_count": 2,
+    "joist_count": 13,
+    "solid_skirt": false,
+    "side_stairs": [
+      {
+        "side": "west",
+        "bounds_xz_m": [
+          [
+            -5.58,
+            0.48000000000000015
+          ],
+          [
+            -4.51,
+            1.76
+          ]
+        ],
+        "tread_count": 3,
+        "tread_depth_m": 0.33,
+        "clear_width_m": 1.18,
+        "rise_m": 0.108,
+        "tread_top_y_m": [
+          0.328,
+          0.22,
+          0.112
+        ]
+      },
+      {
+        "side": "east",
+        "bounds_xz_m": [
+          [
+            5.51,
+            0.48000000000000015
+          ],
+          [
+            6.58,
+            1.76
+          ]
+        ],
+        "tread_count": 3,
+        "tread_depth_m": 0.33,
+        "clear_width_m": 1.18,
+        "rise_m": 0.108,
+        "tread_top_y_m": [
+          0.328,
+          0.22,
+          0.112
+        ]
+      }
+    ]
+  },
+  "store_substructure": {
+    "store_lift_m": 0.32,
+    "indoor_and_terrace_top_y_m": 0.436,
+    "timber_piers": 9,
+    "open_underfloor": true,
+    "group": "31_Store_Substructure"
+  },
+  "scene_layers": {
+    "store_lift_m": 0.32,
+    "lifted_groups": [
+      "01_Shell",
+      "02_Sliding_Doors",
+      "03_Glazing",
+      "04_Neon_Sign",
+      "07 Ceiling Lights",
+      "08 Store Shelves",
+      "09 Grocery",
+      "10 Chest Freezer",
+      "11 Checkout",
+      "12 Oden Warmer",
+      "13 Cozy Details",
+      "14 Vending Machine",
+      "21_Island_Architecture",
+      "22_Interior_Lighting",
+      "26_Hawaiian_Beverage_Shop",
+      "29_Hanging_Open_Sign"
+    ],
+    "continuous_terrain_tint_primitives": 6,
+    "terrain_tint_vertices": 60102,
+    "terrain_geometry_preserved": true,
+    "shop_floor_slab_thickness_m": 0.1,
+    "shop_floor_thinned_to_expose_joists": true,
+    "palette": "low contrast meadow and warm sand with tree contact shading"
+  }
+}

@@ -1,0 +1,129 @@
+{
+  "passed": true,
+  "store_and_fixture_groups_lifted": [
+    "01_Shell",
+    "02_Sliding_Doors",
+    "03_Glazing",
+    "04_Neon_Sign",
+    "07 Ceiling Lights",
+    "08 Store Shelves",
+    "09 Grocery",
+    "10 Chest Freezer",
+    "11 Checkout",
+    "12 Oden Warmer",
+    "13 Cozy Details",
+    "14 Vending Machine",
+    "21_Island_Architecture",
+    "22_Interior_Lighting",
+    "26_Hawaiian_Beverage_Shop",
+    "29_Hanging_Open_Sign"
+  ],
+  "floor_and_terrace_y_m": 0.436,
+  "slab_thickness_m": 0.1,
+  "raised_terrace": {
+    "group": "18_Boardwalk",
+    "type": "raised timber lanai with exposed posts, bearers and open side stairs",
+    "bounds_xz_m": [
+      [
+        -4.55,
+        -0.1
+      ],
+      [
+        5.55,
+        2.28
+      ]
+    ],
+    "deck_top_y_m": 0.436,
+    "ground_y_m": 0.004,
+    "height_above_ground_m": 0.432,
+    "flush_shop_floor_y_m": 0.436,
+    "plank_thickness_m": 0.075,
+    "structural_post_count": 8,
+    "bearer_count": 2,
+    "joist_count": 13,
+    "solid_skirt": false,
+    "side_stairs": [
+      {
+        "side": "west",
+        "bounds_xz_m": [
+          [
+            -5.58,
+            0.48000000000000015
+          ],
+          [
+            -4.51,
+            1.76
+          ]
+        ],
+        "tread_count": 3,
+        "tread_depth_m": 0.33,
+        "clear_width_m": 1.18,
+        "rise_m": 0.108,
+        "tread_top_y_m": [
+          0.328,
+          0.22,
+          0.112
+        ]
+      },
+      {
+        "side": "east",
+        "bounds_xz_m": [
+          [
+            5.51,
+            0.48000000000000015
+          ],
+          [
+            6.58,
+            1.76
+          ]
+        ],
+        "tread_count": 3,
+        "tread_depth_m": 0.33,
+        "clear_width_m": 1.18,
+        "rise_m": 0.108,
+        "tread_top_y_m": [
+          0.328,
+          0.22,
+          0.112
+        ]
+      }
+    ]
+  },
+  "grass": {
+    "group": "30_Grass_Clumps",
+    "grass_clumps": 450,
+    "broadleaf_clumps": 55,
+    "total_clumps": 505,
+    "grass_blades": 1587,
+    "broad_leaves": 220,
+    "geometry_triangles": 19390,
+    "spatial_batches": 12,
+    "root_xz_bounds_m": [
+      [
+        -10.78,
+        -9.1
+      ],
+      [
+        10.976,
+        5.286
+      ]
+    ],
+    "max_leaf_height_m": 0.138,
+    "median_leaf_height_m": 0.085,
+    "leaf_height_p90_m": 0.12,
+    "taller_edge_clumps": 0,
+    "geometry": "low fine three-segment V-fold blades with lawn-coloured roots and small creeping leaves; no billboards",
+    "placement_checks": "all roots on dry grassland beyond the 3.85m beach apron; store, raised terrace, both side stairs, beach furniture and palm trunks excluded",
+    "seed": 73129
+  },
+  "fish_count": 52,
+  "fish_zones": [
+    "East shore",
+    "Front channel",
+    "Rear shore",
+    "West shore"
+  ],
+  "minimum_seafloor_clearance_m": 0.025,
+  "continuous_terrain_colour": true,
+  "terrain_shape_preserved": true
+}

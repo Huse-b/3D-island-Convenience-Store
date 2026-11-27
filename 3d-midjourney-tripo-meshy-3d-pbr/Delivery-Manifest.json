@@ -1,0 +1,390 @@
+{
+  "title": "ALOHA 24 / 草地层次、架空平台与环岛游鱼版",
+  "files": [
+    {
+      "path": "Beach-Life-Validation.json",
+      "bytes": 1540,
+      "sha256": "eb44d2bb09549e79eef54f280e8f0095172c595e9bc7d80d038724518b4e57b3"
+    },
+    {
+      "path": "Environment-Manifest.json",
+      "bytes": 37804,
+      "sha256": "24db52c1333110d6bebb64bf4ff71e762d6564581df956596ab29067fff6aa38"
+    },
+    {
+      "path": "Hawaiian-Validation.json",
+      "bytes": 27825,
+      "sha256": "1f1795bc34c7fba395cf6142aebc8a7350feaed09494f52a1964f0fc8265d8dd"
+    },
+    {
+      "path": "Island24.glb",
+      "bytes": 37147152,
+      "sha256": "51817febbf1007cd1b190c4bd64cc3f8486ec1e7afff89684e4a3da9895cb725"
+    },
+    {
+      "path": "Layering-Browser-Validation.json",
+      "bytes": 390,
+      "sha256": "baa28f7cd8ea278c211b18595ee1c303932d686301be8a8934b6effd4e521555"
+    },
+    {
+      "path": "Layering-Validation.json",
+      "bytes": 3020,
+      "sha256": "959e4d533c748a437920ad3a06ad1a0fc7caa0b477c7b916323b0ee4d3faae34"
+    },
+    {
+      "path": "source/adapt_viewer.py",
+      "bytes": 15466,
+      "sha256": "d6c10cb229c422148e7dcc9419165eb01bfbdd264d9ff0d90ee1fcd371f3c227"
+    },
+    {
+      "path": "source/beach-life.js",
+      "bytes": 12596,
+      "sha256": "0c19a91abd86665202b9a1052fabb2b7abba443586262ff1fd9682165c327b94"
+    },
+    {
+      "path": "source/beach_furniture.py",
+      "bytes": 12132,
+      "sha256": "fcf73e995cea6e94db673530978a6f09ea3b423427c94200cf274267cd231c87"
+    },
+    {
+      "path": "source/beach_life.py",
+      "bytes": 1765,
+      "sha256": "39b7b892de09353d35c40f57e8c6ee3dff94e673f0e1bbf107c03cbbd6dd04cc"
+    },
+    {
+      "path": "source/beverage_shop.py",
+      "bytes": 24832,
+      "sha256": "4dadb838e8edb69c49e76c06d3bd2670893bba0f0f7112548ea713a5da6959f9"
+    },
+    {
+      "path": "source/build_island.py",
+      "bytes": 50441,
+      "sha256": "d484424c80550122d63ecb8529e345bdbe3796a683628f60d9ab8ddebeaeffd4"
+    },
+    {
+      "path": "source/build_viewer.py",
+      "bytes": 2262,
+      "sha256": "dc05d0db9ffc43fc7290afbadcd1d901f2db1d6226653b4660a478dd24d977db"
+    },
+    {
+      "path": "source/entry_sign.py",
+      "bytes": 5445,
+      "sha256": "eb52804c9ac73f5cafb4ada5210851b1ea7fa6554a2130a4985709fcf3341bba"
+    },
+    {
+      "path": "source/grass_detail.py",
+      "bytes": 9984,
+      "sha256": "92f7b8aa1b5f6a48a64f0924cb79996ab43cb123c6b1df0ad3e95717266cef3e"
+    },
+    {
+      "path": "source/hawaiian-viewer.js",
+      "bytes": 2015,
+      "sha256": "cafa6494fe408e21d3037d6b4c280d8512481c6246ad64579e77a213d99613ec"
+    },
+    {
+      "path": "source/interior_lighting.py",
+      "bytes": 4826,
+      "sha256": "9c6c3d7948c5411bbdad0623bf3969cae07623c9d504ed86b5f2ae2c08446f11"
+    },
+    {
+      "path": "source/marine-life.js",
+      "bytes": 1746,
+      "sha256": "17393c31b3ecb251ee43fdb145268af144c2abc333915bb25168a6151b318a5d"
+    },
+    {
+      "path": "source/marine_life.py",
+      "bytes": 19237,
+      "sha256": "24f52d202e89edaf5fece4555b98cd4c4851462d71b506de14640ded028b2128"
+    },
+    {
+      "path": "source/material_detail.py",
+      "bytes": 17758,
+      "sha256": "cee60136828886013b6e3e6e22f439a9803af5a09fee52300842005e08acaae1"
+    },
+    {
+      "path": "source/Rain24-Base.glb",
+      "bytes": 13544900,
+      "sha256": "490610baaf7241c6122b1735244baf32f0c8accb504d8dab93c2395d0bff68bf"
+    },
+    {
+      "path": "source/rebuild.py",
+      "bytes": 225,
+      "sha256": "0f91798a0577d2a3b9998018d18f643400725aa0296d5421bcc8ef993a15f30a"
+    },
+    {
+      "path": "source/requirements.txt",
+      "bytes": 15,
+      "sha256": "09cd233b446c6092ad9c124447e57aaaf5685dc80e4d55f9eb96d39730fad71f"
+    },
+    {
+      "path": "source/scene_depth.py",
+      "bytes": 5137,
+      "sha256": "f60cd17c773d61f36e4f2cbb7654c3feeac29fd736efb9ef7548834460bfa97b"
+    },
+    {
+      "path": "source/soft-lighting.js",
+      "bytes": 287,
+      "sha256": "51890cd641e5aae538ae69df946e392bdc40b7947cc999f8f5c8cca33212b9d8"
+    },
+    {
+      "path": "source/store_style.py",
+      "bytes": 15485,
+      "sha256": "9e399809c40b2db3c879513ea019bd4fbb7c4ebfa057ccd4962c9b0e9040b6d0"
+    },
+    {
+      "path": "source/tropical-environment.js",
+      "bytes": 9990,
+      "sha256": "a47b85ce141e17acc3c446793e7bede72a6f9217b4e5cf9bf8a550126a034a49"
+    },
+    {
+      "path": "source/vendor/three/build/three.core.min.js",
+      "bytes": 381124,
+      "sha256": "61ba0df005b05991361d040d8ff670e1aadfd0ce7aeebd1fdb0725957a8957de"
+    },
+    {
+      "path": "source/vendor/three/build/three.module.min.js",
+      "bytes": 338908,
+      "sha256": "e2b5ee6bccd38fd6d8a2428546b83c5f2426d84b152ef82be8055556e3b40eb6"
+    },
+    {
+      "path": "source/vendor/three/examples/jsm/controls/OrbitControls.js",
+      "bytes": 38703,
+      "sha256": "b97879c748170baadeb3fb84cea1ffdf4674e283dc06042f34e2acb95a76042c"
+    },
+    {
+      "path": "source/vendor/three/examples/jsm/environments/RoomEnvironment.js",
+      "bytes": 4899,
+      "sha256": "c20f0b4677f6128a138d7152b85cbef9091f4f45cdfa05adca04d40c1697c7ae"
+    },
+    {
+      "path": "source/vendor/three/examples/jsm/loaders/GLTFLoader.js",
+      "bytes": 114739,
+      "sha256": "67ac5551fdafa6e349bd80c8f8e5e39c136d6b2fb1ad647db9abb21dc86f9e4a"
+    },
+    {
+      "path": "source/vendor/three/examples/jsm/math/SimplexNoise.js",
+      "bytes": 15154,
+      "sha256": "dd1f3c42c1bc9fa1b76c1c0796d352521accf0a3a95cc7d0caf479abc5a444a2"
+    },
+    {
+      "path": "source/vendor/three/examples/jsm/objects/Reflector.js",
+      "bytes": 9476,
+      "sha256": "0908d87a7251268dd6d12310b9633f08fd3be9c6faf2e2a4076fce0e87bdd26d"
+    },
+    {
+      "path": "source/vendor/three/examples/jsm/postprocessing/EffectComposer.js",
+      "bytes": 8477,
+      "sha256": "4b8c855f28eed2570bed898adc0ab89c585a8a281ecb6d905c09d00697f9f50a"
+    },
+    {
+      "path": "source/vendor/three/examples/jsm/postprocessing/GTAOPass.js",
+      "bytes": 19890,
+      "sha256": "855fd7953e81c1050a4abea8af4bfeb5ad9b6d879f793a9c650e3768aaec62a3"
+    },
+    {
+      "path": "source/vendor/three/examples/jsm/postprocessing/MaskPass.js",
+      "bytes": 4694,
+      "sha256": "7cd08eee9d5d6f5578beaddbdcbe9c384f6873810af27f22ab7db3ceeb127aa3"
+    },
+    {
+      "path": "source/vendor/three/examples/jsm/postprocessing/OutputPass.js",
+      "bytes": 4029,
+      "sha256": "f5b81c96e76b6b28b4b3ba8c41c4aeb982b1e03f3d82883242d951b2ab082fa2"
+    },
+    {
+      "path": "source/vendor/three/examples/jsm/postprocessing/Pass.js",
+      "bytes": 4218,
+      "sha256": "444b409c235ead986893c472e720da1b779a56985c7d10b279c7944b52bd61c5"
+    },
+    {
+      "path": "source/vendor/three/examples/jsm/postprocessing/RenderPass.js",
+      "bytes": 4112,
+      "sha256": "fd91229aacc5830e3984b0f2bdefcf566163ea028f4c1f1ab233fa6665a133ac"
+    },
+    {
+      "path": "source/vendor/three/examples/jsm/postprocessing/ShaderPass.js",
+      "bytes": 3228,
+      "sha256": "e2500a5913b26bbf5148ceaae644c6edcff06a18b01494ee37bf856353d2ab9d"
+    },
+    {
+      "path": "source/vendor/three/examples/jsm/postprocessing/UnrealBloomPass.js",
+      "bytes": 14388,
+      "sha256": "d92742959879b461f25348b2abddc7ca0d48527e7718340bcfa29fa771e2799a"
+    },
+    {
+      "path": "source/vendor/three/examples/jsm/shaders/CopyShader.js",
+      "bytes": 729,
+      "sha256": "a33057d5ac91c43304c186ac0e8816e62bb2ed471d3a00ff3018dfd5c0389718"
+    },
+    {
+      "path": "source/vendor/three/examples/jsm/shaders/GTAOShader.js",
+      "bytes": 11910,
+      "sha256": "d4b06ed5bbb7a177be6b0030986916f6f085721e2745e4632ab1773d02ca743c"
+    },
+    {
+      "path": "source/vendor/three/examples/jsm/shaders/LuminosityHighPassShader.js",
+      "bytes": 1291,
+      "sha256": "5044f780b6e6cf863947f64c36fe1587132f7fbe395ada863cd1e5f0388dcf1e"
+    },
+    {
+      "path": "source/vendor/three/examples/jsm/shaders/OutputShader.js",
+      "bytes": 1876,
+      "sha256": "353479f77a8d7e2629d49ccac9fc2f5dbfdda5442e0adf867b00377a2fcb0cb2"
+    },
+    {
+      "path": "source/vendor/three/examples/jsm/shaders/PoissonDenoiseShader.js",
+      "bytes": 6945,
+      "sha256": "e01b574599d31ae3b9f08c6112da72c06bbd536ccbde094fd46e4bebe579e473"
+    },
+    {
+      "path": "source/vendor/three/examples/jsm/utils/BufferGeometryUtils.js",
+      "bytes": 35539,
+      "sha256": "fda7e946b8e0b5ab39b779206589e7a1079a22eb24efb89d7223e03fdfb1f751"
+    },
+    {
+      "path": "source/vendor/three/LICENSE",
+      "bytes": 1081,
+      "sha256": "bfe119ea4fd413f5f7ca3fcd63adb0c4a073ed39daa2fe7d3e6b769e21272601"
+    },
+    {
+      "path": "source/viewer-base.js",
+      "bytes": 75178,
+      "sha256": "2a011b02cc7def19e22d5effa2d87dfdd8b518c491adc12795df4e5ba5a1e039"
+    },
+    {
+      "path": "source/viewer-template.html",
+      "bytes": 20176,
+      "sha256": "953c8bc58b54287fc5604034f886f9ff595b39d222eea294e253a6649818a248"
+    },
+    {
+      "path": "source/viewer.js",
+      "bytes": 78939,
+      "sha256": "58b2258ff2c99f614c0cbc05a594dfd8f593fd0be83c5259e8c0e2fca41a097c"
+    },
+    {
+      "path": "Structure-Preservation.json",
+      "bytes": 1326,
+      "sha256": "b5804ee313f821c89af7331e6527c643ff1a91c5cd23958c683e9404c0b9cd12"
+    },
+    {
+      "path": "Surface-And-Fauna-Validation.json",
+      "bytes": 3544,
+      "sha256": "0a7bc8ba6a685229d5dda222a06717e80fbbeb2f625964e639237f4bde529820"
+    },
+    {
+      "path": "THIRD-PARTY-NOTICES.txt",
+      "bytes": 1287,
+      "sha256": "08f0a6a98624750bf56cdd3d0a9df39391fc4059d81a02fc5423ea41212cffa5"
+    },
+    {
+      "path": "Validation.json",
+      "bytes": 1763,
+      "sha256": "8626733b98ab035302f35ebd611731c5af8b7320cb6e52c6e317665b045a25cc"
+    },
+    {
+      "path": "使用说明.md",
+      "bytes": 8103,
+      "sha256": "ad33ae456508ef5e8e34d644dd1099c82fff0a64229b28ba5824b29f78854dd4"
+    },
+    {
+      "path": "冲浪海湾效果.png",
+      "bytes": 895986,
+      "sha256": "75303eddec7453d97b6613d0402e3611fea0b3486aaea6d761f2f501708b8948"
+    },
+    {
+      "path": "左右楼梯效果.png",
+      "bytes": 1482081,
+      "sha256": "439b5677b81cf5ae5691760fedfa218dd80bbac43f0537ab81799a346dd1bc73"
+    },
+    {
+      "path": "店内柔光效果.png",
+      "bytes": 1271200,
+      "sha256": "f0ae4e0ba0b769c774f6e9365b9cd176f7f2eec240f9c3b73097fc1d1b09105d"
+    },
+    {
+      "path": "店门口效果.png",
+      "bytes": 1585322,
+      "sha256": "61acaa6b08ae7729d59a9c80745d023b6198c2e9fac7daec74db5fa72710bbfc"
+    },
+    {
+      "path": "微缩底座效果.png",
+      "bytes": 639896,
+      "sha256": "27d9931c98f10ec18f4c28189470f0345443771f499b80fb2f1c72fa2c6c62a9"
+    },
+    {
+      "path": "悬挂营业牌效果.png",
+      "bytes": 1419363,
+      "sha256": "938e42043d4e4da99e4bf328e0ba249ae4c758ef812b989d6cce03136626596b"
+    },
+    {
+      "path": "打开海岛便利店.html",
+      "bytes": 50995223,
+      "sha256": "e3bfdfb56c0c3a98e4fe3aef404080664535b7858b85d6a63d343eee46e37271"
+    },
+    {
+      "path": "材质优化效果.png",
+      "bytes": 1585322,
+      "sha256": "61acaa6b08ae7729d59a9c80745d023b6198c2e9fac7daec74db5fa72710bbfc"
+    },
+    {
+      "path": "架空平台效果.png",
+      "bytes": 1585322,
+      "sha256": "61acaa6b08ae7729d59a9c80745d023b6198c2e9fac7daec74db5fa72710bbfc"
+    },
+    {
+      "path": "沙滩休憩效果.png",
+      "bytes": 1395624,
+      "sha256": "4af9b9ce84170665ca99a48212c40a779bc31ddfadce0af716a0a68503e674c8"
+    },
+    {
+      "path": "海岛整体效果.png",
+      "bytes": 345500,
+      "sha256": "18bbed5664602ca436ad784124e10cde91b6705584475416147a15fc7ef5db21"
+    },
+    {
+      "path": "海湾布局效果.png",
+      "bytes": 364032,
+      "sha256": "cb0e2d71ec1c2af70a851e33c231aa9e689f77bb564bf9ffe5b5e384d9770574"
+    },
+    {
+      "path": "海湾鱼群效果.png",
+      "bytes": 664364,
+      "sha256": "9d6fbe21e7d948708ec6b95933f6670e32fb18b9ab976185a3b7caa495c7afb3"
+    },
+    {
+      "path": "潮汐拍岸效果.png",
+      "bytes": 355334,
+      "sha256": "ba4b65a157e2e5dd9680b718191d98fc095d70c5aba20f04a135987a44a9fe68"
+    },
+    {
+      "path": "环岛游鱼效果.png",
+      "bytes": 898630,
+      "sha256": "d6487cb194609decf7eca8563653641ed22490d608c9cc9829ffa62dc31f85e8"
+    },
+    {
+      "path": "窗边柔光效果.png",
+      "bytes": 999891,
+      "sha256": "d299ddb6e919085420fbd31161d8fbcad3108de876ba388ed1893b88d56ea9fa"
+    },
+    {
+      "path": "草丛细节效果.png",
+      "bytes": 1267615,
+      "sha256": "ea447270938229cde8d982db81b6f46759a90cbe939b4b0034340ec494a783d7"
+    },
+    {
+      "path": "草地融合效果.png",
+      "bytes": 1267615,
+      "sha256": "ea447270938229cde8d982db81b6f46759a90cbe939b4b0034340ec494a783d7"
+    },
+    {
+      "path": "螃蟹吐泡泡效果.png",
+      "bytes": 1484607,
+      "sha256": "62645930e54203ae74d09438881d2a6fb115a5af254fdaf377e800daaa03d929"
+    },
+    {
+      "path": "螃蟹逃跑效果.png",
+      "bytes": 1618828,
+      "sha256": "575c5151cf983cb8afc2b20dad6d0c1a506f0c4b80a39474caf1055b2d5d1732"
+    }
+  ]
+}

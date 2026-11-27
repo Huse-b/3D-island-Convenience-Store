@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "fishCount": 52,
+  "smallFishCount": 28,
+  "zones": {
+    "Open bay": 24,
+    "Bay edge": 7,
+    "West shore": 7,
+    "East shore": 7,
+    "Rear shore": 7
+  },
+  "allFishMoved": true,
+  "movementRangeM": [
+    0.03540828328667337,
+    0.6427330156428224
+  ],
+  "pauseAndResume": true,
+  "reducedMotionRespected": true,
+  "crabPointerRegression": true,
+  "errors": []
+}

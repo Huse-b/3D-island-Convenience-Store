@@ -1,0 +1,87 @@
+{
+  "passed": true,
+  "pointerClickEscapes": [
+    {
+      "id": 1,
+      "clicks": 1,
+      "movedM": 1.2195139738637955,
+      "onDrySand": true,
+      "maxTravelM": 1.2195139738637955
+    },
+    {
+      "id": 2,
+      "clicks": 1,
+      "movedM": 0.7368809898151085,
+      "onDrySand": true,
+      "maxTravelM": 0.7368809898151085
+    },
+    {
+      "id": 3,
+      "clicks": 1,
+      "movedM": 1.3785766676487397,
+      "onDrySand": true,
+      "maxTravelM": 1.3785766676487397
+    },
+    {
+      "id": 4,
+      "clicks": 1,
+      "movedM": 0.833159847031347,
+      "onDrySand": true,
+      "maxTravelM": 0.833159847031347
+    },
+    {
+      "id": 5,
+      "clicks": 1,
+      "movedM": 1.4082800061255691,
+      "onDrySand": true,
+      "maxTravelM": 1.4082800061255691
+    },
+    {
+      "id": 6,
+      "clicks": 1,
+      "movedM": 1.2262730024056507,
+      "onDrySand": true,
+      "maxTravelM": 1.2262730024056507
+    },
+    {
+      "id": 7,
+      "clicks": 1,
+      "movedM": 0.8842080686800183,
+      "onDrySand": true,
+      "maxTravelM": 0.8842080686800183
+    }
+  ],
+  "dragDoesNotTriggerEscape": true,
+  "independentIdleBubbleCounts": [
+    {
+      "id": 1,
+      "bubbles": 9
+    },
+    {
+      "id": 2,
+      "bubbles": 15
+    },
+    {
+      "id": 3,
+      "bubbles": 9
+    },
+    {
+      "id": 4,
+      "bubbles": 8
+    },
+    {
+      "id": 5,
+      "bubbles": 12
+    },
+    {
+      "id": 6,
+      "bubbles": 11
+    },
+    {
+      "id": 7,
+      "bubbles": 10
+    }
+  ],
+  "fixedBubblePool": 35,
+  "allCrabsOnDrySand": true
+}

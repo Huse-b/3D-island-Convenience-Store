@@ -1,0 +1,148 @@
+{
+  "passed": true,
+  "preserved_spatial_groups": [
+    "01_Shell",
+    "02_Sliding_Doors",
+    "03_Glazing",
+    "04_Neon_Sign",
+    "07 Ceiling Lights",
+    "08 Store Shelves",
+    "09 Grocery",
+    "10 Chest Freezer",
+    "11 Checkout",
+    "12 Oden Warmer",
+    "13 Cozy Details",
+    "14 Vending Machine",
+    "16_Palms",
+    "20_Ocean_Static",
+    "25_Diorama_Base",
+    "21_Island_Architecture",
+    "22_Interior_Lighting",
+    "26_Hawaiian_Beverage_Shop",
+    "29_Hanging_Open_Sign"
+  ],
+  "changed_spatial_groups": [],
+  "surface_detail": {
+    "generator": "Fixed-seed procedural seamless PBR surface maps; no network assets",
+    "resolution_px": [
+      512,
+      512
+    ],
+    "families": [
+      "bamboo",
+      "canvas",
+      "carapace",
+      "endgrain",
+      "grass_ground",
+      "leaf",
+      "palm_bark",
+      "palm_roof",
+      "plaster",
+      "rope",
+      "sand",
+      "stone",
+      "timber",
+      "woven_bamboo"
+    ],
+    "material_count": 47,
+    "texture_count": 42,
+    "embedded_png_bytes": 3838635,
+    "textured_primitives": 455,
+    "uv_vertex_count": 182892,
+    "deindexed_primitives": 1,
+    "family_primitives": {
+      "plaster": 1,
+      "sand": 4,
+      "grass_ground": 4,
+      "timber": 89,
+      "endgrain": 12,
+      "stone": 31,
+      "palm_bark": 24,
+      "leaf": 200,
+      "carapace": 63,
+      "palm_roof": 3,
+      "bamboo": 2,
+      "woven_bamboo": 5,
+      "canvas": 16,
+      "rope": 1
+    },
+    "palette_preserved_by_mean_linear_compensation": true,
+    "all_uv_finite": true,
+    "existing_label_textures_preserved": true,
+    "original_materials_retained_for_retired_meshes": true,
+    "grass_blade_and_broadleaf_materials_preserved": true
+  },
+  "embedded_map_images": 42,
+  "grass_clusters": {
+    "group": "30_Grass_Clumps",
+    "grass_clumps": 450,
+    "broadleaf_clumps": 55,
+    "total_clumps": 505,
+    "grass_blades": 1587,
+    "broad_leaves": 220,
+    "geometry_triangles": 19390,
+    "spatial_batches": 12,
+    "root_xz_bounds_m": [
+      [
+        -10.78,
+        -9.1
+      ],
+      [
+        10.976,
+        5.286
+      ]
+    ],
+    "max_leaf_height_m": 0.138,
+    "median_leaf_height_m": 0.085,
+    "leaf_height_p90_m": 0.12,
+    "taller_edge_clumps": 0,
+    "geometry": "low fine three-segment V-fold blades with lawn-coloured roots and small creeping leaves; no billboards",
+    "placement_checks": "all roots on dry grassland beyond the 3.85m beach apron; store, raised terrace, both side stairs, beach furniture and palm trunks excluded",
+    "seed": 73129
+  },
+  "articulated_crabs": [
+    {
+      "id": 1,
+      "leg_pivots": 6,
+      "claw_pivots": 2,
+      "eyestalk_pivots": 2
+    },
+    {
+      "id": 2,
+      "leg_pivots": 6,
+      "claw_pivots": 2,
+      "eyestalk_pivots": 2
+    },
+    {
+      "id": 3,
+      "leg_pivots": 6,
+      "claw_pivots": 2,
+      "eyestalk_pivots": 2
+    },
+    {
+      "id": 4,
+      "leg_pivots": 6,
+      "claw_pivots": 2,
+      "eyestalk_pivots": 2
+    },
+    {
+      "id": 5,
+      "leg_pivots": 6,
+      "claw_pivots": 2,
+      "eyestalk_pivots": 2
+    },
+    {
+      "id": 6,
+      "leg_pivots": 6,
+      "claw_pivots": 2,
+      "eyestalk_pivots": 2
+    },
+    {
+      "id": 7,
+      "leg_pivots": 6,
+      "claw_pivots": 2,
+      "eyestalk_pivots": 2
+    }
+  ],
+  "behavior_validation": "See Beach-Life-Validation.json for real pointer interaction and movement checks"
+}

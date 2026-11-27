@@ -1,0 +1,84 @@
+{
+  "sceneInfo": {
+    "ready": true,
+    "triangles": 168934,
+    "meshes": 1788,
+    "materials": 191,
+    "groups": [
+      "01_Shell",
+      "02_Sliding_Doors",
+      "03_Glazing",
+      "04_Neon_Sign",
+      "07_Ceiling_Lights",
+      "08_Store_Shelves",
+      "09_Grocery",
+      "10_Chest_Freezer",
+      "11_Checkout",
+      "12_Oden_Warmer",
+      "13_Cozy_Details",
+      "14_Vending_Machine",
+      "15_Tropical_Island",
+      "18_Boardwalk",
+      "16_Palms",
+      "19_Beach_Details",
+      "25_Diorama_Base",
+      "31_Store_Substructure",
+      "27_Beach_Expansion",
+      "28_Beach_Fauna",
+      "21_Island_Architecture",
+      "22_Interior_Lighting",
+      "23_Beach_Lounge",
+      "24_Surf_Equipment",
+      "26_Hawaiian_Beverage_Shop",
+      "27_Marine_Life",
+      "29_Hanging_Open_Sign",
+      "30_Grass_Clumps",
+      "Aloha sign subtitle"
+    ],
+    "camera": [
+      46.00000000000001,
+      33.00000000000001,
+      39
+    ],
+    "catalog": 62,
+    "bodyWidth": 1600,
+    "viewport": 1600
+  },
+  "layout": {
+    "oldCircularParkPresent": false,
+    "loungeGroup": true,
+    "surfEquipmentGroup": true,
+    "parasolNodes": 2,
+    "chairNodes": 4,
+    "tableNodes": 2
+  },
+  "lighting": {
+    "lights": 20,
+    "totalIntensity": 19.6,
+    "exposure": 0.85,
+    "environmentIntensity": 0.46,
+    "shadowsEnabled": true,
+    "lightsInGLB": true
+  },
+  "interaction": {
+    "islandRoofHidden": true,
+    "islandRoofRestored": true,
+    "inventoryCount": 62,
+    "inspectorOpened": true,
+    "vendingTray": "A1",
+    "vendingTaken": [
+      "椰子水"
+    ]
+  },
+  "mobile": {
+    "width": 390,
+    "scrollWidth": 390,
+    "loading": true,
+    "camera": [
+      112,
+      80.99999999999997,
+      94.99999999999997
+    ]
+  },
+  "errors": []
+}
