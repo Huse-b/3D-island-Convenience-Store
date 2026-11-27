@@ -1,0 +1,45 @@
+{
+  "status": "pass",
+  "checked_at": "2026-11-25",
+  "revision": "2.1-umbrella",
+  "scope": "Chrome headless over local HTTP: desktop 1440x1000 and mobile-emulated 390x844 CSS pixels, raycast-confirmed canvas pointer clicks, on-demand rendering with realtime postprocessing and shadow maps off to avoid software-renderer saturation. A separate 319x686 in-app browser realtime visual check confirmed take and open. Physical-device touch was not tested.",
+  "checks": [
+    "Basket base contacts pavement and each stored umbrella tip contacts basket base in exported GLB",
+    "All three umbrellas: take, open, fold and return through the scene canvas",
+    "Switch from an opened umbrella to another umbrella with automatic return",
+    "Repeat cycles across all three umbrellas and exact final home transforms",
+    "Visible contact gap below 3 mm for stored, taken, opened and folded poses",
+    "Eight canopy panels, eight main ribs, eight stretchers, continuous shaft and J handle",
+    "Finite mesh positions, normals and transforms; legal triangle indices"
+  ],
+  "viewports": [
+    {
+      "name": "desktop",
+      "width": 1440,
+      "height": 1000,
+      "status": "pass",
+      "verified_stages": 17,
+      "recorded_canvas_clicks": 13,
+      "repeat_cycles": 1,
+      "maximum_absolute_contact_gap_m": 0.0010000000000000009,
+      "browser_errors": []
+    },
+    {
+      "name": "mobile",
+      "width": 390,
+      "height": 844,
+      "status": "pass",
+      "verified_stages": 17,
+      "recorded_canvas_clicks": 13,
+      "repeat_cycles": 1,
+      "maximum_absolute_contact_gap_m": 0.0010000000000000009,
+      "browser_errors": []
+    }
+  ],
+  "screenshots": [
+    "qa/desktop/01-rest.png",
+    "qa/desktop/03-open-1.png",
+    "qa/desktop/04-open-rear.png",
+    "qa/mobile/03-open-1.png"
+  ]
+}

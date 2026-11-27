@@ -1,0 +1,17 @@
+{
+  "status": "browser_verified_umbrella_qa",
+  "revision": "2.1-umbrella",
+  "verified_on": "2026-11-25",
+  "main_project": "D:\\3D-便利店模型\\3d-midjourney-tripo-meshy-3d-pbr",
+  "entry": "outputs/Rain24-Viewer.html",
+  "archive_sha256": "33264966da8f62338cf5d75755887fd3741084d201be06e7e3f9d3a3ca9ad378",
+  "triangles": 17062,
+  "notes": [
+    "Main and v2 viewers are byte-identical and rebuilt from work/v2.",
+    "Exported GLB, viewer source, structural validation, delivery manifest and ZIP are synchronized.",
+    "Basket and all three stored umbrella tips pass exported-geometry support checks.",
+    "Desktop and mobile-emulated umbrella canvas interaction regressions passed; see v2/Umbrella-QA.json.",
+    "Complete open umbrellas are generated at runtime; static GLB stores folded umbrellas.",
+    "Blender .blend remains an older reference scene and was not rebuilt; physical-device touch was not tested."
+  ]
+}

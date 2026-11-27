@@ -1,0 +1,42 @@
+{
+  "title": "RAIN 24 · Warm Shelter",
+  "version": 2,
+  "units": "meter",
+  "triangles": 17062,
+  "triangle_cap": 17500,
+  "triangles_by_group": {
+    "01_Shell": 614,
+    "02_Sliding_Doors": 304,
+    "03_Glazing": 390,
+    "04_Neon_Sign": 300,
+    "05_Pavement": 312,
+    "06_Streetlight": 348,
+    "07 Ceiling Lights": 192,
+    "08 Store Shelves": 924,
+    "09 Grocery": 3624,
+    "10 Chest Freezer": 622,
+    "11 Checkout": 372,
+    "12 Oden Warmer": 614,
+    "13 Cozy Details": 6232,
+    "14 Vending Machine": 2214
+  },
+  "materials": 45,
+  "nodes": 817,
+  "meshes": 638,
+  "texture_resolution": 1024,
+  "embedded_maps": 30,
+  "new_features": [
+    "Warmer PBR palette",
+    "1024px seamless surface maps",
+    "Product-specific tea, soda, snack and meal labels with enlarged front and back panels",
+    "Tapered heat-sealed pouches and chamfered cartons/counter",
+    "Cozy seating, mugs, plants, umbrella stand",
+    "Grounded umbrella basket and folded umbrella tips with continuous shafts",
+    "Smooth curved props",
+    "Clickable sliding-door entry and interactive item inspections in the HTML viewer",
+    "Full 360-degree fixed-position interior look controls",
+    "Sliding freezer lids and removable oden warmer lid in the 3D inspector",
+    "Outdoor snack vending machine (15 slots, coils, pickup flap, LED) with all purchase actions on the model"
+  ],
+  "revision": "2.1-umbrella"
+}

@@ -1,0 +1,1392 @@
+Extensions: writing cache failed ([WinError 5] 拒绝访问。: 'C:\\Users\\cds\\AppData\\Roaming\\Blender Foundation').
+01:01:31 | INFO: Data are loaded, start creating Blender stuff
+01:01:32 | INFO: Blender create Mesh node 01_Shell/Floor_Platform
+01:01:32 | INFO: Blender create Mesh node 01_Shell/Interior_Tile
+01:01:32 | INFO: Blender create Mesh node 01_Shell/Walls/Back
+01:01:32 | INFO: Blender create Mesh node 01_Shell/Walls/Left
+01:01:32 | INFO: Blender create Mesh node 01_Shell/Walls/Left_Base
+01:01:32 | INFO: Blender create Mesh node 01_Shell/Walls/Left_Upper_Band
+01:01:32 | INFO: Blender create Mesh node 01_Shell/Walls/Right
+01:01:32 | INFO: Blender create Mesh node 01_Shell/Walls/Right_Base
+01:01:32 | INFO: Blender create Mesh node 01_Shell/Walls/Right_Upper_Band
+01:01:32 | INFO: Blender create Mesh node 01_Shell/Front_Corner_Piers
+01:01:32 | INFO: Blender create Mesh node 01_Shell/Front_Pier_Bases
+01:01:32 | INFO: Blender create Mesh node 01_Shell/Front_Fascia
+01:01:32 | INFO: Blender create Mesh node 01_Shell/Fascia_Upper_Reveal
+01:01:32 | INFO: Blender create Mesh node 01_Shell/Fascia_Lower_Reveal
+01:01:32 | INFO: Blender create Mesh node 01_Shell/Roof/Canopy_Slab
+01:01:32 | INFO: Blender create Mesh node 01_Shell/Roof/Parapet_Front
+01:01:32 | INFO: Blender create Mesh node 01_Shell/Roof/Parapet_Back
+01:01:32 | INFO: Blender create Mesh node 01_Shell/Roof/Parapet_Sides
+01:01:32 | INFO: Blender create Mesh node 01_Shell/Roof/Canopy_Underside
+01:01:32 | INFO: Blender create Mesh node 01_Shell/Roof/Rooftop_Vent
+01:01:32 | INFO: Blender create Mesh node 01_Shell/Roof/Vent_Cap
+01:01:32 | INFO: Blender create Mesh node 01_Shell/Side_Panel_Seams
+01:01:32 | INFO: Blender create Mesh node 01_Shell/Service_Door/Frame
+01:01:32 | INFO: Blender create Mesh node 01_Shell/Service_Door/Leaf
+01:01:32 | INFO: Blender create Mesh node 01_Shell/Service_Door/Handle
+01:01:32 | INFO: Blender create Mesh node 01_Shell/Wall_Exhaust/Plate
+01:01:32 | INFO: Blender create Mesh node 01_Shell/Wall_Exhaust/Louvers
+01:01:32 | INFO: Blender create Mesh node 01_Shell/Side_Drainpipe/Vertical
+01:01:32 | INFO: Blender create Mesh node 01_Shell/Side_Drainpipe/Elbow
+01:01:32 | INFO: Blender create Mesh node 01_Shell/Side_Drainpipe/Clips
+01:01:32 | INFO: Blender create Mesh node 02_Sliding_Doors/Fixed_Track/Head_Box
+01:01:32 | INFO: Blender create Mesh node 02_Sliding_Doors/Fixed_Track/Bottom_Rail
+01:01:32 | INFO: Blender create Mesh node 02_Sliding_Doors/Fixed_Track/Header_Trim
+01:01:32 | INFO: Blender create Mesh node 02_Sliding_Doors/Fixed_Track/Motion_Sensor
+01:01:32 | INFO: Blender create Mesh node 02_Sliding_Doors/Fixed_Track/Jambs
+01:01:32 | INFO: Blender create Mesh node 02_Sliding_Doors/Leaf_L/Frame
+01:01:32 | INFO: Blender create Mesh node 02_Sliding_Doors/Leaf_L/Glass
+01:01:32 | INFO: Blender create Mesh node 02_Sliding_Doors/Leaf_L/Grip
+01:01:32 | INFO: Blender create Mesh node 02_Sliding_Doors/Leaf_L/Safety_Band
+01:01:32 | INFO: Blender create Mesh node 02_Sliding_Doors/Leaf_R/Frame
+01:01:32 | INFO: Blender create Mesh node 02_Sliding_Doors/Leaf_R/Glass
+01:01:32 | INFO: Blender create Mesh node 02_Sliding_Doors/Leaf_R/Grip
+01:01:32 | INFO: Blender create Mesh node 02_Sliding_Doors/Leaf_R/Safety_Band
+01:01:32 | INFO: Blender create Mesh node 02_Sliding_Doors/Entry_Mat
+01:01:32 | INFO: Blender create Mesh node 03_Glazing/Bay_L/Sill
+01:01:32 | INFO: Blender create Mesh node 03_Glazing/Bay_L/Frame
+01:01:32 | INFO: Blender create Mesh node 03_Glazing/Bay_L/Pane_01
+01:01:32 | INFO: Blender create Mesh node 03_Glazing/Bay_L/Water_Trails
+01:01:32 | INFO: Blender create Mesh node 03_Glazing/Bay_L/Safety_Dots
+01:01:32 | INFO: Blender create Mesh node 03_Glazing/Bay_L/Pane_02
+01:01:32 | INFO: Blender create Mesh node 03_Glazing/Bay_L/Lower_Frost_Band
+01:01:32 | INFO: Blender create Mesh node 03_Glazing/Bay_R/Sill
+01:01:32 | INFO: Blender create Mesh node 03_Glazing/Bay_R/Frame
+01:01:32 | INFO: Blender create Mesh node 03_Glazing/Bay_R/Pane_01
+01:01:32 | INFO: Blender create Mesh node 03_Glazing/Bay_R/Water_Trails
+01:01:32 | INFO: Blender create Mesh node 03_Glazing/Bay_R/Safety_Dots
+01:01:32 | INFO: Blender create Mesh node 03_Glazing/Bay_R/Pane_02
+01:01:32 | INFO: Blender create Mesh node 03_Glazing/Bay_R/Pane_03
+01:01:32 | INFO: Blender create Mesh node 03_Glazing/Bay_R/Lower_Frost_Band
+01:01:32 | INFO: Blender create Mesh node 04_Neon_Sign/Enclosure
+01:01:32 | INFO: Blender create Mesh node 04_Neon_Sign/Mount_Brackets
+01:01:32 | INFO: Blender create Mesh node 04_Neon_Sign/Body_Reveal
+01:01:32 | INFO: Blender create Mesh node 04_Neon_Sign/End_Glint
+01:01:32 | INFO: Blender create Mesh node 04_Neon_Sign/Cyan_Droplet
+01:01:32 | INFO: Blender create Mesh node 04_Neon_Sign/Coral_Wordmark
+01:01:32 | INFO: Blender create Mesh node 04_Neon_Sign/Cyan_Digits
+01:01:32 | INFO: Blender create Mesh node 05_Pavement/Sidewalk/Slab
+01:01:32 | INFO: Blender create Mesh node 05_Pavement/Sidewalk/Curb
+01:01:32 | INFO: Blender create Mesh node 05_Pavement/Sidewalk/Entry_Threshold
+01:01:32 | INFO: Blender create Mesh node 05_Pavement/Sidewalk/Expansion_Joints
+01:01:32 | INFO: Blender create Mesh node 05_Pavement/Road/Asphalt_Slab
+01:01:32 | INFO: Blender create Mesh node 05_Pavement/Road/Lane_Marks
+01:01:32 | INFO: Blender create Mesh node 05_Pavement/Road/Drain_Castings
+01:01:32 | INFO: Blender create Mesh node 05_Pavement/Road/Drain_Slots
+01:01:32 | INFO: Blender create Mesh node 05_Pavement/Road/Puddle_01
+01:01:32 | INFO: Blender create Mesh node 05_Pavement/Road/Puddle_02
+01:01:32 | INFO: Blender create Mesh node 05_Pavement/Road/Puddle_03
+01:01:32 | INFO: Blender create Mesh node 05_Pavement/Road/Puddle_04
+01:01:32 | INFO: Blender create Mesh node 05_Pavement/Road/Puddle_05
+01:01:32 | INFO: Blender create Mesh node 05_Pavement/Road/Puddle_06
+01:01:32 | INFO: Blender create Mesh node 05_Pavement/Road/Puddle_07
+01:01:32 | INFO: Blender create Mesh node 05_Pavement/Road/Puddle_08
+01:01:32 | INFO: Blender create Mesh node 05_Pavement/Road/Puddle_09
+01:01:32 | INFO: Blender create Mesh node 05_Pavement/Road/Puddle_10
+01:01:32 | INFO: Blender create Mesh node 05_Pavement/Road/Puddle_11
+01:01:32 | INFO: Blender create Mesh node 05_Pavement/Road/Puddle_12
+01:01:32 | INFO: Blender create Mesh node 06_Streetlight/Footing/Pedestal
+01:01:32 | INFO: Blender create Mesh node 06_Streetlight/Footing/Steel_Base
+01:01:32 | INFO: Blender create Mesh node 06_Streetlight/Footing/Anchor_Bolts
+01:01:32 | INFO: Blender create Mesh node 06_Streetlight/Pole/Lower_Sleeve
+01:01:32 | INFO: Blender create Mesh node 06_Streetlight/Pole/Mast
+01:01:32 | INFO: Blender create Mesh node 06_Streetlight/Pole/Swept_Arm
+01:01:32 | INFO: Blender create Mesh node 06_Streetlight/Pole/Access_Cover
+01:01:32 | INFO: Blender create Mesh node 06_Streetlight/Head/Shell
+01:01:32 | INFO: Blender create Mesh node 06_Streetlight/Head/Diffuser
+01:01:32 | INFO: Blender create Mesh node 07 Ceiling Lights/Light Bar 01/Metal Housing
+01:01:32 | INFO: Blender create Mesh node 07 Ceiling Lights/Light Bar 01/Warm Diffuser
+01:01:32 | INFO: Blender create Mesh node 07 Ceiling Lights/Light Bar 01/End Caps
+01:01:32 | INFO: Blender create Mesh node 07 Ceiling Lights/Light Bar 02/Metal Housing
+01:01:32 | INFO: Blender create Mesh node 07 Ceiling Lights/Light Bar 02/Warm Diffuser
+01:01:32 | INFO: Blender create Mesh node 07 Ceiling Lights/Light Bar 02/End Caps
+01:01:32 | INFO: Blender create Mesh node 07 Ceiling Lights/Light Bar 03/Metal Housing
+01:01:32 | INFO: Blender create Mesh node 07 Ceiling Lights/Light Bar 03/Warm Diffuser
+01:01:32 | INFO: Blender create Mesh node 07 Ceiling Lights/Light Bar 03/End Caps
+01:01:32 | INFO: Blender create Mesh node 07 Ceiling Lights/Light Bar 04/Metal Housing
+01:01:32 | INFO: Blender create Mesh node 07 Ceiling Lights/Light Bar 04/Warm Diffuser
+01:01:32 | INFO: Blender create Mesh node 07 Ceiling Lights/Light Bar 04/End Caps
+01:01:32 | INFO: Blender create Mesh node 08 Store Shelves/Shelf 01/Back Panel
+01:01:32 | INFO: Blender create Mesh node 08 Store Shelves/Shelf 01/Kick Panel
+01:01:32 | INFO: Blender create Mesh node 08 Store Shelves/Shelf 01/Uprights
+01:01:32 | INFO: Blender create Mesh node 08 Store Shelves/Shelf 01/Feet
+01:01:32 | INFO: Blender create Mesh node 08 Store Shelves/Shelf 01/Shelves
+01:01:32 | INFO: Blender create Mesh node 08 Store Shelves/Shelf 01/Shelf Edge Rails
+01:01:32 | INFO: Blender create Mesh node 08 Store Shelves/Shelf 01/Shelf Edge Price Cards
+01:01:32 | INFO: Blender create Mesh node 08 Store Shelves/Shelf 01/Shelf Edge Card Rules
+01:01:32 | INFO: Blender create Mesh node 08 Store Shelves/Shelf 01/Header Board
+01:01:32 | INFO: Blender create Mesh node 08 Store Shelves/Shelf 01/Header Markings
+01:01:32 | INFO: Blender create Mesh node 08 Store Shelves/Shelf 02/Back Panel
+01:01:32 | INFO: Blender create Mesh node 08 Store Shelves/Shelf 02/Kick Panel
+01:01:32 | INFO: Blender create Mesh node 08 Store Shelves/Shelf 02/Uprights
+01:01:32 | INFO: Blender create Mesh node 08 Store Shelves/Shelf 02/Feet
+01:01:32 | INFO: Blender create Mesh node 08 Store Shelves/Shelf 02/Shelves
+01:01:32 | INFO: Blender create Mesh node 08 Store Shelves/Shelf 02/Shelf Edge Rails
+01:01:32 | INFO: Blender create Mesh node 08 Store Shelves/Shelf 02/Shelf Edge Price Cards
+01:01:32 | INFO: Blender create Mesh node 08 Store Shelves/Shelf 02/Shelf Edge Card Rules
+01:01:32 | INFO: Blender create Mesh node 08 Store Shelves/Shelf 02/Header Board
+01:01:32 | INFO: Blender create Mesh node 08 Store Shelves/Shelf 02/Header Markings
+01:01:32 | INFO: Blender create Mesh node 08 Store Shelves/Shelf 03/Back Panel
+01:01:32 | INFO: Blender create Mesh node 08 Store Shelves/Shelf 03/Kick Panel
+01:01:32 | INFO: Blender create Mesh node 08 Store Shelves/Shelf 03/Uprights
+01:01:32 | INFO: Blender create Mesh node 08 Store Shelves/Shelf 03/Feet
+01:01:32 | INFO: Blender create Mesh node 08 Store Shelves/Shelf 03/Shelves
+01:01:32 | INFO: Blender create Mesh node 08 Store Shelves/Shelf 03/Shelf Edge Rails
+01:01:32 | INFO: Blender create Mesh node 08 Store Shelves/Shelf 03/Shelf Edge Price Cards
+01:01:32 | INFO: Blender create Mesh node 08 Store Shelves/Shelf 03/Shelf Edge Card Rules
+01:01:32 | INFO: Blender create Mesh node 08 Store Shelves/Shelf 03/Header Board
+01:01:32 | INFO: Blender create Mesh node 08 Store Shelves/Shelf 03/Header Markings
+01:01:32 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 01/Tier 1/01 Box/Carton
+01:01:32 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 01/Tier 1/01 Box/Graphic
+01:01:32 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 01/Tier 1/02 Box/Carton
+01:01:32 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 01/Tier 1/02 Box/Graphic
+01:01:32 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 01/Tier 1/03 Box/Carton
+01:01:32 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 01/Tier 1/03 Box/Graphic
+01:01:32 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 01/Tier 1/04 Box/Carton
+01:01:32 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 01/Tier 1/04 Box/Graphic
+01:01:32 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 01/Tier 1/05 Box/Carton
+01:01:32 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 01/Tier 1/05 Box/Graphic
+01:01:32 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 01/Tier 1/06 Pouch/Pouch
+01:01:32 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 01/Tier 1/06 Pouch/Heat Seal
+01:01:32 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 01/Tier 1/06 Pouch/Graphic
+01:01:32 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 01/Tier 2/01 Pouch/Pouch
+01:01:32 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 01/Tier 2/01 Pouch/Heat Seal
+01:01:32 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 01/Tier 2/01 Pouch/Graphic
+01:01:32 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 01/Tier 2/02 Pouch/Pouch
+01:01:32 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 01/Tier 2/02 Pouch/Heat Seal
+01:01:32 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 01/Tier 2/02 Pouch/Graphic
+01:01:32 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 01/Tier 2/03 Pouch/Pouch
+01:01:32 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 01/Tier 2/03 Pouch/Heat Seal
+01:01:32 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 01/Tier 2/03 Pouch/Graphic
+01:01:32 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 01/Tier 2/04 Box/Carton
+01:01:32 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 01/Tier 2/04 Box/Graphic
+01:01:32 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 01/Tier 2/05 Box/Carton
+01:01:32 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 01/Tier 2/05 Box/Graphic
+01:01:32 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 01/Tier 2/06 Box/Carton
+01:01:32 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 01/Tier 2/06 Box/Graphic
+01:01:32 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 01/Tier 3/01 Can/Body
+01:01:32 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 01/Tier 3/01 Can/Lid
+01:01:32 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 01/Tier 3/01 Can/Graphic
+01:01:32 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 01/Tier 3/02 Can/Body
+01:01:32 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 01/Tier 3/02 Can/Lid
+01:01:32 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 01/Tier 3/02 Can/Graphic
+01:01:32 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 01/Tier 3/03 Can/Body
+01:01:32 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 01/Tier 3/03 Can/Lid
+01:01:32 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 01/Tier 3/03 Can/Graphic
+01:01:32 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 01/Tier 3/04 Can/Body
+01:01:32 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 01/Tier 3/04 Can/Lid
+01:01:32 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 01/Tier 3/04 Can/Graphic
+01:01:32 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 01/Tier 3/05 Box/Carton
+01:01:32 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 01/Tier 3/05 Box/Graphic
+01:01:32 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 01/Tier 3/06 Box/Carton
+01:01:32 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 01/Tier 3/06 Box/Graphic
+01:01:32 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 01/Tier 4/01 Bottle/Bottle
+01:01:32 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 01/Tier 4/01 Bottle/Bottleneck
+01:01:32 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 01/Tier 4/01 Bottle/Cap
+01:01:32 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 01/Tier 4/01 Bottle/Label
+01:01:32 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 01/Tier 4/02 Bottle/Bottle
+01:01:32 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 01/Tier 4/02 Bottle/Bottleneck
+01:01:32 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 01/Tier 4/02 Bottle/Cap
+01:01:32 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 01/Tier 4/02 Bottle/Label
+01:01:32 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 01/Tier 4/03 Box/Carton
+01:01:32 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 01/Tier 4/03 Box/Graphic
+01:01:32 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 01/Tier 4/04 Box/Carton
+01:01:32 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 01/Tier 4/04 Box/Graphic
+01:01:32 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 01/Tier 4/05 Pouch/Pouch
+01:01:32 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 01/Tier 4/05 Pouch/Heat Seal
+01:01:32 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 01/Tier 4/05 Pouch/Graphic
+01:01:32 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 01/Tier 4/06 Pouch/Pouch
+01:01:32 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 01/Tier 4/06 Pouch/Heat Seal
+01:01:32 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 01/Tier 4/06 Pouch/Graphic
+01:01:32 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 02/Tier 1/01 Box/Carton
+01:01:32 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 02/Tier 1/01 Box/Graphic
+01:01:32 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 02/Tier 1/02 Box/Carton
+01:01:32 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 02/Tier 1/02 Box/Graphic
+01:01:32 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 02/Tier 1/03 Box/Carton
+01:01:32 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 02/Tier 1/03 Box/Graphic
+01:01:32 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 02/Tier 1/04 Box/Carton
+01:01:32 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 02/Tier 1/04 Box/Graphic
+01:01:32 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 02/Tier 1/05 Box/Carton
+01:01:32 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 02/Tier 1/05 Box/Graphic
+01:01:32 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 02/Tier 1/06 Pouch/Pouch
+01:01:32 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 02/Tier 1/06 Pouch/Heat Seal
+01:01:32 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 02/Tier 1/06 Pouch/Graphic
+01:01:32 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 02/Tier 2/01 Pouch/Pouch
+01:01:32 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 02/Tier 2/01 Pouch/Heat Seal
+01:01:32 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 02/Tier 2/01 Pouch/Graphic
+01:01:32 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 02/Tier 2/02 Pouch/Pouch
+01:01:32 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 02/Tier 2/02 Pouch/Heat Seal
+01:01:32 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 02/Tier 2/02 Pouch/Graphic
+01:01:32 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 02/Tier 2/03 Pouch/Pouch
+01:01:32 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 02/Tier 2/03 Pouch/Heat Seal
+01:01:32 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 02/Tier 2/03 Pouch/Graphic
+01:01:32 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 02/Tier 2/04 Box/Carton
+01:01:32 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 02/Tier 2/04 Box/Graphic
+01:01:32 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 02/Tier 2/05 Box/Carton
+01:01:32 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 02/Tier 2/05 Box/Graphic
+01:01:32 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 02/Tier 2/06 Box/Carton
+01:01:32 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 02/Tier 2/06 Box/Graphic
+01:01:32 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 02/Tier 3/01 Can/Body
+01:01:32 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 02/Tier 3/01 Can/Lid
+01:01:32 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 02/Tier 3/01 Can/Graphic
+01:01:32 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 02/Tier 3/02 Can/Body
+01:01:32 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 02/Tier 3/02 Can/Lid
+01:01:32 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 02/Tier 3/02 Can/Graphic
+01:01:32 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 02/Tier 3/03 Can/Body
+01:01:32 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 02/Tier 3/03 Can/Lid
+01:01:32 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 02/Tier 3/03 Can/Graphic
+01:01:32 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 02/Tier 3/04 Can/Body
+01:01:32 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 02/Tier 3/04 Can/Lid
+01:01:32 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 02/Tier 3/04 Can/Graphic
+01:01:32 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 02/Tier 3/05 Box/Carton
+01:01:33 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 02/Tier 3/05 Box/Graphic
+01:01:33 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 02/Tier 3/06 Box/Carton
+01:01:33 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 02/Tier 3/06 Box/Graphic
+01:01:33 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 02/Tier 4/01 Bottle/Bottle
+01:01:33 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 02/Tier 4/01 Bottle/Bottleneck
+01:01:33 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 02/Tier 4/01 Bottle/Cap
+01:01:33 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 02/Tier 4/01 Bottle/Label
+01:01:33 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 02/Tier 4/02 Bottle/Bottle
+01:01:33 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 02/Tier 4/02 Bottle/Bottleneck
+01:01:33 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 02/Tier 4/02 Bottle/Cap
+01:01:33 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 02/Tier 4/02 Bottle/Label
+01:01:33 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 02/Tier 4/03 Box/Carton
+01:01:33 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 02/Tier 4/03 Box/Graphic
+01:01:33 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 02/Tier 4/04 Box/Carton
+01:01:33 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 02/Tier 4/04 Box/Graphic
+01:01:33 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 02/Tier 4/05 Pouch/Pouch
+01:01:33 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 02/Tier 4/05 Pouch/Heat Seal
+01:01:33 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 02/Tier 4/05 Pouch/Graphic
+01:01:33 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 02/Tier 4/06 Pouch/Pouch
+01:01:33 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 02/Tier 4/06 Pouch/Heat Seal
+01:01:33 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 02/Tier 4/06 Pouch/Graphic
+01:01:33 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 03/Tier 1/01 Box/Carton
+01:01:33 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 03/Tier 1/01 Box/Graphic
+01:01:33 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 03/Tier 1/02 Box/Carton
+01:01:33 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 03/Tier 1/02 Box/Graphic
+01:01:33 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 03/Tier 1/03 Box/Carton
+01:01:33 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 03/Tier 1/03 Box/Graphic
+01:01:33 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 03/Tier 1/04 Box/Carton
+01:01:33 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 03/Tier 1/04 Box/Graphic
+01:01:33 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 03/Tier 1/05 Box/Carton
+01:01:33 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 03/Tier 1/05 Box/Graphic
+01:01:33 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 03/Tier 1/06 Pouch/Pouch
+01:01:33 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 03/Tier 1/06 Pouch/Heat Seal
+01:01:33 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 03/Tier 1/06 Pouch/Graphic
+01:01:33 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 03/Tier 2/01 Pouch/Pouch
+01:01:33 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 03/Tier 2/01 Pouch/Heat Seal
+01:01:33 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 03/Tier 2/01 Pouch/Graphic
+01:01:33 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 03/Tier 2/02 Pouch/Pouch
+01:01:33 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 03/Tier 2/02 Pouch/Heat Seal
+01:01:33 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 03/Tier 2/02 Pouch/Graphic
+01:01:33 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 03/Tier 2/03 Pouch/Pouch
+01:01:33 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 03/Tier 2/03 Pouch/Heat Seal
+01:01:33 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 03/Tier 2/03 Pouch/Graphic
+01:01:33 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 03/Tier 2/04 Box/Carton
+01:01:33 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 03/Tier 2/04 Box/Graphic
+01:01:33 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 03/Tier 2/05 Box/Carton
+01:01:33 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 03/Tier 2/05 Box/Graphic
+01:01:33 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 03/Tier 2/06 Box/Carton
+01:01:33 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 03/Tier 2/06 Box/Graphic
+01:01:33 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 03/Tier 3/01 Can/Body
+01:01:33 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 03/Tier 3/01 Can/Lid
+01:01:33 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 03/Tier 3/01 Can/Graphic
+01:01:33 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 03/Tier 3/02 Can/Body
+01:01:33 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 03/Tier 3/02 Can/Lid
+01:01:33 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 03/Tier 3/02 Can/Graphic
+01:01:33 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 03/Tier 3/03 Can/Body
+01:01:33 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 03/Tier 3/03 Can/Lid
+01:01:33 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 03/Tier 3/03 Can/Graphic
+01:01:33 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 03/Tier 3/04 Can/Body
+01:01:33 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 03/Tier 3/04 Can/Lid
+01:01:33 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 03/Tier 3/04 Can/Graphic
+01:01:33 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 03/Tier 3/05 Box/Carton
+01:01:33 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 03/Tier 3/05 Box/Graphic
+01:01:33 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 03/Tier 3/06 Box/Carton
+01:01:33 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 03/Tier 3/06 Box/Graphic
+01:01:33 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 03/Tier 4/01 Bottle/Bottle
+01:01:33 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 03/Tier 4/01 Bottle/Bottleneck
+01:01:33 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 03/Tier 4/01 Bottle/Cap
+01:01:33 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 03/Tier 4/01 Bottle/Label
+01:01:33 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 03/Tier 4/02 Bottle/Bottle
+01:01:33 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 03/Tier 4/02 Bottle/Bottleneck
+01:01:33 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 03/Tier 4/02 Bottle/Cap
+01:01:33 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 03/Tier 4/02 Bottle/Label
+01:01:33 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 03/Tier 4/03 Box/Carton
+01:01:33 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 03/Tier 4/03 Box/Graphic
+01:01:33 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 03/Tier 4/04 Box/Carton
+01:01:33 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 03/Tier 4/04 Box/Graphic
+01:01:33 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 03/Tier 4/05 Pouch/Pouch
+01:01:33 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 03/Tier 4/05 Pouch/Heat Seal
+01:01:33 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 03/Tier 4/05 Pouch/Graphic
+01:01:33 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 03/Tier 4/06 Pouch/Pouch
+01:01:33 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 03/Tier 4/06 Pouch/Heat Seal
+01:01:33 | INFO: Blender create Mesh node 09 Grocery/Grocery Set 03/Tier 4/06 Pouch/Graphic
+01:01:33 | INFO: Blender create Mesh node 10 Chest Freezer/Chest Freezer/Enamel Cabinet
+01:01:33 | INFO: Blender create Mesh node 10 Chest Freezer/Chest Freezer/Rim
+01:01:33 | INFO: Blender create Mesh node 10 Chest Freezer/Chest Freezer/Insulated Liner
+01:01:33 | INFO: Blender create Mesh node 10 Chest Freezer/Chest Freezer/Kick Base
+01:01:33 | INFO: Blender create Mesh node 10 Chest Freezer/Chest Freezer/Left Glass Lid/Sliding Frame
+01:01:33 | INFO: Blender create Mesh node 10 Chest Freezer/Chest Freezer/Left Glass Lid/Glazing
+01:01:33 | INFO: Blender create Mesh node 10 Chest Freezer/Chest Freezer/Left Glass Lid/Handle
+01:01:33 | INFO: Blender create Mesh node 10 Chest Freezer/Chest Freezer/Right Glass Lid/Sliding Frame
+01:01:33 | INFO: Blender create Mesh node 10 Chest Freezer/Chest Freezer/Right Glass Lid/Glazing
+01:01:33 | INFO: Blender create Mesh node 10 Chest Freezer/Chest Freezer/Right Glass Lid/Handle
+01:01:33 | INFO: Blender create Mesh node 10 Chest Freezer/Chest Freezer/Front Graphic
+01:01:33 | INFO: Blender create Mesh node 10 Chest Freezer/Chest Freezer/Vent Decal
+01:01:33 | INFO: Blender create Mesh node 10 Chest Freezer/Chest Freezer/Frozen Stock
+01:01:33 | INFO: Blender create Mesh node 11 Checkout/Checkout Counter/Laminate Body
+01:01:33 | INFO: Blender create Mesh node 11 Checkout/Checkout Counter/Recessed Toe Kick
+01:01:33 | INFO: Blender create Mesh node 11 Checkout/Checkout Counter/Oak Countertop
+01:01:33 | INFO: Blender create Mesh node 11 Checkout/Checkout Counter/Counter Apron
+01:01:33 | INFO: Blender create Mesh node 11 Checkout/Checkout Counter/Face Inset
+01:01:33 | INFO: Blender create Mesh node 11 Checkout/Checkout Counter/Fluted Face
+01:01:33 | INFO: Blender create Mesh node 11 Checkout/Checkout Counter/POS/Base
+01:01:33 | INFO: Blender create Mesh node 11 Checkout/Checkout Counter/POS/Stand
+01:01:33 | INFO: Blender create Mesh node 11 Checkout/Checkout Counter/POS/Display
+01:01:33 | INFO: Blender create Mesh node 11 Checkout/Checkout Counter/POS/Customer Screen
+01:01:33 | INFO: Blender create Mesh node 11 Checkout/Checkout Counter/POS/Payment Keypad
+01:01:33 | INFO: Blender create Mesh node 12 Oden Warmer/Oden Warmer/Steel Body
+01:01:33 | INFO: Blender create Mesh node 12 Oden Warmer/Oden Warmer/Broth Tray
+01:01:33 | INFO: Blender create Mesh node 12 Oden Warmer/Oden Warmer/Tray Rim
+01:01:33 | INFO: Blender create Mesh node 12 Oden Warmer/Oden Warmer/Dividers
+01:01:33 | INFO: Blender create Mesh node 12 Oden Warmer/Oden Warmer/Control Knob
+01:01:33 | INFO: Blender create Mesh node 12 Oden Warmer/Oden Warmer/Heat Lamp
+01:01:33 | INFO: Blender create Mesh node 12 Oden Warmer/Oden Warmer/Front Label
+01:01:33 | INFO: Blender create Mesh node 12 Oden Warmer/Oden Warmer/Removable Lid/Steel Panel
+01:01:33 | INFO: Blender create Mesh node 12 Oden Warmer/Oden Warmer/Removable Lid/Rubber Grip
+01:01:33 | INFO: Blender create Mesh node 12 Oden Warmer/Oden Warmer/Daikon
+01:01:33 | INFO: Blender create Mesh node 12 Oden Warmer/Oden Warmer/Fish Cakes
+01:01:33 | INFO: Blender create Mesh node 12 Oden Warmer/Oden Warmer/Eggs
+01:01:33 | INFO: Blender create Mesh node 12 Oden Warmer/Oden Warmer/Skewers
+01:01:33 | INFO: Blender create Mesh node 13 Cozy Details/Wood Wainscot/Left Base
+01:01:33 | INFO: Blender create Mesh node 13 Cozy Details/Wood Wainscot/Left Skirting
+01:01:33 | INFO: Blender create Mesh node 13 Cozy Details/Wood Wainscot/Left Top Rail
+01:01:33 | INFO: Blender create Mesh node 13 Cozy Details/Wood Wainscot/Left Brass Bead
+01:01:33 | INFO: Blender create Mesh node 13 Cozy Details/Wood Wainscot/Left Stiles
+01:01:33 | INFO: Blender create Mesh node 13 Cozy Details/Wood Wainscot/Rear Base
+01:01:33 | INFO: Blender create Mesh node 13 Cozy Details/Wood Wainscot/Rear Cap
+01:01:33 | INFO: Blender create Mesh node 13 Cozy Details/Left Wall Counter/Timber Top
+01:01:33 | INFO: Blender create Mesh node 13 Cozy Details/Left Wall Counter/Rounded Front Lip
+01:01:33 | INFO: Blender create Mesh node 13 Cozy Details/Left Wall Counter/Brass Edge
+01:01:33 | INFO: Blender create Mesh node 13 Cozy Details/Left Wall Counter/Brass Brackets
+01:01:33 | INFO: Blender create Mesh node 13 Cozy Details/Left Wall Counter/Bracket Plate
+01:01:33 | INFO: Blender create Mesh node 13 Cozy Details/Left Wall Counter/Fixing Screws
+01:01:33 | INFO: Blender create Mesh node 13 Cozy Details/Stools/Stool 01/Shaped Walnut Seat
+01:01:33 | INFO: Blender create Mesh node 13 Cozy Details/Stools/Stool 01/Tapered Look Legs
+01:01:33 | INFO: Blender create Mesh node 13 Cozy Details/Stools/Stool 01/Rubber Feet
+01:01:33 | INFO: Blender create Mesh node 13 Cozy Details/Stools/Stool 01/Brass Footrest
+01:01:33 | INFO: Blender create Mesh node 13 Cozy Details/Stools/Stool 02/Shaped Walnut Seat
+01:01:33 | INFO: Blender create Mesh node 13 Cozy Details/Stools/Stool 02/Tapered Look Legs
+01:01:33 | INFO: Blender create Mesh node 13 Cozy Details/Stools/Stool 02/Rubber Feet
+01:01:33 | INFO: Blender create Mesh node 13 Cozy Details/Stools/Stool 02/Brass Footrest
+01:01:33 | INFO: Blender create Mesh node 13 Cozy Details/Counter Objects/Mug and Saucer 01/Hollow Ceramic
+01:01:33 | INFO: Blender create Mesh node 13 Cozy Details/Counter Objects/Mug and Saucer 01/Coffee
+01:01:33 | INFO: Blender create Mesh node 13 Cozy Details/Counter Objects/Mug and Saucer 01/Handle
+01:01:33 | INFO: Blender create Mesh node 13 Cozy Details/Counter Objects/Mug and Saucer 01/Saucer
+01:01:33 | INFO: Blender create Mesh node 13 Cozy Details/Counter Objects/Mug and Saucer 02/Hollow Ceramic
+01:01:33 | INFO: Blender create Mesh node 13 Cozy Details/Counter Objects/Mug and Saucer 02/Coffee
+01:01:33 | INFO: Blender create Mesh node 13 Cozy Details/Counter Objects/Mug and Saucer 02/Handle
+01:01:33 | INFO: Blender create Mesh node 13 Cozy Details/Counter Objects/Mug and Saucer 02/Saucer
+01:01:33 | INFO: Blender create Mesh node 13 Cozy Details/Counter Objects/Magazine 01/Page Block
+01:01:33 | INFO: Blender create Mesh node 13 Cozy Details/Counter Objects/Magazine 01/Back Cover
+01:01:33 | INFO: Blender create Mesh node 13 Cozy Details/Counter Objects/Magazine 01/Cover
+01:01:33 | INFO: Blender create Mesh node 13 Cozy Details/Counter Objects/Magazine 01/Cover Art
+01:01:33 | INFO: Blender create Mesh node 13 Cozy Details/Counter Objects/Magazine 02/Page Block
+01:01:33 | INFO: Blender create Mesh node 13 Cozy Details/Counter Objects/Magazine 02/Back Cover
+01:01:33 | INFO: Blender create Mesh node 13 Cozy Details/Counter Objects/Magazine 02/Cover
+01:01:33 | INFO: Blender create Mesh node 13 Cozy Details/Counter Objects/Magazine 02/Cover Art
+01:01:33 | INFO: Blender create Mesh node 13 Cozy Details/Plants/Counter Herb/Glazed Ceramic Pot
+01:01:33 | INFO: Blender create Mesh node 13 Cozy Details/Plants/Counter Herb/Soil
+01:01:33 | INFO: Blender create Mesh node 13 Cozy Details/Plants/Counter Herb/Pot Lip
+01:01:33 | INFO: Blender create Mesh node 13 Cozy Details/Plants/Counter Herb/Stems
+01:01:33 | INFO: Blender create Mesh node 13 Cozy Details/Plants/Counter Herb/Leaves
+01:01:33 | INFO: Blender create Mesh node 13 Cozy Details/Plants/Counter Herb/Pebbles
+01:01:33 | INFO: Blender create Mesh node 13 Cozy Details/Plants/Front Window Plant/Glazed Ceramic Pot
+01:01:33 | INFO: Blender create Mesh node 13 Cozy Details/Plants/Front Window Plant/Soil
+01:01:33 | INFO: Blender create Mesh node 13 Cozy Details/Plants/Front Window Plant/Pot Lip
+01:01:33 | INFO: Blender create Mesh node 13 Cozy Details/Plants/Front Window Plant/Stems
+01:01:33 | INFO: Blender create Mesh node 13 Cozy Details/Plants/Front Window Plant/Leaves
+01:01:33 | INFO: Blender create Mesh node 13 Cozy Details/Plants/Front Window Plant/Pebbles
+01:01:33 | INFO: Blender create Mesh node 13 Cozy Details/Pendant Lamps/Lamp 01/Ceiling Rose
+01:01:33 | INFO: Blender create Mesh node 13 Cozy Details/Pendant Lamps/Lamp 01/Cable
+01:01:33 | INFO: Blender create Mesh node 13 Cozy Details/Pendant Lamps/Lamp 01/Linen Shade
+01:01:33 | INFO: Blender create Mesh node 13 Cozy Details/Pendant Lamps/Lamp 01/Brass Shade Rim
+01:01:33 | INFO: Blender create Mesh node 13 Cozy Details/Pendant Lamps/Lamp 01/Warm Diffuser
+01:01:33 | INFO: Blender create Mesh node 13 Cozy Details/Pendant Lamps/Lamp 01/Brass Top
+01:01:33 | INFO: Blender create Mesh node 13 Cozy Details/Pendant Lamps/Lamp 02/Ceiling Rose
+01:01:33 | INFO: Blender create Mesh node 13 Cozy Details/Pendant Lamps/Lamp 02/Cable
+01:01:33 | INFO: Blender create Mesh node 13 Cozy Details/Pendant Lamps/Lamp 02/Linen Shade
+01:01:33 | INFO: Blender create Mesh node 13 Cozy Details/Pendant Lamps/Lamp 02/Brass Shade Rim
+01:01:33 | INFO: Blender create Mesh node 13 Cozy Details/Pendant Lamps/Lamp 02/Warm Diffuser
+01:01:33 | INFO: Blender create Mesh node 13 Cozy Details/Pendant Lamps/Lamp 02/Brass Top
+01:01:33 | INFO: Blender create Mesh node 13 Cozy Details/Entry Umbrella Stand/Weighted Base
+01:01:33 | INFO: Blender create Mesh node 13 Cozy Details/Entry Umbrella Stand/Brass Rings
+01:01:33 | INFO: Blender create Mesh node 13 Cozy Details/Entry Umbrella Stand/Brass Uprights
+01:01:33 | INFO: Blender create Mesh node 13 Cozy Details/Entry Umbrella Stand/Umbrella 01/Folded Fabric
+01:01:33 | INFO: Blender create Mesh node 13 Cozy Details/Entry Umbrella Stand/Umbrella 01/Shaft
+01:01:33 | INFO: Blender create Mesh node 13 Cozy Details/Entry Umbrella Stand/Umbrella 01/Hook
+01:01:33 | INFO: Blender create Mesh node 13 Cozy Details/Entry Umbrella Stand/Umbrella 01/Grip
+01:01:33 | INFO: Blender create Mesh node 13 Cozy Details/Entry Umbrella Stand/Umbrella 02/Folded Fabric
+01:01:33 | INFO: Blender create Mesh node 13 Cozy Details/Entry Umbrella Stand/Umbrella 02/Shaft
+01:01:33 | INFO: Blender create Mesh node 13 Cozy Details/Entry Umbrella Stand/Umbrella 02/Hook
+01:01:33 | INFO: Blender create Mesh node 13 Cozy Details/Entry Umbrella Stand/Umbrella 02/Grip
+01:01:33 | INFO: Blender create Mesh node 13 Cozy Details/Entry Umbrella Stand/Umbrella 03/Folded Fabric
+01:01:33 | INFO: Blender create Mesh node 13 Cozy Details/Entry Umbrella Stand/Umbrella 03/Shaft
+01:01:33 | INFO: Blender create Mesh node 13 Cozy Details/Entry Umbrella Stand/Umbrella 03/Hook
+01:01:33 | INFO: Blender create Mesh node 13 Cozy Details/Entry Umbrella Stand/Umbrella 03/Grip
+01:01:33 | INFO: Blender create Mesh node 13 Cozy Details/Entry Welcome Plaque/Walnut Backing
+01:01:33 | INFO: Blender create Mesh node 13 Cozy Details/Entry Welcome Plaque/Brass Border
+01:01:33 | INFO: Blender create Mesh node 13 Cozy Details/Entry Welcome Plaque/Face
+01:01:33 | INFO: Blender create Mesh node 13 Cozy Details/Entry Welcome Plaque/Cup Mark
+01:01:33 | INFO: Blender create Mesh node 13 Cozy Details/Entry Welcome Plaque/Cup Handle
+01:01:33 | INFO: Blender create Mesh node 13 Cozy Details/Entry Welcome Plaque/Steam Marks
+01:01:34 | INFO: glTF import finished in 2.02s
+Blender 4.5.15 LTS (hash 5afeabba6097 built 2026-10-22 01:35:27)
+Fra:1 Mem:80.39M (Peak 82.48M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Floor_Platform
+Fra:1 Mem:80.39M (Peak 82.48M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Left_Base
+Fra:1 Mem:82.48M (Peak 82.48M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Left_Upper_Band
+Fra:1 Mem:82.49M (Peak 82.49M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Front_Corner_Piers
+Fra:1 Mem:82.53M (Peak 82.53M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Rain outside the store
+Fra:1 Mem:82.53M (Peak 82.53M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Front_Pier_Bases
+Fra:1 Mem:82.54M (Peak 82.54M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Front_Fascia
+Fra:1 Mem:82.66M (Peak 82.66M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Fascia_Upper_Reveal
+Fra:1 Mem:82.67M (Peak 82.67M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Fascia_Lower_Reveal
+Fra:1 Mem:82.85M (Peak 82.85M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Canopy_Slab
+Fra:1 Mem:82.83M (Peak 82.85M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Parapet_Front
+Fra:1 Mem:82.90M (Peak 82.90M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Parapet_Sides
+Fra:1 Mem:82.89M (Peak 82.90M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Canopy_Underside
+Fra:1 Mem:82.89M (Peak 82.90M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Rooftop_Vent
+Fra:1 Mem:82.90M (Peak 82.90M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Vent_Cap
+Fra:1 Mem:82.90M (Peak 82.90M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Side_Panel_Seams
+Fra:1 Mem:82.90M (Peak 82.90M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Frame
+Fra:1 Mem:82.92M (Peak 82.92M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Leaf
+Fra:1 Mem:82.91M (Peak 82.92M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Handle
+Fra:1 Mem:82.92M (Peak 82.92M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Plate
+Fra:1 Mem:82.91M (Peak 82.92M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Louvers
+Fra:1 Mem:82.92M (Peak 82.92M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Elbow
+Fra:1 Mem:82.97M (Peak 82.97M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Subtle oden steam
+Fra:1 Mem:82.96M (Peak 82.97M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Head_Box
+Fra:1 Mem:83.00M (Peak 83.00M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Mist in the blue lamp
+Fra:1 Mem:83.02M (Peak 83.02M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Bottom_Rail
+Fra:1 Mem:82.96M (Peak 83.02M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Header_Trim
+Fra:1 Mem:82.97M (Peak 83.02M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Jambs
+Fra:1 Mem:82.99M (Peak 83.02M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Frame.001
+Fra:1 Mem:82.97M (Peak 83.02M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Quiet parapet.005
+Fra:1 Mem:82.99M (Peak 83.02M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Safety_Band
+Fra:1 Mem:82.98M (Peak 83.02M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Frame.002
+Fra:1 Mem:83.00M (Peak 83.02M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Glass.001
+Fra:1 Mem:83.01M (Peak 83.02M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Dark neighboring window.043
+Fra:1 Mem:83.02M (Peak 83.02M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Grip.001
+Fra:1 Mem:83.02M (Peak 83.02M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Dark neighboring window.042
+Fra:1 Mem:83.02M (Peak 83.02M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Safety_Band.001
+Fra:1 Mem:83.01M (Peak 83.02M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Sill
+Fra:1 Mem:83.03M (Peak 83.03M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Dark neighboring window.041
+Fra:1 Mem:83.02M (Peak 83.03M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Pane_01
+Fra:1 Mem:83.02M (Peak 83.03M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Water_Trails
+Fra:1 Mem:83.04M (Peak 83.04M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Dark neighboring window.040
+Fra:1 Mem:83.03M (Peak 83.04M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Pane_02
+Fra:1 Mem:83.05M (Peak 83.05M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Dark neighboring window.039
+Fra:1 Mem:83.04M (Peak 83.05M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Sill.001
+Fra:1 Mem:83.06M (Peak 83.06M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Pane_01.001
+Fra:1 Mem:83.05M (Peak 83.06M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Dark neighboring window.038
+Fra:1 Mem:83.04M (Peak 83.06M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Water_Trails.001
+Fra:1 Mem:83.09M (Peak 83.09M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Pane_02.001
+Fra:1 Mem:83.13M (Peak 83.13M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Dark neighboring window.037
+Fra:1 Mem:83.10M (Peak 83.13M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Dark neighboring window.036
+Fra:1 Mem:83.10M (Peak 83.13M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Pane_03
+Fra:1 Mem:83.09M (Peak 83.13M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Lower_Frost_Band.001
+Fra:1 Mem:83.09M (Peak 83.13M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Mount_Brackets
+Fra:1 Mem:83.08M (Peak 83.13M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Body_Reveal
+Fra:1 Mem:83.08M (Peak 83.13M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Cyan_Droplet
+Fra:1 Mem:83.09M (Peak 83.13M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Quiet parapet.004
+Fra:1 Mem:83.12M (Peak 83.13M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Coral_Wordmark
+Fra:1 Mem:83.13M (Peak 83.13M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Cyan_Digits
+Fra:1 Mem:83.13M (Peak 83.13M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Slab
+Fra:1 Mem:83.18M (Peak 83.18M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Curb
+Fra:1 Mem:83.16M (Peak 83.18M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Dark neighboring window.034
+Fra:1 Mem:83.17M (Peak 83.18M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Entry_Threshold
+Fra:1 Mem:83.15M (Peak 83.18M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Dark neighboring window.033
+Fra:1 Mem:83.17M (Peak 83.18M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Asphalt_Slab
+Fra:1 Mem:83.15M (Peak 83.18M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Drain_Castings
+Fra:1 Mem:83.16M (Peak 83.18M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Drain_Slots
+Fra:1 Mem:83.17M (Peak 83.18M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Dark neighboring window.031
+Fra:1 Mem:83.18M (Peak 83.18M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Puddle_01
+Fra:1 Mem:83.19M (Peak 83.19M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Dark neighboring window.030
+Fra:1 Mem:83.17M (Peak 83.19M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Puddle_03
+Fra:1 Mem:83.19M (Peak 83.19M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Background block 5
+Fra:1 Mem:83.18M (Peak 83.19M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Puddle_04
+Fra:1 Mem:83.18M (Peak 83.19M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Puddle_06
+Fra:1 Mem:83.18M (Peak 83.19M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Quiet parapet.003
+Fra:1 Mem:83.18M (Peak 83.19M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Puddle_07
+Fra:1 Mem:83.19M (Peak 83.19M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Puddle_08
+Fra:1 Mem:83.18M (Peak 83.19M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Puddle_09
+Fra:1 Mem:83.19M (Peak 83.19M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Puddle_10
+Fra:1 Mem:83.19M (Peak 83.19M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Dark neighboring window.029
+Fra:1 Mem:83.18M (Peak 83.19M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Puddle_12
+Fra:1 Mem:83.20M (Peak 83.20M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Pedestal
+Fra:1 Mem:83.22M (Peak 83.22M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Steel_Base
+Fra:1 Mem:83.21M (Peak 83.22M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Anchor_Bolts
+Fra:1 Mem:83.20M (Peak 83.22M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Lower_Sleeve
+Fra:1 Mem:83.22M (Peak 83.22M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Swept_Arm
+Fra:1 Mem:83.23M (Peak 83.23M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Dark neighboring window.026
+Fra:1 Mem:83.24M (Peak 83.24M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Dark neighboring window.025
+Fra:1 Mem:83.29M (Peak 83.29M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Dark neighboring window.024
+Fra:1 Mem:83.28M (Peak 83.29M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Shell
+Fra:1 Mem:83.30M (Peak 83.30M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Dark neighboring window.023
+Fra:1 Mem:83.28M (Peak 83.30M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Diffuser
+Fra:1 Mem:83.27M (Peak 83.30M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Dark neighboring window.022
+Fra:1 Mem:83.27M (Peak 83.30M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Metal Housing
+Fra:1 Mem:83.27M (Peak 83.30M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Dark neighboring window.021
+Fra:1 Mem:83.29M (Peak 83.30M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Metal Housing.001
+Fra:1 Mem:83.29M (Peak 83.30M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Warm Diffuser.001
+Fra:1 Mem:83.28M (Peak 83.30M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Background block 4
+Fra:1 Mem:83.28M (Peak 83.30M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | End Caps.001
+Fra:1 Mem:83.29M (Peak 83.30M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Warm Diffuser.002
+Fra:1 Mem:83.27M (Peak 83.30M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Quiet parapet.002
+Fra:1 Mem:83.28M (Peak 83.30M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | End Caps.002
+Fra:1 Mem:83.29M (Peak 83.30M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Metal Housing.003
+Fra:1 Mem:83.29M (Peak 83.30M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Dark neighboring window.020
+Fra:1 Mem:83.30M (Peak 83.30M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Dark neighboring window.019
+Fra:1 Mem:83.31M (Peak 83.31M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Dark neighboring window.018
+Fra:1 Mem:83.30M (Peak 83.31M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Back Panel
+Fra:1 Mem:83.31M (Peak 83.31M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Kick Panel
+Fra:1 Mem:83.32M (Peak 83.32M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Dark neighboring window.017
+Fra:1 Mem:83.32M (Peak 83.32M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Uprights
+Fra:1 Mem:83.31M (Peak 83.32M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Feet
+Fra:1 Mem:83.33M (Peak 83.33M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Dark neighboring window.016
+Fra:1 Mem:83.35M (Peak 83.35M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Shelf Edge Rails
+Fra:1 Mem:83.33M (Peak 83.35M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Shelf Edge Price Cards
+Fra:1 Mem:83.38M (Peak 83.38M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Background block 3
+Fra:1 Mem:83.36M (Peak 83.38M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Header Board
+Fra:1 Mem:83.38M (Peak 83.38M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Quiet parapet.001
+Fra:1 Mem:83.38M (Peak 83.38M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Header Markings
+Fra:1 Mem:83.39M (Peak 83.39M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Dark neighboring window.014
+Fra:1 Mem:83.37M (Peak 83.39M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Kick Panel.001
+Fra:1 Mem:83.38M (Peak 83.39M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Dark neighboring window.013
+Fra:1 Mem:83.38M (Peak 83.39M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Uprights.001
+Fra:1 Mem:83.37M (Peak 83.39M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Dark neighboring window.012
+Fra:1 Mem:83.40M (Peak 83.40M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Shelf Edge Rails.001
+Fra:1 Mem:83.37M (Peak 83.40M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Header Board.001
+Fra:1 Mem:83.38M (Peak 83.40M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Dark neighboring window.011
+Fra:1 Mem:83.47M (Peak 83.46M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Dark neighboring window.010
+Fra:1 Mem:83.42M (Peak 83.46M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Back Panel.002
+Fra:1 Mem:83.42M (Peak 83.46M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Dark neighboring window.009
+Fra:1 Mem:83.43M (Peak 83.46M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Uprights.002
+Fra:1 Mem:83.44M (Peak 83.46M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Feet.002
+Fra:1 Mem:83.45M (Peak 83.46M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Shelves.002
+Fra:1 Mem:83.45M (Peak 83.46M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Shelf Edge Price Cards.002
+Fra:1 Mem:83.47M (Peak 83.47M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Shelf Edge Card Rules.002
+Fra:1 Mem:83.49M (Peak 83.49M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Header Board.002
+Fra:1 Mem:83.49M (Peak 83.49M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Dark neighboring window.006
+Fra:1 Mem:83.51M (Peak 83.51M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Carton
+Fra:1 Mem:83.48M (Peak 83.51M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Graphic
+Fra:1 Mem:83.48M (Peak 83.51M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Carton.001
+Fra:1 Mem:83.48M (Peak 83.51M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Graphic.001
+Fra:1 Mem:83.50M (Peak 83.51M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Graphic.002
+Fra:1 Mem:83.53M (Peak 83.53M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Dark neighboring window.005
+Fra:1 Mem:83.54M (Peak 83.54M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Dark neighboring window.004
+Fra:1 Mem:83.54M (Peak 83.54M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Carton.003
+Fra:1 Mem:83.55M (Peak 83.55M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Dark neighboring window.003
+Fra:1 Mem:83.57M (Peak 83.57M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Dark neighboring window.002
+Fra:1 Mem:83.57M (Peak 83.57M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Dark neighboring window.001
+Fra:1 Mem:83.57M (Peak 83.57M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Carton.004
+Fra:1 Mem:83.57M (Peak 83.57M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Dark neighboring window
+Fra:1 Mem:83.60M (Peak 83.60M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Background block 1
+Fra:1 Mem:83.54M (Peak 83.60M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Street extends past the kit
+Fra:1 Mem:83.54M (Peak 83.60M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Oden task light
+Fra:1 Mem:83.55M (Peak 83.60M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Graphic.004
+Fra:1 Mem:83.52M (Peak 83.60M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Heat Seal
+Fra:1 Mem:83.53M (Peak 83.60M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Pouch.001
+Fra:1 Mem:83.53M (Peak 83.60M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Heat Seal.001
+Fra:1 Mem:83.53M (Peak 83.60M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Pendant / pool of warm reading light.001
+Fra:1 Mem:83.53M (Peak 83.60M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Graphic.006
+Fra:1 Mem:83.53M (Peak 83.60M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Pouch.002
+Fra:1 Mem:83.55M (Peak 83.60M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Heat Seal.002
+Fra:1 Mem:83.55M (Peak 83.60M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Graphic.007
+Fra:1 Mem:83.53M (Peak 83.60M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Heat Seal.003
+Fra:1 Mem:83.54M (Peak 83.60M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Carton.005
+Fra:1 Mem:83.54M (Peak 83.60M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Quiet blue roof rim
+Fra:1 Mem:83.54M (Peak 83.60M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Graphic.009
+Fra:1 Mem:83.55M (Peak 83.60M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Carton.006
+Fra:1 Mem:83.56M (Peak 83.60M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Gentle street bounce
+Fra:1 Mem:83.58M (Peak 83.60M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Cool streetlamp
+Fra:1 Mem:83.58M (Peak 83.60M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Aqua sign reflection
+Fra:1 Mem:83.55M (Peak 83.60M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Coral sign reflection
+Fra:1 Mem:83.56M (Peak 83.60M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Door canopy light
+Fra:1 Mem:83.56M (Peak 83.60M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Window bounce
+Fra:1 Mem:83.57M (Peak 83.60M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Amber window spill
+Fra:1 Mem:83.57M (Peak 83.60M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Warm shelves fill
+Fra:1 Mem:83.55M (Peak 83.60M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Graphic.011
+Fra:1 Mem:83.58M (Peak 83.60M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Body
+Fra:1 Mem:83.57M (Peak 83.60M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | 3000 K ceiling diffusion.002
+Fra:1 Mem:83.58M (Peak 83.60M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | 3000 K ceiling diffusion.001
+Fra:1 Mem:83.56M (Peak 83.60M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | 3000 K ceiling diffusion
+Fra:1 Mem:83.56M (Peak 83.60M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Body.001
+Fra:1 Mem:83.56M (Peak 83.60M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Steam Marks
+Fra:1 Mem:83.58M (Peak 83.60M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Lid.001
+Fra:1 Mem:83.59M (Peak 83.60M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Graphic.013
+Fra:1 Mem:83.63M (Peak 83.63M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Body.002
+Fra:1 Mem:83.62M (Peak 83.63M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Lid.002
+Fra:1 Mem:83.64M (Peak 83.64M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Graphic.014
+Fra:1 Mem:83.62M (Peak 83.64M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Body.003
+Fra:1 Mem:83.61M (Peak 83.64M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Lid.003
+Fra:1 Mem:83.61M (Peak 83.64M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Carton.008
+Fra:1 Mem:83.63M (Peak 83.65M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Graphic.016
+Fra:1 Mem:83.65M (Peak 83.65M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Cup Mark
+Fra:1 Mem:83.66M (Peak 83.66M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Carton.009
+Fra:1 Mem:83.65M (Peak 83.66M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Graphic.017
+Fra:1 Mem:83.66M (Peak 83.66M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Bottle
+Fra:1 Mem:83.65M (Peak 83.66M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Bottleneck
+Fra:1 Mem:83.67M (Peak 83.67M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Cap
+Fra:1 Mem:83.67M (Peak 83.67M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Label
+Fra:1 Mem:83.67M (Peak 83.67M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Bottle.001
+Fra:1 Mem:83.66M (Peak 83.67M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Brass Border
+Fra:1 Mem:83.67M (Peak 83.67M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Cap.001
+Fra:1 Mem:83.68M (Peak 83.68M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Label.001
+Fra:1 Mem:83.69M (Peak 83.69M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Carton.010
+Fra:1 Mem:83.68M (Peak 83.69M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Graphic.018
+Fra:1 Mem:83.69M (Peak 83.69M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Pouch.004
+Fra:1 Mem:83.72M (Peak 83.72M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Heat Seal.004
+Fra:1 Mem:83.72M (Peak 83.72M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Graphic.020
+Fra:1 Mem:83.71M (Peak 83.72M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Pouch.005
+Fra:1 Mem:83.71M (Peak 83.72M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Heat Seal.005
+Fra:1 Mem:83.72M (Peak 83.72M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Graphic.021
+Fra:1 Mem:83.71M (Peak 83.72M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Graphic.022
+Fra:1 Mem:83.71M (Peak 83.72M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Grip.004
+Fra:1 Mem:83.70M (Peak 83.72M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Graphic.023
+Fra:1 Mem:83.73M (Peak 83.73M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Carton.014
+Fra:1 Mem:83.76M (Peak 83.76M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Graphic.024
+Fra:1 Mem:83.76M (Peak 83.76M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Carton.015
+Fra:1 Mem:83.73M (Peak 83.76M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Hook.002
+Fra:1 Mem:83.73M (Peak 83.76M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Graphic.026
+Fra:1 Mem:83.77M (Peak 83.77M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Pouch.006
+Fra:1 Mem:83.77M (Peak 83.77M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Shaft.002
+Fra:1 Mem:83.76M (Peak 83.77M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Heat Seal.006
+Fra:1 Mem:83.79M (Peak 83.79M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Graphic.027
+Fra:1 Mem:83.76M (Peak 83.79M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Pouch.007
+Fra:1 Mem:83.76M (Peak 83.79M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Pouch.008
+Fra:1 Mem:83.77M (Peak 83.79M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Folded Fabric.002
+Fra:1 Mem:83.77M (Peak 83.79M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Heat Seal.008
+Fra:1 Mem:83.77M (Peak 83.79M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Graphic.029
+Fra:1 Mem:83.78M (Peak 83.79M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Pouch.009
+Fra:1 Mem:83.77M (Peak 83.79M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Heat Seal.009
+Fra:1 Mem:83.77M (Peak 83.79M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Carton.017
+Fra:1 Mem:83.78M (Peak 83.79M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Graphic.031
+Fra:1 Mem:83.79M (Peak 83.79M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Carton.018
+Fra:1 Mem:83.80M (Peak 83.80M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Graphic.032
+Fra:1 Mem:83.81M (Peak 83.81M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Graphic.033
+Fra:1 Mem:83.80M (Peak 83.81M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Body.004
+Fra:1 Mem:83.84M (Peak 83.84M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Lid.004
+Fra:1 Mem:83.83M (Peak 83.84M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Graphic.034
+Fra:1 Mem:83.84M (Peak 83.84M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Body.005
+Fra:1 Mem:83.83M (Peak 83.84M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Lid.005
+Fra:1 Mem:83.83M (Peak 83.84M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Hook.001
+Fra:1 Mem:83.84M (Peak 83.84M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Lid.006
+Fra:1 Mem:83.84M (Peak 83.84M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Graphic.036
+Fra:1 Mem:83.85M (Peak 83.85M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Body.007
+Fra:1 Mem:83.85M (Peak 83.85M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Lid.007
+Fra:1 Mem:83.84M (Peak 83.85M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Graphic.037
+Fra:1 Mem:83.86M (Peak 83.86M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Carton.020
+Fra:1 Mem:83.87M (Peak 83.87M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Shaft.001
+Fra:1 Mem:83.89M (Peak 83.89M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Carton.021
+Fra:1 Mem:83.90M (Peak 83.90M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Graphic.039
+Fra:1 Mem:83.90M (Peak 83.90M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Bottle.002
+Fra:1 Mem:83.90M (Peak 83.90M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Folded Fabric.001
+Fra:1 Mem:83.90M (Peak 83.90M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Cap.002
+Fra:1 Mem:83.90M (Peak 83.90M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Label.002
+Fra:1 Mem:83.89M (Peak 83.90M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Grip.002
+Fra:1 Mem:83.90M (Peak 83.90M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Bottleneck.003
+Fra:1 Mem:83.92M (Peak 83.92M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Cap.003
+Fra:1 Mem:83.92M (Peak 83.92M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Hook
+Fra:1 Mem:83.93M (Peak 83.93M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Label.003
+Fra:1 Mem:83.92M (Peak 83.93M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Carton.022
+Fra:1 Mem:83.92M (Peak 83.93M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Graphic.040
+Fra:1 Mem:83.95M (Peak 83.95M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Shaft
+Fra:1 Mem:83.95M (Peak 83.95M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Carton.023
+Fra:1 Mem:83.97M (Peak 83.97M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Graphic.041
+Fra:1 Mem:83.95M (Peak 83.97M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Heat Seal.010
+Fra:1 Mem:83.94M (Peak 83.97M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Graphic.042
+Fra:1 Mem:83.95M (Peak 83.97M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Pouch.011
+Fra:1 Mem:83.97M (Peak 83.97M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Heat Seal.011
+Fra:1 Mem:83.97M (Peak 83.97M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Graphic.043
+Fra:1 Mem:83.96M (Peak 83.97M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Brass Uprights
+Fra:1 Mem:83.95M (Peak 83.97M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Graphic.045
+Fra:1 Mem:83.96M (Peak 83.97M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Carton.026
+Fra:1 Mem:84.01M (Peak 84.01M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Graphic.046
+Fra:1 Mem:84.03M (Peak 84.03M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Carton.027
+Fra:1 Mem:84.03M (Peak 84.03M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Graphic.047
+Fra:1 Mem:84.04M (Peak 84.04M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Pouch.012
+Fra:1 Mem:84.01M (Peak 84.04M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Brass Rings
+Fra:1 Mem:84.05M (Peak 84.05M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Heat Seal.012
+Fra:1 Mem:84.05M (Peak 84.05M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Graphic.049
+Fra:1 Mem:84.04M (Peak 84.05M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Pouch.013
+Fra:1 Mem:84.04M (Peak 84.05M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Heat Seal.013
+Fra:1 Mem:84.05M (Peak 84.05M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Graphic.050
+Fra:1 Mem:84.07M (Peak 84.07M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Pouch.014
+Fra:1 Mem:84.07M (Peak 84.07M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Weighted Base
+Fra:1 Mem:84.07M (Peak 84.07M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Pouch.015
+Fra:1 Mem:84.09M (Peak 84.09M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Heat Seal.015
+Fra:1 Mem:84.10M (Peak 84.10M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Graphic.052
+Fra:1 Mem:84.11M (Peak 84.11M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Carton.029
+Fra:1 Mem:84.11M (Peak 84.11M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Brass Top.001
+Fra:1 Mem:84.10M (Peak 84.11M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Carton.030
+Fra:1 Mem:84.10M (Peak 84.11M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Graphic.054
+Fra:1 Mem:84.12M (Peak 84.12M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Carton.031
+Fra:1 Mem:84.11M (Peak 84.12M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Warm Diffuser.005
+Fra:1 Mem:84.11M (Peak 84.12M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Body.008
+Fra:1 Mem:84.15M (Peak 84.15M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Lid.008
+Fra:1 Mem:84.15M (Peak 84.15M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Graphic.056
+Fra:1 Mem:84.16M (Peak 84.16M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Body.009
+Fra:1 Mem:84.16M (Peak 84.16M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Lid.009
+Fra:1 Mem:84.17M (Peak 84.17M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Graphic.057
+Fra:1 Mem:84.14M (Peak 84.17M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Body.010
+Fra:1 Mem:84.14M (Peak 84.17M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Lid.010
+Fra:1 Mem:84.16M (Peak 84.17M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Graphic.058
+Fra:1 Mem:84.18M (Peak 84.18M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Body.011
+Fra:1 Mem:84.17M (Peak 84.18M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Lid.011
+Fra:1 Mem:84.16M (Peak 84.18M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Graphic.059
+Fra:1 Mem:84.18M (Peak 84.18M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Graphic.060
+Fra:1 Mem:84.20M (Peak 84.20M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Linen Shade.001
+Fra:1 Mem:84.20M (Peak 84.20M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Carton.033
+Fra:1 Mem:84.24M (Peak 84.24M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Graphic.061
+Fra:1 Mem:84.21M (Peak 84.24M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Bottle.004
+Fra:1 Mem:84.22M (Peak 84.24M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Bottleneck.004
+Fra:1 Mem:84.22M (Peak 84.24M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Label.004
+Fra:1 Mem:84.24M (Peak 84.24M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Bottle.005
+Fra:1 Mem:84.25M (Peak 84.25M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Cable.001
+Fra:1 Mem:84.25M (Peak 84.25M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Bottleneck.005
+Fra:1 Mem:84.26M (Peak 84.26M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Cap.005
+Fra:1 Mem:84.27M (Peak 84.27M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Label.005
+Fra:1 Mem:84.28M (Peak 84.28M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Carton.034
+Fra:1 Mem:84.27M (Peak 84.28M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Graphic.062
+Fra:1 Mem:84.27M (Peak 84.28M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Ceiling Rose.001
+Fra:1 Mem:84.28M (Peak 84.28M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Carton.035
+Fra:1 Mem:84.28M (Peak 84.28M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Pouch.016
+Fra:1 Mem:84.30M (Peak 84.30M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Heat Seal.016
+Fra:1 Mem:84.29M (Peak 84.30M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Graphic.064
+Fra:1 Mem:84.31M (Peak 84.31M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Pouch.017
+Fra:1 Mem:84.28M (Peak 84.31M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Brass Top
+Fra:1 Mem:84.28M (Peak 84.31M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Heat Seal.017
+Fra:1 Mem:84.29M (Peak 84.31M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Enamel Cabinet
+Fra:1 Mem:84.29M (Peak 84.31M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Warm Diffuser.004
+Fra:1 Mem:84.31M (Peak 84.31M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Insulated Liner
+Fra:1 Mem:84.34M (Peak 84.34M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Sliding Frame
+Fra:1 Mem:84.43M (Peak 84.43M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Glazing
+Fra:1 Mem:84.37M (Peak 84.43M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Brass Shade Rim
+Fra:1 Mem:84.37M (Peak 84.43M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Handle.001
+Fra:1 Mem:84.37M (Peak 84.43M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Glazing.001
+Fra:1 Mem:84.37M (Peak 84.43M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Handle.002
+Fra:1 Mem:84.45M (Peak 84.45M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Front Graphic
+Fra:1 Mem:84.38M (Peak 84.45M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Linen Shade
+Fra:1 Mem:84.47M (Peak 84.47M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Recessed Toe Kick
+Fra:1 Mem:84.49M (Peak 84.49M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Counter Apron
+Fra:1 Mem:84.46M (Peak 84.49M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Face Inset
+Fra:1 Mem:84.46M (Peak 84.49M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Fluted Face
+Fra:1 Mem:84.54M (Peak 84.54M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Base
+Fra:1 Mem:84.55M (Peak 84.55M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Display
+Fra:1 Mem:84.55M (Peak 84.55M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Cable
+Fra:1 Mem:84.50M (Peak 84.55M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Customer Screen
+Fra:1 Mem:84.51M (Peak 84.55M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Payment Keypad
+Fra:1 Mem:84.52M (Peak 84.55M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Steel Body
+Fra:1 Mem:84.54M (Peak 84.55M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Broth Tray
+Fra:1 Mem:84.56M (Peak 84.56M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Tray Rim
+Fra:1 Mem:84.53M (Peak 84.56M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Dividers
+Fra:1 Mem:84.57M (Peak 84.57M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Control Knob
+Fra:1 Mem:84.58M (Peak 84.58M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Heat Lamp
+Fra:1 Mem:84.59M (Peak 84.59M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Front Label
+Fra:1 Mem:84.57M (Peak 84.59M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Pebbles.001
+Fra:1 Mem:84.57M (Peak 84.59M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Rubber Grip
+Fra:1 Mem:84.60M (Peak 84.60M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Daikon
+Fra:1 Mem:84.59M (Peak 84.60M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Eggs
+Fra:1 Mem:84.61M (Peak 84.61M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Skewers
+Fra:1 Mem:84.70M (Peak 84.70M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Left Base
+Fra:1 Mem:84.66M (Peak 84.70M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Left Brass Bead
+Fra:1 Mem:84.65M (Peak 84.70M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Left Skirting
+Fra:1 Mem:84.66M (Peak 84.70M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Left Stiles
+Fra:1 Mem:84.66M (Peak 84.70M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Rear Base
+Fra:1 Mem:84.78M (Peak 84.78M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Stems.001
+Fra:1 Mem:84.76M (Peak 84.78M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Rear Cap
+Fra:1 Mem:84.75M (Peak 84.78M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Rounded Front Lip
+Fra:1 Mem:84.76M (Peak 84.78M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Brass Edge
+Fra:1 Mem:84.74M (Peak 84.78M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Brass Brackets
+Fra:1 Mem:84.81M (Peak 84.81M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Bracket Plate
+Fra:1 Mem:84.77M (Peak 84.81M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Fixing Screws
+Fra:1 Mem:84.79M (Peak 84.81M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Shaped Walnut Seat
+Fra:1 Mem:84.81M (Peak 84.81M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Pot Lip.001
+Fra:1 Mem:84.82M (Peak 84.82M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Tapered Look Legs
+Fra:1 Mem:84.79M (Peak 84.82M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Rubber Feet
+Fra:1 Mem:84.81M (Peak 84.82M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Brass Footrest
+Fra:1 Mem:84.83M (Peak 84.83M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Shaped Walnut Seat.001
+Fra:1 Mem:84.85M (Peak 84.85M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Soil.001
+Fra:1 Mem:84.85M (Peak 84.85M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Tapered Look Legs.001
+Fra:1 Mem:84.87M (Peak 84.87M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Rubber Feet.001
+Fra:1 Mem:84.88M (Peak 84.88M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Hollow Ceramic
+Fra:1 Mem:84.91M (Peak 84.91M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Coffee
+Fra:1 Mem:84.93M (Peak 84.93M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Handle.003
+Fra:1 Mem:84.95M (Peak 84.95M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Glazed Ceramic Pot.001
+Fra:1 Mem:84.98M (Peak 84.98M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Saucer
+Fra:1 Mem:84.97M (Peak 84.98M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Handle.004
+Fra:1 Mem:85.00M (Peak 85.00M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Saucer.001
+Fra:1 Mem:85.04M (Peak 85.04M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Page Block
+Fra:1 Mem:85.07M (Peak 85.07M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Back Cover
+Fra:1 Mem:85.06M (Peak 85.07M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Cover
+Fra:1 Mem:85.08M (Peak 85.08M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Cover Art
+Fra:1 Mem:85.09M (Peak 85.09M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Page Block.001
+Fra:1 Mem:85.10M (Peak 85.10M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Back Cover.001
+Fra:1 Mem:85.09M (Peak 85.10M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Glazed Ceramic Pot
+Fra:1 Mem:85.04M (Peak 85.10M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Soil
+Fra:1 Mem:85.12M (Peak 85.12M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Pot Lip
+Fra:1 Mem:85.15M (Peak 85.15M) | Time:00:00.26 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Stems
+Fra:1 Mem:85.15M (Peak 85.15M) | Time:00:00.26 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Leaves
+Fra:1 Mem:85.15M (Peak 85.15M) | Time:00:00.26 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Initializing
+Fra:1 Mem:79.07M (Peak 85.15M) | Time:00:00.27 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Updating Images | Loading oak_normal_gl.png
+Fra:1 Mem:79.07M (Peak 85.15M) | Time:00:00.27 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Updating Images | Loading tile_orm.png
+Fra:1 Mem:103.10M (Peak 111.10M) | Time:00:00.43 | Mem:4.00M, Peak:4.00M | RAIN 24 / A warm place in the rain, ViewLayer | Updating Images | Loading oak_orm.png
+Fra:1 Mem:103.09M (Peak 111.10M) | Time:00:00.43 | Mem:8.00M, Peak:8.00M | RAIN 24 / A warm place in the rain, ViewLayer | Updating Images | Loading tile_normal_gl.png
+Fra:1 Mem:115.10M (Peak 119.11M) | Time:00:00.45 | Mem:12.00M, Peak:12.00M | RAIN 24 / A warm place in the rain, ViewLayer | Updating Images | Loading facade_basecolor.png
+Fra:1 Mem:115.09M (Peak 119.11M) | Time:00:00.45 | Mem:16.00M, Peak:16.00M | RAIN 24 / A warm place in the rain, ViewLayer | Updating Images | Loading facade_orm.png
+Fra:1 Mem:119.09M (Peak 123.10M) | Time:00:00.45 | Mem:20.00M, Peak:20.00M | RAIN 24 / A warm place in the rain, ViewLayer | Updating Images | Loading facade_normal_gl.png
+Fra:1 Mem:123.09M (Peak 127.10M) | Time:00:00.45 | Mem:24.00M, Peak:24.00M | RAIN 24 / A warm place in the rain, ViewLayer | Updating Images | Loading asphalt_basecolor.png
+Fra:1 Mem:127.09M (Peak 131.10M) | Time:00:00.48 | Mem:28.00M, Peak:28.00M | RAIN 24 / A warm place in the rain, ViewLayer | Updating Images | Loading oak_basecolor.png
+Fra:1 Mem:131.09M (Peak 135.10M) | Time:00:00.48 | Mem:32.00M, Peak:32.00M | RAIN 24 / A warm place in the rain, ViewLayer | Updating Images | Loading asphalt_orm.png
+Fra:1 Mem:135.09M (Peak 139.10M) | Time:00:00.49 | Mem:36.00M, Peak:36.00M | RAIN 24 / A warm place in the rain, ViewLayer | Updating Images | Loading asphalt_normal_gl.png
+Fra:1 Mem:151.12M (Peak 155.13M) | Time:00:00.52 | Mem:40.00M, Peak:40.00M | RAIN 24 / A warm place in the rain, ViewLayer | Updating Images | Loading label_tea_normal_gl.png
+Fra:1 Mem:147.11M (Peak 155.13M) | Time:00:00.52 | Mem:44.00M, Peak:44.00M | RAIN 24 / A warm place in the rain, ViewLayer | Updating Images | Loading label_pantry_basecolor.png
+Fra:1 Mem:151.10M (Peak 155.13M) | Time:00:00.53 | Mem:48.00M, Peak:48.00M | RAIN 24 / A warm place in the rain, ViewLayer | Updating Images | Loading label_pantry_orm.png
+Fra:1 Mem:147.09M (Peak 155.13M) | Time:00:00.53 | Mem:52.00M, Peak:52.00M | RAIN 24 / A warm place in the rain, ViewLayer | Updating Images | Loading label_pantry_normal_gl.png
+Fra:1 Mem:155.09M (Peak 159.10M) | Time:00:00.54 | Mem:56.00M, Peak:56.00M | RAIN 24 / A warm place in the rain, ViewLayer | Updating Images | Loading label_snack_basecolor.png
+Fra:1 Mem:163.10M (Peak 163.10M) | Time:00:00.55 | Mem:60.00M, Peak:60.00M | RAIN 24 / A warm place in the rain, ViewLayer | Updating Images | Loading label_tea_orm.png
+Fra:1 Mem:171.11M (Peak 175.12M) | Time:00:00.56 | Mem:64.00M, Peak:64.00M | RAIN 24 / A warm place in the rain, ViewLayer | Updating Images | Loading label_snack_orm.png
+Fra:1 Mem:171.10M (Peak 175.12M) | Time:00:00.56 | Mem:68.00M, Peak:68.00M | RAIN 24 / A warm place in the rain, ViewLayer | Updating Images | Loading label_snack_normal_gl.png
+Fra:1 Mem:171.09M (Peak 175.12M) | Time:00:00.56 | Mem:72.00M, Peak:72.00M | RAIN 24 / A warm place in the rain, ViewLayer | Updating Images | Loading label_tea_basecolor.png
+Fra:1 Mem:155.50M (Peak 179.10M) | Time:00:00.61 | Mem:96.00M, Peak:96.00M | RAIN 24 / A warm place in the rain, ViewLayer | Waiting for render to start
+Fra:1 Mem:155.50M (Peak 179.10M) | Time:00:00.61 | Mem:96.00M, Peak:96.00M | RAIN 24 / A warm place in the rain, ViewLayer | Updating Scene
+Fra:1 Mem:155.50M (Peak 179.10M) | Time:00:00.61 | Mem:96.00M, Peak:96.00M | RAIN 24 / A warm place in the rain, ViewLayer | Updating Shaders
+Fra:1 Mem:155.51M (Peak 179.10M) | Time:00:00.61 | Mem:96.00M, Peak:96.00M | RAIN 24 / A warm place in the rain, ViewLayer | Loading render kernels (may take a few minutes the first time)
+Fra:1 Mem:155.63M (Peak 179.10M) | Time:00:00.61 | Mem:96.04M, Peak:96.04M | RAIN 24 / A warm place in the rain, ViewLayer | Updating Procedurals
+Fra:1 Mem:155.63M (Peak 179.10M) | Time:00:00.61 | Mem:96.04M, Peak:96.04M | RAIN 24 / A warm place in the rain, ViewLayer | Updating Background
+Fra:1 Mem:155.63M (Peak 179.10M) | Time:00:00.61 | Mem:96.04M, Peak:96.04M | RAIN 24 / A warm place in the rain, ViewLayer | Updating Camera
+Fra:1 Mem:155.63M (Peak 179.10M) | Time:00:00.61 | Mem:96.04M, Peak:96.04M | RAIN 24 / A warm place in the rain, ViewLayer | Updating Meshes Flags
+Fra:1 Mem:155.63M (Peak 179.10M) | Time:00:00.61 | Mem:96.04M, Peak:96.04M | RAIN 24 / A warm place in the rain, ViewLayer | Updating Objects
+Fra:1 Mem:155.63M (Peak 179.10M) | Time:00:00.62 | Mem:96.04M, Peak:96.04M | RAIN 24 / A warm place in the rain, ViewLayer | Updating Objects | Copying Transformations to device
+Fra:1 Mem:155.75M (Peak 179.10M) | Time:00:00.62 | Mem:96.16M, Peak:96.16M | RAIN 24 / A warm place in the rain, ViewLayer | Updating Particle Systems
+Fra:1 Mem:155.75M (Peak 179.10M) | Time:00:00.62 | Mem:96.16M, Peak:96.16M | RAIN 24 / A warm place in the rain, ViewLayer | Updating Particle Systems | Copying Particles to device
+Fra:1 Mem:155.75M (Peak 179.10M) | Time:00:00.62 | Mem:96.16M, Peak:96.16M | RAIN 24 / A warm place in the rain, ViewLayer | Updating Meshes
+Fra:1 Mem:155.86M (Peak 179.10M) | Time:00:00.62 | Mem:96.16M, Peak:96.16M | RAIN 24 / A warm place in the rain, ViewLayer | Updating Objects | Applying Static Transformations
+Fra:1 Mem:155.86M (Peak 179.10M) | Time:00:00.62 | Mem:96.16M, Peak:96.16M | RAIN 24 / A warm place in the rain, ViewLayer | Updating Mesh | Computing attributes
+Fra:1 Mem:156.50M (Peak 179.10M) | Time:00:00.63 | Mem:96.20M, Peak:96.20M | RAIN 24 / A warm place in the rain, ViewLayer | Updating Mesh | Copying Attributes to device
+Fra:1 Mem:156.43M (Peak 179.10M) | Time:00:00.63 | Mem:96.74M, Peak:96.74M | RAIN 24 / A warm place in the rain, ViewLayer | Updating Geometry BVH 13 Cozy Details/Plants/Front Window Plant/Leaves 10/9 | Building BVH
+Fra:1 Mem:156.43M (Peak 179.10M) | Time:00:00.63 | Mem:96.74M, Peak:96.74M | RAIN 24 / A warm place in the rain, ViewLayer | Updating Geometry BVH 09 Grocery/Grocery Set 03/Tier 1/03 Box/Carton 2/9 | Building BVH
+Fra:1 Mem:156.43M (Peak 179.10M) | Time:00:00.63 | Mem:96.74M, Peak:96.74M | RAIN 24 / A warm place in the rain, ViewLayer | Updating Geometry BVH 09 Grocery/Grocery Set 03/Tier 2/02 Pouch/Pouch 3/9 | Building BVH
+Fra:1 Mem:156.43M (Peak 179.10M) | Time:00:00.63 | Mem:96.74M, Peak:96.74M | RAIN 24 / A warm place in the rain, ViewLayer | Updating Geometry BVH 09 Grocery/Grocery Set 03/Tier 3/01 Can/Body 4/9 | Building BVH
+Fra:1 Mem:156.43M (Peak 179.10M) | Time:00:00.63 | Mem:96.74M, Peak:96.74M | RAIN 24 / A warm place in the rain, ViewLayer | Updating Geometry BVH 09 Grocery/Grocery Set 03/Tier 4/06 Pouch/Pouch 5/9 | Building BVH
+Fra:1 Mem:156.43M (Peak 179.10M) | Time:00:00.63 | Mem:96.74M, Peak:96.74M | RAIN 24 / A warm place in the rain, ViewLayer | Updating Geometry BVH 13 Cozy Details/Counter Objects/Magazine 01/Cover Art 6/9 | Building BVH
+Fra:1 Mem:156.43M (Peak 179.10M) | Time:00:00.65 | Mem:96.75M, Peak:96.75M | RAIN 24 / A warm place in the rain, ViewLayer | Updating Geometry BVH 13 Cozy Details/Counter Objects/Magazine 01/Cover Art 6/9 | Building BVH 0%
+Fra:1 Mem:156.43M (Peak 179.10M) | Time:00:00.65 | Mem:96.77M, Peak:96.77M | RAIN 24 / A warm place in the rain, ViewLayer | Updating Geometry BVH 13 Cozy Details/Plants/Front Window Plant/Stems 9/9 | Building BVH
+Fra:1 Mem:156.43M (Peak 179.10M) | Time:00:00.65 | Mem:96.77M, Peak:96.77M | RAIN 24 / A warm place in the rain, ViewLayer | Updating Geometry BVH 13 Cozy Details/Plants/Counter Herb/Leaves 8/9 | Building BVH
+Fra:1 Mem:156.43M (Peak 179.10M) | Time:00:00.65 | Mem:96.80M, Peak:96.81M | RAIN 24 / A warm place in the rain, ViewLayer | Updating Scene BVH | Building
+Fra:1 Mem:156.44M (Peak 179.10M) | Time:00:00.65 | Mem:96.80M, Peak:96.81M | RAIN 24 / A warm place in the rain, ViewLayer | Updating Scene BVH | Building BVH
+Fra:1 Mem:156.44M (Peak 179.10M) | Time:00:00.66 | Mem:97.97M, Peak:98.50M | RAIN 24 / A warm place in the rain, ViewLayer | Updating Scene BVH | Copying BVH to device
+Fra:1 Mem:156.44M (Peak 179.10M) | Time:00:00.66 | Mem:97.97M, Peak:98.50M | RAIN 24 / A warm place in the rain, ViewLayer | Updating Mesh | Computing normals
+Fra:1 Mem:157.67M (Peak 179.10M) | Time:00:00.67 | Mem:97.97M, Peak:98.50M | RAIN 24 / A warm place in the rain, ViewLayer | Updating Mesh | Copying Mesh to device
+Fra:1 Mem:157.67M (Peak 179.10M) | Time:00:00.67 | Mem:99.20M, Peak:99.20M | RAIN 24 / A warm place in the rain, ViewLayer | Updating Objects Flags
+Fra:1 Mem:157.67M (Peak 179.10M) | Time:00:00.67 | Mem:99.20M, Peak:99.20M | RAIN 24 / A warm place in the rain, ViewLayer | Updating Primitive Offsets
+Fra:1 Mem:157.67M (Peak 179.10M) | Time:00:00.67 | Mem:99.20M, Peak:99.20M | RAIN 24 / A warm place in the rain, ViewLayer | Updating Images
+Fra:1 Mem:157.67M (Peak 179.10M) | Time:00:00.67 | Mem:99.20M, Peak:99.20M | RAIN 24 / A warm place in the rain, ViewLayer | Updating Camera Volume
+Fra:1 Mem:157.67M (Peak 179.10M) | Time:00:00.67 | Mem:99.20M, Peak:99.20M | RAIN 24 / A warm place in the rain, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:157.67M (Peak 179.10M) | Time:00:00.67 | Mem:99.28M, Peak:99.28M | RAIN 24 / A warm place in the rain, ViewLayer | Updating Lights
+Fra:1 Mem:157.67M (Peak 179.10M) | Time:00:00.67 | Mem:99.28M, Peak:99.28M | RAIN 24 / A warm place in the rain, ViewLayer | Updating Lights | Computing tree
+Fra:1 Mem:157.78M (Peak 179.10M) | Time:00:00.67 | Mem:99.39M, Peak:99.39M | RAIN 24 / A warm place in the rain, ViewLayer | Updating Integrator
+Fra:1 Mem:157.78M (Peak 179.10M) | Time:00:00.67 | Mem:99.39M, Peak:99.39M | RAIN 24 / A warm place in the rain, ViewLayer | Updating Film
+Fra:1 Mem:157.78M (Peak 179.10M) | Time:00:00.67 | Mem:99.31M, Peak:99.39M | RAIN 24 / A warm place in the rain, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:157.78M (Peak 179.10M) | Time:00:00.67 | Mem:99.40M, Peak:99.40M | RAIN 24 / A warm place in the rain, ViewLayer | Updating Baking
+Fra:1 Mem:157.78M (Peak 179.10M) | Time:00:00.67 | Mem:99.40M, Peak:99.40M | RAIN 24 / A warm place in the rain, ViewLayer | Updating Device | Writing constant memory
+Fra:1 Mem:157.79M (Peak 179.10M) | Time:00:00.67 | Mem:99.40M, Peak:99.40M | RAIN 24 / A warm place in the rain, ViewLayer | Loading denoising kernels (may take a few minutes the first time)
+Fra:1 Mem:157.79M (Peak 179.10M) | Time:00:00.67 | Mem:99.40M, Peak:99.40M | RAIN 24 / A warm place in the rain, ViewLayer | Sample 0/12
+Fra:1 Mem:181.90M (Peak 181.90M) | Time:00:02.63 | Remaining:00:21.20 | Mem:123.46M, Peak:123.46M | RAIN 24 / A warm place in the rain, ViewLayer | Sample 1/12
+Fra:1 Mem:192.03M (Peak 207.22M) | Time:00:21.16 | Mem:123.46M, Peak:123.46M | RAIN 24 / A warm place in the rain, ViewLayer | Sample 12/12
+Fra:1 Mem:192.03M (Peak 207.22M) | Time:00:21.16 | Mem:123.46M, Peak:123.46M | RAIN 24 / A warm place in the rain, ViewLayer | Finished
+Fra:1 Mem:67.41M (Peak 207.22M) | Time:00:21.17 | Compositing
+Saved: 'C:\Users\cds\Documents\Codex\2026-11-20\3d-midjourney-tripo-meshy-3d-pbr\work\v2\cozy-draft-exterior.png'
+Time: 00:21.65 (Saving: 00:00.43)
+
+Fra:1 Mem:82.74M (Peak 84.41M) | Time:00:00.15 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Floor_Platform
+Fra:1 Mem:82.74M (Peak 84.41M) | Time:00:00.15 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Left
+Fra:1 Mem:82.75M (Peak 84.41M) | Time:00:00.15 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Left_Base
+Fra:1 Mem:82.77M (Peak 84.41M) | Time:00:00.15 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Left_Upper_Band
+Fra:1 Mem:82.77M (Peak 84.41M) | Time:00:00.15 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Right
+Fra:1 Mem:82.77M (Peak 84.41M) | Time:00:00.15 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Right_Base
+Fra:1 Mem:82.79M (Peak 84.41M) | Time:00:00.15 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Right_Upper_Band
+Fra:1 Mem:82.77M (Peak 84.41M) | Time:00:00.15 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Front_Corner_Piers
+Fra:1 Mem:82.78M (Peak 84.41M) | Time:00:00.15 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Front_Pier_Bases
+Fra:1 Mem:82.79M (Peak 84.41M) | Time:00:00.15 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Front_Fascia
+Fra:1 Mem:82.79M (Peak 84.41M) | Time:00:00.15 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Fascia_Upper_Reveal
+Fra:1 Mem:82.79M (Peak 84.41M) | Time:00:00.15 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Fascia_Lower_Reveal
+Fra:1 Mem:82.79M (Peak 84.41M) | Time:00:00.15 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Canopy_Slab
+Fra:1 Mem:82.79M (Peak 84.41M) | Time:00:00.15 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Parapet_Front
+Fra:1 Mem:82.79M (Peak 84.41M) | Time:00:00.15 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Parapet_Back
+Fra:1 Mem:82.79M (Peak 84.41M) | Time:00:00.15 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Parapet_Sides
+Fra:1 Mem:82.80M (Peak 84.41M) | Time:00:00.15 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Canopy_Underside
+Fra:1 Mem:82.81M (Peak 84.41M) | Time:00:00.15 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Rooftop_Vent
+Fra:1 Mem:82.82M (Peak 84.41M) | Time:00:00.15 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Vent_Cap
+Fra:1 Mem:82.82M (Peak 84.41M) | Time:00:00.15 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Side_Panel_Seams
+Fra:1 Mem:82.84M (Peak 84.41M) | Time:00:00.15 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Frame
+Fra:1 Mem:82.82M (Peak 84.41M) | Time:00:00.15 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Leaf
+Fra:1 Mem:82.81M (Peak 84.41M) | Time:00:00.15 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Vertical
+Fra:1 Mem:82.87M (Peak 84.41M) | Time:00:00.15 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Elbow
+Fra:1 Mem:82.87M (Peak 84.41M) | Time:00:00.15 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Clips
+Fra:1 Mem:82.85M (Peak 84.41M) | Time:00:00.15 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Head_Box
+Fra:1 Mem:82.87M (Peak 84.41M) | Time:00:00.16 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Bottom_Rail
+Fra:1 Mem:82.88M (Peak 84.41M) | Time:00:00.16 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Header_Trim
+Fra:1 Mem:82.87M (Peak 84.41M) | Time:00:00.16 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Motion_Sensor
+Fra:1 Mem:82.87M (Peak 84.41M) | Time:00:00.16 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Frame.001
+Fra:1 Mem:82.90M (Peak 84.41M) | Time:00:00.16 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Glass
+Fra:1 Mem:82.91M (Peak 84.41M) | Time:00:00.16 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Grip
+Fra:1 Mem:82.92M (Peak 84.41M) | Time:00:00.16 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Safety_Band
+Fra:1 Mem:82.90M (Peak 84.41M) | Time:00:00.16 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Frame.002
+Fra:1 Mem:82.91M (Peak 84.41M) | Time:00:00.16 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Glass.001
+Fra:1 Mem:82.92M (Peak 84.41M) | Time:00:00.16 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Grip.001
+Fra:1 Mem:82.94M (Peak 84.41M) | Time:00:00.16 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Safety_Band.001
+Fra:1 Mem:82.92M (Peak 84.41M) | Time:00:00.16 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Entry_Mat
+Fra:1 Mem:82.93M (Peak 84.41M) | Time:00:00.16 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Sill
+Fra:1 Mem:82.93M (Peak 84.41M) | Time:00:00.16 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Frame.003
+Fra:1 Mem:82.93M (Peak 84.41M) | Time:00:00.16 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Safety_Dots
+Fra:1 Mem:82.96M (Peak 84.41M) | Time:00:00.16 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Pane_02
+Fra:1 Mem:82.97M (Peak 84.41M) | Time:00:00.16 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Lower_Frost_Band
+Fra:1 Mem:82.96M (Peak 84.41M) | Time:00:00.16 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Sill.001
+Fra:1 Mem:82.96M (Peak 84.41M) | Time:00:00.16 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Frame.004
+Fra:1 Mem:82.96M (Peak 84.41M) | Time:00:00.16 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Pane_01.001
+Fra:1 Mem:82.99M (Peak 84.41M) | Time:00:00.16 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Water_Trails.001
+Fra:1 Mem:83.00M (Peak 84.41M) | Time:00:00.16 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Safety_Dots.001
+Fra:1 Mem:83.00M (Peak 84.41M) | Time:00:00.16 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Pane_02.001
+Fra:1 Mem:82.98M (Peak 84.41M) | Time:00:00.16 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Pane_03
+Fra:1 Mem:82.98M (Peak 84.41M) | Time:00:00.16 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Lower_Frost_Band.001
+Fra:1 Mem:83.02M (Peak 84.41M) | Time:00:00.16 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Enclosure
+Fra:1 Mem:83.02M (Peak 84.41M) | Time:00:00.16 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Mount_Brackets
+Fra:1 Mem:83.03M (Peak 84.41M) | Time:00:00.16 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Body_Reveal
+Fra:1 Mem:83.01M (Peak 84.41M) | Time:00:00.16 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | End_Glint
+Fra:1 Mem:83.01M (Peak 84.41M) | Time:00:00.16 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Cyan_Droplet
+Fra:1 Mem:83.03M (Peak 84.41M) | Time:00:00.16 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Coral_Wordmark
+Fra:1 Mem:83.06M (Peak 84.41M) | Time:00:00.16 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Cyan_Digits
+Fra:1 Mem:83.07M (Peak 84.41M) | Time:00:00.16 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Slab
+Fra:1 Mem:83.06M (Peak 84.41M) | Time:00:00.16 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Curb
+Fra:1 Mem:83.05M (Peak 84.41M) | Time:00:00.16 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Entry_Threshold
+Fra:1 Mem:83.06M (Peak 84.41M) | Time:00:00.16 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Expansion_Joints
+Fra:1 Mem:83.06M (Peak 84.41M) | Time:00:00.16 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Asphalt_Slab
+Fra:1 Mem:83.08M (Peak 84.41M) | Time:00:00.16 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Lane_Marks
+Fra:1 Mem:83.07M (Peak 84.41M) | Time:00:00.16 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Drain_Castings
+Fra:1 Mem:83.07M (Peak 84.41M) | Time:00:00.16 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Puddle_01
+Fra:1 Mem:83.07M (Peak 84.41M) | Time:00:00.16 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Puddle_02
+Fra:1 Mem:83.07M (Peak 84.41M) | Time:00:00.16 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Puddle_03
+Fra:1 Mem:83.07M (Peak 84.41M) | Time:00:00.16 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Puddle_04
+Fra:1 Mem:83.07M (Peak 84.41M) | Time:00:00.16 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Puddle_05
+Fra:1 Mem:83.09M (Peak 84.41M) | Time:00:00.16 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Puddle_06
+Fra:1 Mem:83.10M (Peak 84.41M) | Time:00:00.16 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Puddle_07
+Fra:1 Mem:83.08M (Peak 84.41M) | Time:00:00.16 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Puddle_08
+Fra:1 Mem:83.08M (Peak 84.41M) | Time:00:00.16 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Puddle_09
+Fra:1 Mem:83.09M (Peak 84.41M) | Time:00:00.16 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Puddle_10
+Fra:1 Mem:83.09M (Peak 84.41M) | Time:00:00.16 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Puddle_11
+Fra:1 Mem:83.09M (Peak 84.41M) | Time:00:00.16 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Pedestal
+Fra:1 Mem:83.11M (Peak 84.41M) | Time:00:00.16 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Steel_Base
+Fra:1 Mem:83.11M (Peak 84.41M) | Time:00:00.16 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Anchor_Bolts
+Fra:1 Mem:83.11M (Peak 84.41M) | Time:00:00.16 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Lower_Sleeve
+Fra:1 Mem:83.16M (Peak 84.41M) | Time:00:00.16 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Mast
+Fra:1 Mem:83.14M (Peak 84.41M) | Time:00:00.16 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Swept_Arm
+Fra:1 Mem:83.15M (Peak 84.41M) | Time:00:00.16 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Access_Cover
+Fra:1 Mem:83.18M (Peak 84.41M) | Time:00:00.16 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Diffuser
+Fra:1 Mem:83.20M (Peak 84.41M) | Time:00:00.16 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Metal Housing
+Fra:1 Mem:83.17M (Peak 84.41M) | Time:00:00.16 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Warm Diffuser
+Fra:1 Mem:83.17M (Peak 84.41M) | Time:00:00.16 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | End Caps
+Fra:1 Mem:83.16M (Peak 84.41M) | Time:00:00.16 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Warm Diffuser.001
+Fra:1 Mem:83.17M (Peak 84.41M) | Time:00:00.16 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | End Caps.001
+Fra:1 Mem:83.19M (Peak 84.41M) | Time:00:00.16 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Metal Housing.002
+Fra:1 Mem:83.20M (Peak 84.41M) | Time:00:00.16 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Warm Diffuser.002
+Fra:1 Mem:83.19M (Peak 84.41M) | Time:00:00.16 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Metal Housing.003
+Fra:1 Mem:83.20M (Peak 84.41M) | Time:00:00.16 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Warm Diffuser.003
+Fra:1 Mem:83.20M (Peak 84.41M) | Time:00:00.16 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Back Panel
+Fra:1 Mem:83.20M (Peak 84.41M) | Time:00:00.16 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Kick Panel
+Fra:1 Mem:83.21M (Peak 84.41M) | Time:00:00.16 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Uprights
+Fra:1 Mem:83.21M (Peak 84.41M) | Time:00:00.16 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Feet
+Fra:1 Mem:83.23M (Peak 84.41M) | Time:00:00.16 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Shelves
+Fra:1 Mem:83.24M (Peak 84.41M) | Time:00:00.16 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Shelf Edge Rails
+Fra:1 Mem:83.23M (Peak 84.41M) | Time:00:00.16 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Shelf Edge Price Cards
+Fra:1 Mem:83.23M (Peak 84.41M) | Time:00:00.16 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Shelf Edge Card Rules
+Fra:1 Mem:83.26M (Peak 84.41M) | Time:00:00.16 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Header Markings
+Fra:1 Mem:83.25M (Peak 84.41M) | Time:00:00.16 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Back Panel.001
+Fra:1 Mem:83.25M (Peak 84.41M) | Time:00:00.16 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Kick Panel.001
+Fra:1 Mem:83.26M (Peak 84.41M) | Time:00:00.17 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Feet.001
+Fra:1 Mem:83.25M (Peak 84.41M) | Time:00:00.17 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Shelves.001
+Fra:1 Mem:83.29M (Peak 84.41M) | Time:00:00.17 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Shelf Edge Rails.001
+Fra:1 Mem:83.29M (Peak 84.41M) | Time:00:00.17 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Shelf Edge Price Cards.001
+Fra:1 Mem:83.32M (Peak 84.41M) | Time:00:00.17 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Shelf Edge Card Rules.001
+Fra:1 Mem:83.32M (Peak 84.41M) | Time:00:00.17 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Header Markings.001
+Fra:1 Mem:83.31M (Peak 84.41M) | Time:00:00.17 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Back Panel.002
+Fra:1 Mem:83.31M (Peak 84.41M) | Time:00:00.17 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Shelves.002
+Fra:1 Mem:83.32M (Peak 84.41M) | Time:00:00.17 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Shelf Edge Rails.002
+Fra:1 Mem:83.33M (Peak 84.41M) | Time:00:00.17 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Shelf Edge Price Cards.002
+Fra:1 Mem:83.36M (Peak 84.41M) | Time:00:00.17 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Shelf Edge Card Rules.002
+Fra:1 Mem:83.41M (Peak 84.41M) | Time:00:00.17 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Header Board.002
+Fra:1 Mem:83.38M (Peak 84.41M) | Time:00:00.17 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Header Markings.002
+Fra:1 Mem:83.36M (Peak 84.41M) | Time:00:00.17 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Carton
+Fra:1 Mem:83.38M (Peak 84.41M) | Time:00:00.17 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Graphic
+Fra:1 Mem:83.38M (Peak 84.41M) | Time:00:00.17 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Carton.001
+Fra:1 Mem:83.39M (Peak 84.41M) | Time:00:00.17 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Carton.002
+Fra:1 Mem:83.40M (Peak 84.41M) | Time:00:00.17 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Graphic.002
+Fra:1 Mem:83.41M (Peak 84.41M) | Time:00:00.17 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Carton.003
+Fra:1 Mem:83.43M (Peak 84.41M) | Time:00:00.17 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Graphic.003
+Fra:1 Mem:83.43M (Peak 84.41M) | Time:00:00.17 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Graphic.004
+Fra:1 Mem:83.46M (Peak 84.41M) | Time:00:00.17 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Pouch
+Fra:1 Mem:83.44M (Peak 84.41M) | Time:00:00.17 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Heat Seal
+Fra:1 Mem:83.43M (Peak 84.41M) | Time:00:00.17 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Graphic.005
+Fra:1 Mem:83.42M (Peak 84.41M) | Time:00:00.17 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Pouch.002
+Fra:1 Mem:83.45M (Peak 84.41M) | Time:00:00.17 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Heat Seal.002
+Fra:1 Mem:83.44M (Peak 84.41M) | Time:00:00.17 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Pouch.003
+Fra:1 Mem:83.44M (Peak 84.41M) | Time:00:00.17 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Heat Seal.003
+Fra:1 Mem:83.45M (Peak 84.41M) | Time:00:00.17 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Graphic.008
+Fra:1 Mem:83.45M (Peak 84.41M) | Time:00:00.17 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Carton.005
+Fra:1 Mem:83.47M (Peak 84.41M) | Time:00:00.17 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Rain outside the store
+Fra:1 Mem:83.46M (Peak 84.41M) | Time:00:00.17 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Carton.006
+Fra:1 Mem:83.67M (Peak 84.41M) | Time:00:00.17 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Graphic.010
+Fra:1 Mem:83.66M (Peak 84.41M) | Time:00:00.17 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Carton.007
+Fra:1 Mem:83.68M (Peak 84.41M) | Time:00:00.17 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Graphic.011
+Fra:1 Mem:83.68M (Peak 84.41M) | Time:00:00.17 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Body
+Fra:1 Mem:83.72M (Peak 84.41M) | Time:00:00.17 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Mist in the blue lamp
+Fra:1 Mem:83.70M (Peak 84.41M) | Time:00:00.17 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Low, thin rain haze
+Fra:1 Mem:83.70M (Peak 84.41M) | Time:00:00.17 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Quiet parapet.005
+Fra:1 Mem:83.70M (Peak 84.41M) | Time:00:00.17 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Graphic.012
+Fra:1 Mem:83.68M (Peak 84.41M) | Time:00:00.17 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Dark neighboring window.044
+Fra:1 Mem:83.69M (Peak 84.41M) | Time:00:00.17 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Body.001
+Fra:1 Mem:83.70M (Peak 84.41M) | Time:00:00.17 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Lid.001
+Fra:1 Mem:83.70M (Peak 84.41M) | Time:00:00.17 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Body.002
+Fra:1 Mem:83.70M (Peak 84.41M) | Time:00:00.17 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Dark neighboring window.043
+Fra:1 Mem:83.71M (Peak 84.41M) | Time:00:00.17 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Lid.002
+Fra:1 Mem:83.71M (Peak 84.41M) | Time:00:00.17 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Graphic.014
+Fra:1 Mem:83.71M (Peak 84.41M) | Time:00:00.17 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Body.003
+Fra:1 Mem:83.72M (Peak 84.41M) | Time:00:00.17 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Lid.003
+Fra:1 Mem:83.71M (Peak 84.41M) | Time:00:00.17 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Graphic.015
+Fra:1 Mem:83.72M (Peak 84.41M) | Time:00:00.17 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Dark neighboring window.041
+Fra:1 Mem:83.72M (Peak 84.41M) | Time:00:00.17 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Carton.008
+Fra:1 Mem:83.74M (Peak 84.41M) | Time:00:00.17 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Dark neighboring window.040
+Fra:1 Mem:83.74M (Peak 84.41M) | Time:00:00.17 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Dark neighboring window.039
+Fra:1 Mem:83.76M (Peak 84.41M) | Time:00:00.17 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Dark neighboring window.038
+Fra:1 Mem:83.74M (Peak 84.41M) | Time:00:00.17 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Carton.009
+Fra:1 Mem:83.74M (Peak 84.41M) | Time:00:00.17 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Graphic.017
+Fra:1 Mem:83.76M (Peak 84.41M) | Time:00:00.17 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Bottle
+Fra:1 Mem:83.73M (Peak 84.41M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Bottle.001
+Fra:1 Mem:83.77M (Peak 84.41M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Dark neighboring window.036
+Fra:1 Mem:83.76M (Peak 84.41M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Bottleneck.001
+Fra:1 Mem:83.77M (Peak 84.41M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Cap.001
+Fra:1 Mem:83.76M (Peak 84.41M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Label.001
+Fra:1 Mem:83.77M (Peak 84.41M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Carton.010
+Fra:1 Mem:83.76M (Peak 84.41M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Graphic.018
+Fra:1 Mem:83.76M (Peak 84.41M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Carton.011
+Fra:1 Mem:83.77M (Peak 84.41M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Quiet parapet.004
+Fra:1 Mem:83.79M (Peak 84.41M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Graphic.019
+Fra:1 Mem:83.77M (Peak 84.41M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Heat Seal.004
+Fra:1 Mem:83.77M (Peak 84.41M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Graphic.020
+Fra:1 Mem:83.77M (Peak 84.41M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Dark neighboring window.035
+Fra:1 Mem:83.79M (Peak 84.41M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Pouch.005
+Fra:1 Mem:83.78M (Peak 84.41M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Dark neighboring window.034
+Fra:1 Mem:83.80M (Peak 84.41M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Heat Seal.005
+Fra:1 Mem:83.79M (Peak 84.41M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Graphic.021
+Fra:1 Mem:83.80M (Peak 84.41M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Graphic.022
+Fra:1 Mem:83.79M (Peak 84.41M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Dark neighboring window.033
+Fra:1 Mem:83.80M (Peak 84.41M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Graphic.023
+Fra:1 Mem:83.80M (Peak 84.41M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Carton.014
+Fra:1 Mem:83.80M (Peak 84.41M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Dark neighboring window.032
+Fra:1 Mem:83.80M (Peak 84.41M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Dark neighboring window.031
+Fra:1 Mem:83.83M (Peak 84.41M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Graphic.025
+Fra:1 Mem:83.84M (Peak 84.41M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Dark neighboring window.030
+Fra:1 Mem:83.82M (Peak 84.41M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Graphic.026
+Fra:1 Mem:83.83M (Peak 84.41M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Pouch.006
+Fra:1 Mem:83.81M (Peak 84.41M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Graphic.027
+Fra:1 Mem:83.84M (Peak 84.41M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Quiet parapet.003
+Fra:1 Mem:83.84M (Peak 84.41M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Pouch.007
+Fra:1 Mem:83.83M (Peak 84.41M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Dark neighboring window.029
+Fra:1 Mem:83.84M (Peak 84.41M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Pouch.008
+Fra:1 Mem:83.84M (Peak 84.41M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Heat Seal.008
+Fra:1 Mem:83.84M (Peak 84.41M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Graphic.029
+Fra:1 Mem:83.85M (Peak 84.41M) | Time:00:00.21 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Pouch.009
+Fra:1 Mem:83.83M (Peak 84.41M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Carton.017
+Fra:1 Mem:83.85M (Peak 84.41M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Carton.018
+Fra:1 Mem:83.84M (Peak 84.41M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Carton.019
+Fra:1 Mem:83.88M (Peak 84.41M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Dark neighboring window.026
+Fra:1 Mem:83.89M (Peak 84.41M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Dark neighboring window.025
+Fra:1 Mem:83.89M (Peak 84.41M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Dark neighboring window.024
+Fra:1 Mem:83.87M (Peak 84.41M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Dark neighboring window.023
+Fra:1 Mem:83.88M (Peak 84.41M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Graphic.033
+Fra:1 Mem:83.87M (Peak 84.41M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Dark neighboring window.022
+Fra:1 Mem:83.87M (Peak 84.41M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Body.004
+Fra:1 Mem:83.88M (Peak 84.41M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Dark neighboring window.021
+Fra:1 Mem:83.89M (Peak 84.41M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Lid.004
+Fra:1 Mem:83.89M (Peak 84.41M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Graphic.034
+Fra:1 Mem:83.90M (Peak 84.41M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Lid.005
+Fra:1 Mem:83.90M (Peak 84.41M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Background block 4
+Fra:1 Mem:83.89M (Peak 84.41M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Quiet parapet.002
+Fra:1 Mem:83.88M (Peak 84.41M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Lid.006
+Fra:1 Mem:83.89M (Peak 84.41M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Graphic.036
+Fra:1 Mem:83.89M (Peak 84.41M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Body.007
+Fra:1 Mem:83.89M (Peak 84.41M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Dark neighboring window.019
+Fra:1 Mem:83.90M (Peak 84.41M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Dark neighboring window.018
+Fra:1 Mem:83.91M (Peak 84.41M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Graphic.037
+Fra:1 Mem:83.92M (Peak 84.41M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Carton.020
+Fra:1 Mem:83.92M (Peak 84.41M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Graphic.038
+Fra:1 Mem:83.96M (Peak 84.41M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Dark neighboring window.017
+Fra:1 Mem:83.95M (Peak 84.41M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Carton.021
+Fra:1 Mem:83.94M (Peak 84.41M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Dark neighboring window.016
+Fra:1 Mem:83.95M (Peak 84.41M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Bottle.002
+Fra:1 Mem:83.96M (Peak 84.41M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Dark neighboring window.015
+Fra:1 Mem:83.93M (Peak 84.41M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Label.002
+Fra:1 Mem:83.93M (Peak 84.41M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Bottleneck.003
+Fra:1 Mem:83.93M (Peak 84.41M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Background block 3
+Fra:1 Mem:83.94M (Peak 84.41M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Quiet parapet.001
+Fra:1 Mem:83.97M (Peak 84.41M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Cap.003
+Fra:1 Mem:83.97M (Peak 84.41M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Dark neighboring window.014
+Fra:1 Mem:83.98M (Peak 84.41M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Carton.022
+Fra:1 Mem:83.96M (Peak 84.41M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Graphic.040
+Fra:1 Mem:83.98M (Peak 84.41M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Carton.023
+Fra:1 Mem:83.97M (Peak 84.41M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Graphic.041
+Fra:1 Mem:83.99M (Peak 84.41M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Heat Seal.010
+Fra:1 Mem:83.98M (Peak 84.41M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Dark neighboring window.011
+Fra:1 Mem:83.99M (Peak 84.41M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Dark neighboring window.010
+Fra:1 Mem:83.98M (Peak 84.41M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Pouch.011
+Fra:1 Mem:83.99M (Peak 84.41M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Heat Seal.011
+Fra:1 Mem:83.98M (Peak 84.41M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Carton.024
+Fra:1 Mem:83.98M (Peak 84.41M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Dark neighboring window.008
+Fra:1 Mem:84.01M (Peak 84.41M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Graphic.044
+Fra:1 Mem:83.99M (Peak 84.41M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Carton.025
+Fra:1 Mem:84.00M (Peak 84.41M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Graphic.045
+Fra:1 Mem:84.00M (Peak 84.41M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Dark neighboring window.007
+Fra:1 Mem:84.01M (Peak 84.41M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Carton.026
+Fra:1 Mem:84.00M (Peak 84.41M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Carton.027
+Fra:1 Mem:84.00M (Peak 84.41M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Graphic.047
+Fra:1 Mem:84.00M (Peak 84.41M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Dark neighboring window.006
+Fra:1 Mem:84.04M (Peak 84.41M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Carton.028
+Fra:1 Mem:84.04M (Peak 84.41M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Background block 2
+Fra:1 Mem:84.05M (Peak 84.41M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Graphic.048
+Fra:1 Mem:84.04M (Peak 84.41M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Quiet parapet
+Fra:1 Mem:84.03M (Peak 84.41M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Graphic.049
+Fra:1 Mem:84.03M (Peak 84.41M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Dark neighboring window.005
+Fra:1 Mem:84.03M (Peak 84.41M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Graphic.050
+Fra:1 Mem:84.04M (Peak 84.41M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Pouch.014
+Fra:1 Mem:84.04M (Peak 84.41M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Dark neighboring window.004
+Fra:1 Mem:84.03M (Peak 84.41M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Graphic.051
+Fra:1 Mem:84.04M (Peak 84.41M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Dark neighboring window.003
+Fra:1 Mem:84.04M (Peak 84.41M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Pouch.015
+Fra:1 Mem:84.04M (Peak 84.41M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Heat Seal.015
+Fra:1 Mem:84.04M (Peak 84.41M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Graphic.052
+Fra:1 Mem:84.05M (Peak 84.41M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Carton.029
+Fra:1 Mem:84.04M (Peak 84.41M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Graphic.053
+Fra:1 Mem:84.05M (Peak 84.41M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Graphic.054
+Fra:1 Mem:84.04M (Peak 84.41M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Carton.031
+Fra:1 Mem:84.05M (Peak 84.41M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Graphic.055
+Fra:1 Mem:84.08M (Peak 84.41M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Body.008
+Fra:1 Mem:84.08M (Peak 84.41M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Dark neighboring window
+Fra:1 Mem:84.10M (Peak 84.41M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Lid.008
+Fra:1 Mem:84.08M (Peak 84.41M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Background block 1
+Fra:1 Mem:84.09M (Peak 84.41M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Graphic.056
+Fra:1 Mem:84.10M (Peak 84.41M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Lid.009
+Fra:1 Mem:84.10M (Peak 84.41M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Body.010
+Fra:1 Mem:84.09M (Peak 84.41M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Lid.011
+Fra:1 Mem:84.09M (Peak 84.41M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Graphic.059
+Fra:1 Mem:84.09M (Peak 84.41M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Seating soft bounce
+Fra:1 Mem:84.11M (Peak 84.41M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Carton.032
+Fra:1 Mem:84.12M (Peak 84.41M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Pendant / pool of warm reading light.001
+Fra:1 Mem:84.13M (Peak 84.41M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Pendant / pool of warm reading light
+Fra:1 Mem:84.12M (Peak 84.41M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Quiet blue roof rim
+Fra:1 Mem:84.11M (Peak 84.41M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Gentle street bounce
+Fra:1 Mem:84.11M (Peak 84.41M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Cool streetlamp
+Fra:1 Mem:84.12M (Peak 84.41M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Aqua sign reflection
+Fra:1 Mem:84.11M (Peak 84.41M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Coral sign reflection
+Fra:1 Mem:84.10M (Peak 84.41M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Graphic.061
+Fra:1 Mem:84.10M (Peak 84.41M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Bottle.004
+Fra:1 Mem:84.11M (Peak 84.41M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Bottleneck.004
+Fra:1 Mem:84.11M (Peak 84.41M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Cap.004
+Fra:1 Mem:84.11M (Peak 84.41M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Label.004
+Fra:1 Mem:84.14M (Peak 84.41M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Window bounce
+Fra:1 Mem:84.13M (Peak 84.41M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Amber window spill
+Fra:1 Mem:84.13M (Peak 84.41M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Bottle.005
+Fra:1 Mem:84.13M (Peak 84.41M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Bottleneck.005
+Fra:1 Mem:84.17M (Peak 84.41M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Cap.005
+Fra:1 Mem:84.16M (Peak 84.41M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Carton.034
+Fra:1 Mem:84.15M (Peak 84.41M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Graphic.062
+Fra:1 Mem:84.18M (Peak 84.41M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Carton.035
+Fra:1 Mem:84.18M (Peak 84.41M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | 3000 K ceiling diffusion.002
+Fra:1 Mem:84.16M (Peak 84.41M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | 3000 K ceiling diffusion.001
+Fra:1 Mem:84.17M (Peak 84.41M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | 3000 K ceiling diffusion
+Fra:1 Mem:84.17M (Peak 84.41M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Steam Marks
+Fra:1 Mem:84.18M (Peak 84.41M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Heat Seal.016
+Fra:1 Mem:84.19M (Peak 84.41M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Graphic.064
+Fra:1 Mem:84.17M (Peak 84.41M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Heat Seal.017
+Fra:1 Mem:84.18M (Peak 84.41M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Cup Handle
+Fra:1 Mem:84.18M (Peak 84.41M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Graphic.065
+Fra:1 Mem:84.20M (Peak 84.41M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Enamel Cabinet
+Fra:1 Mem:84.19M (Peak 84.41M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Cup Mark
+Fra:1 Mem:84.27M (Peak 84.41M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Insulated Liner
+Fra:1 Mem:84.29M (Peak 84.41M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Kick Base
+Fra:1 Mem:84.31M (Peak 84.41M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Sliding Frame
+Fra:1 Mem:84.26M (Peak 84.41M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Face
+Fra:1 Mem:84.27M (Peak 84.41M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Sliding Frame.001
+Fra:1 Mem:84.27M (Peak 84.41M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Brass Border
+Fra:1 Mem:84.30M (Peak 84.41M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Handle.002
+Fra:1 Mem:84.28M (Peak 84.41M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Front Graphic
+Fra:1 Mem:84.27M (Peak 84.41M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Frozen Stock
+Fra:1 Mem:84.27M (Peak 84.41M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Walnut Backing
+Fra:1 Mem:84.35M (Peak 84.41M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Laminate Body
+Fra:1 Mem:84.36M (Peak 84.41M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Recessed Toe Kick
+Fra:1 Mem:84.32M (Peak 84.41M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Grip.004
+Fra:1 Mem:84.33M (Peak 84.41M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Counter Apron
+Fra:1 Mem:84.32M (Peak 84.41M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Face Inset
+Fra:1 Mem:84.37M (Peak 84.41M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Hook.002
+Fra:1 Mem:84.35M (Peak 84.41M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Fluted Face
+Fra:1 Mem:84.34M (Peak 84.41M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Shaft.002
+Fra:1 Mem:84.42M (Peak 84.42M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Base
+Fra:1 Mem:84.42M (Peak 84.42M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Stand
+Fra:1 Mem:84.44M (Peak 84.44M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Display
+Fra:1 Mem:84.38M (Peak 84.44M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Customer Screen
+Fra:1 Mem:84.38M (Peak 84.44M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Payment Keypad
+Fra:1 Mem:84.38M (Peak 84.44M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Steel Body
+Fra:1 Mem:84.39M (Peak 84.44M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Grip.003
+Fra:1 Mem:84.40M (Peak 84.44M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Broth Tray
+Fra:1 Mem:84.40M (Peak 84.44M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Tray Rim
+Fra:1 Mem:84.41M (Peak 84.44M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Hook.001
+Fra:1 Mem:84.43M (Peak 84.44M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Heat Lamp
+Fra:1 Mem:84.43M (Peak 84.44M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Front Label
+Fra:1 Mem:84.47M (Peak 84.47M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Steel Panel
+Fra:1 Mem:84.44M (Peak 84.47M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Rubber Grip
+Fra:1 Mem:84.45M (Peak 84.47M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Fish Cakes
+Fra:1 Mem:84.45M (Peak 84.47M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Eggs
+Fra:1 Mem:84.53M (Peak 84.53M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Folded Fabric.001
+Fra:1 Mem:84.55M (Peak 84.55M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Left Base
+Fra:1 Mem:84.53M (Peak 84.55M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Grip.002
+Fra:1 Mem:84.52M (Peak 84.55M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Left Skirting
+Fra:1 Mem:84.53M (Peak 84.55M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Left Top Rail
+Fra:1 Mem:84.52M (Peak 84.55M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Left Brass Bead
+Fra:1 Mem:84.52M (Peak 84.55M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Rear Base
+Fra:1 Mem:84.52M (Peak 84.55M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Rear Cap
+Fra:1 Mem:84.52M (Peak 84.55M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Timber Top
+Fra:1 Mem:84.59M (Peak 84.59M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Rounded Front Lip
+Fra:1 Mem:84.64M (Peak 84.64M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Brass Edge
+Fra:1 Mem:84.62M (Peak 84.64M) | Time:00:00.23 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Bracket Plate
+Fra:1 Mem:84.58M (Peak 84.64M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Fixing Screws
+Fra:1 Mem:84.58M (Peak 84.64M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Folded Fabric
+Fra:1 Mem:84.58M (Peak 84.64M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Shaped Walnut Seat
+Fra:1 Mem:84.65M (Peak 84.65M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Tapered Look Legs
+Fra:1 Mem:84.64M (Peak 84.65M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Rubber Feet
+Fra:1 Mem:84.67M (Peak 84.67M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Brass Uprights
+Fra:1 Mem:84.69M (Peak 84.69M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Brass Footrest
+Fra:1 Mem:84.70M (Peak 84.70M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Shaped Walnut Seat.001
+Fra:1 Mem:84.72M (Peak 84.72M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Tapered Look Legs.001
+Fra:1 Mem:84.71M (Peak 84.72M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Hollow Ceramic
+Fra:1 Mem:84.73M (Peak 84.73M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Coffee
+Fra:1 Mem:84.75M (Peak 84.75M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Handle.003
+Fra:1 Mem:84.80M (Peak 84.80M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Saucer
+Fra:1 Mem:84.76M (Peak 84.80M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Brass Rings
+Fra:1 Mem:84.79M (Peak 84.80M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Coffee.001
+Fra:1 Mem:84.80M (Peak 84.80M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Handle.004
+Fra:1 Mem:84.80M (Peak 84.80M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Weighted Base
+Fra:1 Mem:84.85M (Peak 84.85M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Saucer.001
+Fra:1 Mem:84.84M (Peak 84.85M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Page Block
+Fra:1 Mem:84.87M (Peak 84.87M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Back Cover
+Fra:1 Mem:84.86M (Peak 84.87M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Brass Top.001
+Fra:1 Mem:84.85M (Peak 84.87M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Cover
+Fra:1 Mem:84.85M (Peak 84.87M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Warm Diffuser.005
+Fra:1 Mem:84.85M (Peak 84.87M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Back Cover.001
+Fra:1 Mem:84.85M (Peak 84.87M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Cover.001
+Fra:1 Mem:84.87M (Peak 84.87M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Cover Art.001
+Fra:1 Mem:84.86M (Peak 84.87M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Glazed Ceramic Pot
+Fra:1 Mem:84.87M (Peak 84.87M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Brass Shade Rim.001
+Fra:1 Mem:84.86M (Peak 84.87M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Pot Lip
+Fra:1 Mem:84.91M (Peak 84.91M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Leaves
+Fra:1 Mem:84.93M (Peak 84.93M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Pebbles
+Fra:1 Mem:84.94M (Peak 84.94M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Linen Shade.001
+Fra:1 Mem:84.99M (Peak 84.99M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Glazed Ceramic Pot.001
+Fra:1 Mem:85.01M (Peak 85.01M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Soil.001
+Fra:1 Mem:85.10M (Peak 85.10M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Pot Lip.001
+Fra:1 Mem:85.06M (Peak 85.10M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Leaves.001
+Fra:1 Mem:85.06M (Peak 85.10M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Pebbles.001
+Fra:1 Mem:85.05M (Peak 85.10M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Ceiling Rose
+Fra:1 Mem:85.09M (Peak 85.10M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Ceiling Rose.001
+Fra:1 Mem:85.10M (Peak 85.10M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Cable
+Fra:1 Mem:85.12M (Peak 85.12M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Linen Shade
+Fra:1 Mem:85.11M (Peak 85.12M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Brass Shade Rim
+Fra:1 Mem:85.13M (Peak 85.13M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Warm Diffuser.004
+Fra:1 Mem:85.12M (Peak 85.13M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Synchronizing object | Brass Top
+Fra:1 Mem:85.15M (Peak 85.15M) | Time:00:00.24 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Initializing
+Fra:1 Mem:79.07M (Peak 85.15M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Updating Images | Loading oak_normal_gl.png
+Fra:1 Mem:79.07M (Peak 85.15M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | RAIN 24 / A warm place in the rain, ViewLayer | Updating Images | Loading tile_orm.png
+Fra:1 Mem:103.09M (Peak 107.09M) | Time:00:00.30 | Mem:4.00M, Peak:4.00M | RAIN 24 / A warm place in the rain, ViewLayer | Updating Images | Loading tile_normal_gl.png
+Fra:1 Mem:107.09M (Peak 111.10M) | Time:00:00.32 | Mem:8.00M, Peak:8.00M | RAIN 24 / A warm place in the rain, ViewLayer | Updating Images | Loading facade_basecolor.png
+Fra:1 Mem:115.10M (Peak 119.11M) | Time:00:00.33 | Mem:12.00M, Peak:12.00M | RAIN 24 / A warm place in the rain, ViewLayer | Updating Images | Loading oak_orm.png
+Fra:1 Mem:111.09M (Peak 119.11M) | Time:00:00.33 | Mem:16.00M, Peak:16.00M | RAIN 24 / A warm place in the rain, ViewLayer | Updating Images | Loading facade_orm.png
+Fra:1 Mem:119.09M (Peak 123.10M) | Time:00:00.34 | Mem:20.00M, Peak:20.00M | RAIN 24 / A warm place in the rain, ViewLayer | Updating Images | Loading facade_normal_gl.png
+Fra:1 Mem:123.09M (Peak 123.10M) | Time:00:00.34 | Mem:24.00M, Peak:24.00M | RAIN 24 / A warm place in the rain, ViewLayer | Updating Images | Loading asphalt_basecolor.png
+Fra:1 Mem:127.09M (Peak 131.10M) | Time:00:00.36 | Mem:28.00M, Peak:28.00M | RAIN 24 / A warm place in the rain, ViewLayer | Updating Images | Loading asphalt_orm.png
+Fra:1 Mem:131.09M (Peak 135.10M) | Time:00:00.38 | Mem:32.00M, Peak:32.00M | RAIN 24 / A warm place in the rain, ViewLayer | Updating Images | Loading asphalt_normal_gl.png
+Fra:1 Mem:135.09M (Peak 139.10M) | Time:00:00.38 | Mem:36.00M, Peak:36.00M | RAIN 24 / A warm place in the rain, ViewLayer | Updating Images | Loading oak_basecolor.png
+Fra:1 Mem:147.11M (Peak 151.12M) | Time:00:00.41 | Mem:40.00M, Peak:40.00M | RAIN 24 / A warm place in the rain, ViewLayer | Updating Images | Loading label_pantry_basecolor.png
+Fra:1 Mem:147.10M (Peak 151.12M) | Time:00:00.41 | Mem:44.00M, Peak:44.00M | RAIN 24 / A warm place in the rain, ViewLayer | Updating Images | Loading label_pantry_orm.png
+Fra:1 Mem:143.09M (Peak 151.12M) | Time:00:00.41 | Mem:48.00M, Peak:48.00M | RAIN 24 / A warm place in the rain, ViewLayer | Updating Images | Loading label_pantry_normal_gl.png
+Fra:1 Mem:151.09M (Peak 155.10M) | Time:00:00.41 | Mem:52.00M, Peak:52.00M | RAIN 24 / A warm place in the rain, ViewLayer | Updating Images | Loading label_snack_basecolor.png
+Fra:1 Mem:155.09M (Peak 159.10M) | Time:00:00.42 | Mem:56.00M, Peak:56.00M | RAIN 24 / A warm place in the rain, ViewLayer | Updating Images | Loading label_tea_normal_gl.png
+Fra:1 Mem:159.09M (Peak 163.10M) | Time:00:00.44 | Mem:60.00M, Peak:60.00M | RAIN 24 / A warm place in the rain, ViewLayer | Updating Images | Loading label_snack_orm.png
+Fra:1 Mem:171.11M (Peak 175.12M) | Time:00:00.45 | Mem:64.00M, Peak:64.00M | RAIN 24 / A warm place in the rain, ViewLayer | Updating Images | Loading label_tea_orm.png
+Fra:1 Mem:175.11M (Peak 179.12M) | Time:00:00.45 | Mem:68.00M, Peak:68.00M | RAIN 24 / A warm place in the rain, ViewLayer | Updating Images | Loading label_snack_normal_gl.png
+Fra:1 Mem:171.10M (Peak 179.12M) | Time:00:00.45 | Mem:72.00M, Peak:72.00M | RAIN 24 / A warm place in the rain, ViewLayer | Updating Images | Loading label_tea_basecolor.png
+Fra:1 Mem:155.50M (Peak 179.12M) | Time:00:00.51 | Mem:96.00M, Peak:96.00M | RAIN 24 / A warm place in the rain, ViewLayer | Waiting for render to start
+Fra:1 Mem:155.50M (Peak 179.12M) | Time:00:00.51 | Mem:96.00M, Peak:96.00M | RAIN 24 / A warm place in the rain, ViewLayer | Updating Scene
+Fra:1 Mem:155.50M (Peak 179.12M) | Time:00:00.51 | Mem:96.00M, Peak:96.00M | RAIN 24 / A warm place in the rain, ViewLayer | Updating Shaders
+Fra:1 Mem:155.50M (Peak 179.12M) | Time:00:00.51 | Mem:96.00M, Peak:96.00M | RAIN 24 / A warm place in the rain, ViewLayer | Loading render kernels (may take a few minutes the first time)
+Fra:1 Mem:155.63M (Peak 179.12M) | Time:00:00.51 | Mem:96.04M, Peak:96.04M | RAIN 24 / A warm place in the rain, ViewLayer | Updating Procedurals
+Fra:1 Mem:155.63M (Peak 179.12M) | Time:00:00.51 | Mem:96.04M, Peak:96.04M | RAIN 24 / A warm place in the rain, ViewLayer | Updating Background
+Fra:1 Mem:155.63M (Peak 179.12M) | Time:00:00.51 | Mem:96.04M, Peak:96.04M | RAIN 24 / A warm place in the rain, ViewLayer | Updating Camera
+Fra:1 Mem:155.63M (Peak 179.12M) | Time:00:00.51 | Mem:96.04M, Peak:96.04M | RAIN 24 / A warm place in the rain, ViewLayer | Updating Meshes Flags
+Fra:1 Mem:155.63M (Peak 179.12M) | Time:00:00.51 | Mem:96.04M, Peak:96.04M | RAIN 24 / A warm place in the rain, ViewLayer | Updating Objects
+Fra:1 Mem:155.63M (Peak 179.12M) | Time:00:00.51 | Mem:96.04M, Peak:96.04M | RAIN 24 / A warm place in the rain, ViewLayer | Updating Objects | Copying Transformations to device
+Fra:1 Mem:155.75M (Peak 179.12M) | Time:00:00.51 | Mem:96.16M, Peak:96.16M | RAIN 24 / A warm place in the rain, ViewLayer | Updating Particle Systems
+Fra:1 Mem:155.75M (Peak 179.12M) | Time:00:00.51 | Mem:96.16M, Peak:96.16M | RAIN 24 / A warm place in the rain, ViewLayer | Updating Particle Systems | Copying Particles to device
+Fra:1 Mem:155.75M (Peak 179.12M) | Time:00:00.51 | Mem:96.16M, Peak:96.16M | RAIN 24 / A warm place in the rain, ViewLayer | Updating Meshes
+Fra:1 Mem:155.85M (Peak 179.12M) | Time:00:00.52 | Mem:96.16M, Peak:96.16M | RAIN 24 / A warm place in the rain, ViewLayer | Updating Objects | Applying Static Transformations
+Fra:1 Mem:155.85M (Peak 179.12M) | Time:00:00.52 | Mem:96.16M, Peak:96.16M | RAIN 24 / A warm place in the rain, ViewLayer | Updating Mesh | Computing attributes
+Fra:1 Mem:156.50M (Peak 179.12M) | Time:00:00.52 | Mem:96.20M, Peak:96.20M | RAIN 24 / A warm place in the rain, ViewLayer | Updating Mesh | Copying Attributes to device
+Fra:1 Mem:156.43M (Peak 179.12M) | Time:00:00.52 | Mem:96.74M, Peak:96.74M | RAIN 24 / A warm place in the rain, ViewLayer | Updating Geometry BVH 13 Cozy Details/Plants/Front Window Plant/Leaves 10/9 | Building BVH
+Fra:1 Mem:156.43M (Peak 179.12M) | Time:00:00.52 | Mem:96.74M, Peak:96.74M | RAIN 24 / A warm place in the rain, ViewLayer | Updating Geometry BVH 13 Cozy Details/Plants/Front Window Plant/Leaves 10/9 | Building BVH 0%
+Fra:1 Mem:156.43M (Peak 179.12M) | Time:00:00.52 | Mem:96.76M, Peak:96.77M | RAIN 24 / A warm place in the rain, ViewLayer | Updating Geometry BVH 13 Cozy Details/Plants/Front Window Plant/Stems 9/9 | Building BVH
+Fra:1 Mem:156.43M (Peak 179.12M) | Time:00:00.52 | Mem:96.77M, Peak:96.77M | RAIN 24 / A warm place in the rain, ViewLayer | Updating Geometry BVH 13 Cozy Details/Plants/Counter Herb/Leaves 8/9 | Building BVH
+Fra:1 Mem:156.43M (Peak 179.12M) | Time:00:00.52 | Mem:96.78M, Peak:96.79M | RAIN 24 / A warm place in the rain, ViewLayer | Updating Geometry BVH 13 Cozy Details/Plants/Counter Herb/Stems 7/9 | Building BVH
+Fra:1 Mem:156.43M (Peak 179.12M) | Time:00:00.52 | Mem:96.78M, Peak:96.79M | RAIN 24 / A warm place in the rain, ViewLayer | Updating Geometry BVH 09 Grocery/Grocery Set 03/Tier 1/03 Box/Carton 2/9 | Building BVH
+Fra:1 Mem:156.43M (Peak 179.12M) | Time:00:00.52 | Mem:96.79M, Peak:96.79M | RAIN 24 / A warm place in the rain, ViewLayer | Updating Geometry BVH 09 Grocery/Grocery Set 03/Tier 2/02 Pouch/Pouch 3/9 | Building BVH
+Fra:1 Mem:156.43M (Peak 179.12M) | Time:00:00.52 | Mem:96.80M, Peak:96.80M | RAIN 24 / A warm place in the rain, ViewLayer | Updating Geometry BVH 09 Grocery/Grocery Set 03/Tier 3/01 Can/Body 4/9 | Building BVH
+Fra:1 Mem:156.43M (Peak 179.12M) | Time:00:00.52 | Mem:96.80M, Peak:96.80M | RAIN 24 / A warm place in the rain, ViewLayer | Updating Geometry BVH 13 Cozy Details/Counter Objects/Magazine 01/Cover Art 6/9 | Building BVH
+Fra:1 Mem:156.43M (Peak 179.12M) | Time:00:00.52 | Mem:96.80M, Peak:96.80M | RAIN 24 / A warm place in the rain, ViewLayer | Updating Geometry BVH 09 Grocery/Grocery Set 03/Tier 4/06 Pouch/Pouch 5/9 | Building BVH
+Fra:1 Mem:156.43M (Peak 179.12M) | Time:00:00.52 | Mem:96.80M, Peak:96.80M | RAIN 24 / A warm place in the rain, ViewLayer | Updating Scene BVH | Building
+Fra:1 Mem:156.44M (Peak 179.12M) | Time:00:00.52 | Mem:96.80M, Peak:96.80M | RAIN 24 / A warm place in the rain, ViewLayer | Updating Scene BVH | Building BVH
+Fra:1 Mem:156.44M (Peak 179.12M) | Time:00:00.54 | Mem:97.97M, Peak:98.50M | RAIN 24 / A warm place in the rain, ViewLayer | Updating Scene BVH | Copying BVH to device
+Fra:1 Mem:156.44M (Peak 179.12M) | Time:00:00.54 | Mem:97.97M, Peak:98.50M | RAIN 24 / A warm place in the rain, ViewLayer | Updating Mesh | Computing normals
+Fra:1 Mem:157.67M (Peak 179.12M) | Time:00:00.55 | Mem:97.97M, Peak:98.50M | RAIN 24 / A warm place in the rain, ViewLayer | Updating Mesh | Copying Mesh to device
+Fra:1 Mem:157.67M (Peak 179.12M) | Time:00:00.55 | Mem:99.20M, Peak:99.20M | RAIN 24 / A warm place in the rain, ViewLayer | Updating Objects Flags
+Fra:1 Mem:157.67M (Peak 179.12M) | Time:00:00.55 | Mem:99.20M, Peak:99.20M | RAIN 24 / A warm place in the rain, ViewLayer | Updating Primitive Offsets
+Fra:1 Mem:157.67M (Peak 179.12M) | Time:00:00.55 | Mem:99.20M, Peak:99.20M | RAIN 24 / A warm place in the rain, ViewLayer | Updating Images
+Fra:1 Mem:157.67M (Peak 179.12M) | Time:00:00.55 | Mem:99.20M, Peak:99.20M | RAIN 24 / A warm place in the rain, ViewLayer | Updating Camera Volume
+Fra:1 Mem:157.67M (Peak 179.12M) | Time:00:00.55 | Mem:99.20M, Peak:99.20M | RAIN 24 / A warm place in the rain, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:157.67M (Peak 179.12M) | Time:00:00.55 | Mem:99.28M, Peak:99.28M | RAIN 24 / A warm place in the rain, ViewLayer | Updating Lights
+Fra:1 Mem:157.67M (Peak 179.12M) | Time:00:00.55 | Mem:99.28M, Peak:99.28M | RAIN 24 / A warm place in the rain, ViewLayer | Updating Lights | Computing tree
+Fra:1 Mem:157.78M (Peak 179.12M) | Time:00:00.55 | Mem:99.39M, Peak:99.39M | RAIN 24 / A warm place in the rain, ViewLayer | Updating Integrator
+Fra:1 Mem:157.78M (Peak 179.12M) | Time:00:00.55 | Mem:99.39M, Peak:99.39M | RAIN 24 / A warm place in the rain, ViewLayer | Updating Film
+Fra:1 Mem:157.78M (Peak 179.12M) | Time:00:00.55 | Mem:99.31M, Peak:99.39M | RAIN 24 / A warm place in the rain, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:157.78M (Peak 179.12M) | Time:00:00.55 | Mem:99.40M, Peak:99.40M | RAIN 24 / A warm place in the rain, ViewLayer | Updating Baking
+Fra:1 Mem:157.78M (Peak 179.12M) | Time:00:00.55 | Mem:99.40M, Peak:99.40M | RAIN 24 / A warm place in the rain, ViewLayer | Updating Device | Writing constant memory
+Fra:1 Mem:157.79M (Peak 179.12M) | Time:00:00.55 | Mem:99.40M, Peak:99.40M | RAIN 24 / A warm place in the rain, ViewLayer | Loading denoising kernels (may take a few minutes the first time)
+Fra:1 Mem:157.79M (Peak 179.12M) | Time:00:00.55 | Mem:99.40M, Peak:99.40M | RAIN 24 / A warm place in the rain, ViewLayer | Sample 0/12
+Fra:1 Mem:181.90M (Peak 181.90M) | Time:00:02.04 | Remaining:00:16.36 | Mem:123.45M, Peak:123.45M | RAIN 24 / A warm place in the rain, ViewLayer | Sample 1/12
+Fra:1 Mem:192.03M (Peak 207.22M) | Time:00:19.41 | Mem:123.45M, Peak:123.45M | RAIN 24 / A warm place in the rain, ViewLayer | Sample 12/12
+Fra:1 Mem:192.03M (Peak 207.22M) | Time:00:19.41 | Mem:123.45M, Peak:123.45M | RAIN 24 / A warm place in the rain, ViewLayer | Finished
+Fra:1 Mem:67.41M (Peak 207.22M) | Time:00:19.41 | Compositing
+Saved: 'C:\Users\cds\Documents\Codex\2026-11-20\3d-midjourney-tripo-meshy-3d-pbr\work\v2\cozy-draft-interior.png'
+Time: 00:19.51 (Saving: 00:00.05)
+
+COZY_RENDER_COMPLETE draft both
+
+Blender quit

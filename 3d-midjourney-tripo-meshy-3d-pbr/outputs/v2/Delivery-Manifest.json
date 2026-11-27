@@ -1,0 +1,274 @@
+{
+  "title": "RAIN 24 · Warm Shelter",
+  "version": 2,
+  "revision": "2.1-umbrella",
+  "status": "complete",
+  "features": [
+    "Warmer lighting and refined PBR details",
+    "Clickable door entry and sliding animation",
+    "Full 360-degree interior look with four position presets",
+    "Independent product close-ups with front/back/label views",
+    "Sliding freezer lids and removable oden cover actions",
+    "Door entry and return to street",
+    "Ray-traced-look rendering: screen-space AO, wet-road reflections, bloom and warm grading (toggleable)",
+    "On-model vending interaction: coin slot, product buttons, pickup flap, refund and restock; status on machine LED",
+    "Vending display glass uses runtime envMapIntensity 0.2 and roughness 0.25",
+    "On-model doorway umbrellas: take, open or fold, return through the welcome plaque or rack, and switch umbrellas after automatic return",
+    "Grounded basket and folded umbrella tips in GLB; taken umbrellas rest on the pavement",
+    "Complete runtime umbrella with eight fabric gores, eight main ribs, eight stretchers, continuous shaft, runner, finial and J handle; static triangle count remains unchanged",
+    "Browser interaction status is recorded in Validation.json"
+  ],
+  "triangles": 17062,
+  "files": [
+    {
+      "path": "Asset-Manifest.json",
+      "bytes": 1442,
+      "sha256": "2f69dc545a13c360ce527e1e66aca60787ff87cf45e0ed3c14f09e622f59ed28"
+    },
+    {
+      "path": "Cozy-Exterior.png",
+      "bytes": 1165899,
+      "sha256": "a3454647abcb8a72d62e3b73d49d13f0722c70f4088f287405fa3c812bb45d84"
+    },
+    {
+      "path": "Cozy-Interior.png",
+      "bytes": 2028490,
+      "sha256": "3ad917c6ce6696a8a87b16e82c8ff5a5d9b9ff471bec86166c67621f148bd1a6"
+    },
+    {
+      "path": "qa/desktop/01-rest.png",
+      "bytes": 1085335,
+      "sha256": "1995b030dee206689c71b8075584b1b1a4ec63cd1bbca8c6d753e7157d799d48"
+    },
+    {
+      "path": "qa/desktop/03-open-1.png",
+      "bytes": 1104388,
+      "sha256": "f9f0049c85d51107af5fbf92c0f52bbde9b0144c1c335513751bd92c2b027635"
+    },
+    {
+      "path": "qa/desktop/04-open-rear.png",
+      "bytes": 1066581,
+      "sha256": "f89238880c27d1746d4506cff01465281dfc9eb8fe5dd8b708360476ef8f6585"
+    },
+    {
+      "path": "qa/mobile/03-open-1.png",
+      "bytes": 306222,
+      "sha256": "64295c3057c31385a627963efb7db2c4a7364b60df70159a164b6098f08b9839"
+    },
+    {
+      "path": "Rain24-Cozy-Viewer.html",
+      "bytes": 19521634,
+      "sha256": "7471feda32621737a7acc59f93aac87ab61cede9431938d9a0d715996f57ec65"
+    },
+    {
+      "path": "Rain24-Cozy.blend",
+      "bytes": 19632798,
+      "sha256": "da6a57677f8e45a230fa9d87222cf2fb54076a09140f733ff0a9103d53a56042"
+    },
+    {
+      "path": "Rain24-Cozy.glb",
+      "bytes": 13544900,
+      "sha256": "490610baaf7241c6122b1735244baf32f0c8accb504d8dab93c2395d0bff68bf"
+    },
+    {
+      "path": "README.md",
+      "bytes": 9918,
+      "sha256": "68cb9fecc68eaef492d01247c974b31ff411216345c6fc2cff666e68cb49d3b7"
+    },
+    {
+      "path": "source/asset_core.py",
+      "bytes": 22383,
+      "sha256": "cd2bd0a3528c2fb828b3143747b23251210855294138d98aad9c139d0aca4380"
+    },
+    {
+      "path": "source/build_cozy.py",
+      "bytes": 4917,
+      "sha256": "44734f9da6df2d1168050abe72a61a76641043abcd475da733cc2a5575a988b0"
+    },
+    {
+      "path": "source/build_viewer.py",
+      "bytes": 3364,
+      "sha256": "bdb2f39759273014fc2bffc59f9b444f252b1558dabe20b2ae95fa4791432c35"
+    },
+    {
+      "path": "source/cozy_details.py",
+      "bytes": 11110,
+      "sha256": "0ed239e4953a15229c0cd7b580a99c5f17f680d5616d6f82ccc5ce92399baa45"
+    },
+    {
+      "path": "source/cozy_render.py",
+      "bytes": 16623,
+      "sha256": "784a0f4bb77779e165070ee727ca2767bc578bd744521b3b2d9a4b000c753b4a"
+    },
+    {
+      "path": "source/exterior.py",
+      "bytes": 10128,
+      "sha256": "b3a945cabf3a1660c7dcc0a45111bc27b9dedc4bda88f1ba3014cdcedb9a55e2"
+    },
+    {
+      "path": "source/interior.py",
+      "bytes": 10317,
+      "sha256": "e5d6c801400374e71c79e3418dd621ba4bbcdc3e5236d8bf192e2e27b3dbfe58"
+    },
+    {
+      "path": "source/package_cozy.py",
+      "bytes": 3771,
+      "sha256": "ef5ff67b552b9afab94e7744716610ff7262b518e6398e56d593b563c25dcb26"
+    },
+    {
+      "path": "source/validate_cozy.py",
+      "bytes": 13266,
+      "sha256": "edcac10aa4e2bfb75fc356005a3d57bf7bebbe792ed6a014e373e0bf360294d6"
+    },
+    {
+      "path": "source/vending.py",
+      "bytes": 7308,
+      "sha256": "f5bf7287d36d80c86ef49116134cbdf8df891fc0b720a1ae1ab20b7933cf3542"
+    },
+    {
+      "path": "source/vendor/three/build/three.core.min.js",
+      "bytes": 381124,
+      "sha256": "61ba0df005b05991361d040d8ff670e1aadfd0ce7aeebd1fdb0725957a8957de"
+    },
+    {
+      "path": "source/vendor/three/build/three.module.min.js",
+      "bytes": 338908,
+      "sha256": "e2b5ee6bccd38fd6d8a2428546b83c5f2426d84b152ef82be8055556e3b40eb6"
+    },
+    {
+      "path": "source/vendor/three/examples/jsm/controls/OrbitControls.js",
+      "bytes": 38703,
+      "sha256": "b97879c748170baadeb3fb84cea1ffdf4674e283dc06042f34e2acb95a76042c"
+    },
+    {
+      "path": "source/vendor/three/examples/jsm/environments/RoomEnvironment.js",
+      "bytes": 4899,
+      "sha256": "c20f0b4677f6128a138d7152b85cbef9091f4f45cdfa05adca04d40c1697c7ae"
+    },
+    {
+      "path": "source/vendor/three/examples/jsm/loaders/GLTFLoader.js",
+      "bytes": 114739,
+      "sha256": "67ac5551fdafa6e349bd80c8f8e5e39c136d6b2fb1ad647db9abb21dc86f9e4a"
+    },
+    {
+      "path": "source/vendor/three/examples/jsm/math/SimplexNoise.js",
+      "bytes": 15154,
+      "sha256": "dd1f3c42c1bc9fa1b76c1c0796d352521accf0a3a95cc7d0caf479abc5a444a2"
+    },
+    {
+      "path": "source/vendor/three/examples/jsm/objects/Reflector.js",
+      "bytes": 9476,
+      "sha256": "0908d87a7251268dd6d12310b9633f08fd3be9c6faf2e2a4076fce0e87bdd26d"
+    },
+    {
+      "path": "source/vendor/three/examples/jsm/postprocessing/EffectComposer.js",
+      "bytes": 8477,
+      "sha256": "4b8c855f28eed2570bed898adc0ab89c585a8a281ecb6d905c09d00697f9f50a"
+    },
+    {
+      "path": "source/vendor/three/examples/jsm/postprocessing/GTAOPass.js",
+      "bytes": 19890,
+      "sha256": "855fd7953e81c1050a4abea8af4bfeb5ad9b6d879f793a9c650e3768aaec62a3"
+    },
+    {
+      "path": "source/vendor/three/examples/jsm/postprocessing/MaskPass.js",
+      "bytes": 4694,
+      "sha256": "7cd08eee9d5d6f5578beaddbdcbe9c384f6873810af27f22ab7db3ceeb127aa3"
+    },
+    {
+      "path": "source/vendor/three/examples/jsm/postprocessing/OutputPass.js",
+      "bytes": 4029,
+      "sha256": "f5b81c96e76b6b28b4b3ba8c41c4aeb982b1e03f3d82883242d951b2ab082fa2"
+    },
+    {
+      "path": "source/vendor/three/examples/jsm/postprocessing/Pass.js",
+      "bytes": 4218,
+      "sha256": "444b409c235ead986893c472e720da1b779a56985c7d10b279c7944b52bd61c5"
+    },
+    {
+      "path": "source/vendor/three/examples/jsm/postprocessing/RenderPass.js",
+      "bytes": 4112,
+      "sha256": "fd91229aacc5830e3984b0f2bdefcf566163ea028f4c1f1ab233fa6665a133ac"
+    },
+    {
+      "path": "source/vendor/three/examples/jsm/postprocessing/ShaderPass.js",
+      "bytes": 3228,
+      "sha256": "e2500a5913b26bbf5148ceaae644c6edcff06a18b01494ee37bf856353d2ab9d"
+    },
+    {
+      "path": "source/vendor/three/examples/jsm/postprocessing/UnrealBloomPass.js",
+      "bytes": 14388,
+      "sha256": "d92742959879b461f25348b2abddc7ca0d48527e7718340bcfa29fa771e2799a"
+    },
+    {
+      "path": "source/vendor/three/examples/jsm/shaders/CopyShader.js",
+      "bytes": 729,
+      "sha256": "a33057d5ac91c43304c186ac0e8816e62bb2ed471d3a00ff3018dfd5c0389718"
+    },
+    {
+      "path": "source/vendor/three/examples/jsm/shaders/GTAOShader.js",
+      "bytes": 11910,
+      "sha256": "d4b06ed5bbb7a177be6b0030986916f6f085721e2745e4632ab1773d02ca743c"
+    },
+    {
+      "path": "source/vendor/three/examples/jsm/shaders/LuminosityHighPassShader.js",
+      "bytes": 1291,
+      "sha256": "5044f780b6e6cf863947f64c36fe1587132f7fbe395ada863cd1e5f0388dcf1e"
+    },
+    {
+      "path": "source/vendor/three/examples/jsm/shaders/OutputShader.js",
+      "bytes": 1876,
+      "sha256": "353479f77a8d7e2629d49ccac9fc2f5dbfdda5442e0adf867b00377a2fcb0cb2"
+    },
+    {
+      "path": "source/vendor/three/examples/jsm/shaders/PoissonDenoiseShader.js",
+      "bytes": 6945,
+      "sha256": "e01b574599d31ae3b9f08c6112da72c06bbd536ccbde094fd46e4bebe579e473"
+    },
+    {
+      "path": "source/vendor/three/examples/jsm/utils/BufferGeometryUtils.js",
+      "bytes": 35539,
+      "sha256": "fda7e946b8e0b5ab39b779206589e7a1079a22eb24efb89d7223e03fdfb1f751"
+    },
+    {
+      "path": "source/vendor/three/LICENSE",
+      "bytes": 1081,
+      "sha256": "bfe119ea4fd413f5f7ca3fcd63adb0c4a073ed39daa2fe7d3e6b769e21272601"
+    },
+    {
+      "path": "source/viewer-template.html",
+      "bytes": 19972,
+      "sha256": "b1c6064513711198b147f4e9b24067f13b5ac760abf6213351467a8a29438a26"
+    },
+    {
+      "path": "source/viewer.js",
+      "bytes": 75178,
+      "sha256": "2a011b02cc7def19e22d5effa2d87dfdd8b518c491adc12795df4e5ba5a1e039"
+    },
+    {
+      "path": "THIRD-PARTY-NOTICES.txt",
+      "bytes": 1287,
+      "sha256": "08f0a6a98624750bf56cdd3d0a9df39391fc4059d81a02fc5423ea41212cffa5"
+    },
+    {
+      "path": "Umbrella-QA.json",
+      "bytes": 1853,
+      "sha256": "475dc62904e19dc41761aad39276f833fcee4557faaafd996876129a1007536a"
+    },
+    {
+      "path": "Validation.json",
+      "bytes": 15488,
+      "sha256": "4e6672eb6df74fcb507190f661f24c4fe60da0c8c3ae30cc52a0648e7faf095b"
+    },
+    {
+      "path": "同步新版到D盘.cmd",
+      "bytes": 762,
+      "sha256": "ce00ea7ad774e2da662c575bf3e6d691af47dfcbf3a3866990983a274470716f"
+    },
+    {
+      "path": "打开温馨雨夜便利店.html",
+      "bytes": 6058,
+      "sha256": "9524a0182d8a14f23c02eee21cea0a464637fe1bf782f55c771f8b9957a6e94d"
+    }
+  ]
+}

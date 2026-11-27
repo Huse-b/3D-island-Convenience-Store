@@ -1,0 +1,587 @@
+{
+  "file": "Rain24-Cozy.glb",
+  "status": "pass",
+  "file_bytes": 13544900,
+  "triangles": 17062,
+  "triangle_cap": 17500,
+  "triangles_by_group": {
+    "01_Shell": 614,
+    "02_Sliding_Doors": 304,
+    "03_Glazing": 390,
+    "04_Neon_Sign": 300,
+    "05_Pavement": 312,
+    "06_Streetlight": 348,
+    "07 Ceiling Lights": 192,
+    "08 Store Shelves": 924,
+    "09 Grocery": 3624,
+    "10 Chest Freezer": 622,
+    "11 Checkout": 372,
+    "12 Oden Warmer": 614,
+    "13 Cozy Details": 6232,
+    "14 Vending Machine": 2214
+  },
+  "nodes": 817,
+  "reachable_nodes": 817,
+  "meshes": 638,
+  "draw_calls_without_runtime_batching": 724,
+  "materials": 45,
+  "textures": 30,
+  "images": [
+    {
+      "name": "facade_basecolor.png",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "name": "facade_normal_gl.png",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "name": "facade_orm.png",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "name": "concrete_basecolor.png",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "name": "concrete_normal_gl.png",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "name": "concrete_orm.png",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "name": "asphalt_basecolor.png",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "name": "asphalt_normal_gl.png",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "name": "asphalt_orm.png",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "name": "tile_basecolor.png",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "name": "tile_normal_gl.png",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "name": "tile_orm.png",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "name": "oak_basecolor.png",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "name": "oak_normal_gl.png",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "name": "oak_orm.png",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "name": "label_tea_basecolor.png",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "name": "label_tea_normal_gl.png",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "name": "label_tea_orm.png",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "name": "label_snack_basecolor.png",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "name": "label_snack_normal_gl.png",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "name": "label_snack_orm.png",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "name": "label_pantry_basecolor.png",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "name": "label_pantry_normal_gl.png",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "name": "label_pantry_orm.png",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "name": "label_soda_basecolor.png",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "name": "label_soda_normal_gl.png",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "name": "label_soda_orm.png",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "name": "label_back_basecolor.png",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "name": "label_back_normal_gl.png",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "name": "label_back_orm.png",
+      "width": 1024,
+      "height": 1024
+    }
+  ],
+  "accessors": 2896,
+  "buffer_views": 2926,
+  "maximum_normal_length_error": 6.718703624564171e-07,
+  "degenerate_triangles": 0,
+  "checks": [
+    "GLB header, chunk sizes and lengths",
+    "Buffer and accessor bounds, stride and alignment",
+    "All accessor values finite",
+    "Position, normal and UV counts match",
+    "Indices legal and triangle counts divisible by three",
+    "Normal vectors unit within 0.0001",
+    "No zero-area triangles within local geometry",
+    "Scene hierarchy acyclic, transform values finite",
+    "Materials and embedded texture references valid",
+    "Per-group and overall triangle caps",
+    "Umbrella basket rests on pavement; all three folded tips rest on its weighted base",
+    "All 14 group budgets and 17500 overall cap",
+    "30 embedded 1024x1024 maps and 45 materials",
+    "Five printed package label styles have complete PBR channels and UVs within 0..1",
+    "World group bounds computed through full translation hierarchy"
+  ],
+  "issues": [],
+  "limits": [
+    "Draw calls are a static primitive count before any runtime batching.",
+    "This structural check does not certify artistic appearance or engine-specific transparency."
+  ],
+  "world_bounds_gltf_y_up_m": {
+    "01_Shell": {
+      "min": [
+        -4.150000095367432,
+        -0.13999999999999999,
+        -6.053500000447035
+      ],
+      "max": [
+        4.204685001134872,
+        3.8404999993741513,
+        0.4745000004470348
+      ]
+    },
+    "02_Sliding_Doors": {
+      "min": [
+        -1.9325000047683716,
+        0.097,
+        -0.9750000011920928
+      ],
+      "max": [
+        0.4325000047683716,
+        2.6914999982118606,
+        0.15699999916553498
+      ]
+    },
+    "03_Glazing": {
+      "min": [
+        -3.779999997615814,
+        0.07450000000000001,
+        -0.04500000137090683
+      ],
+      "max": [
+        3.780000057220459,
+        2.7010000381469728,
+        0.13450000327825545
+      ]
+    },
+    "04_Neon_Sign": {
+      "min": [
+        -3.089999952316284,
+        2.798,
+        0.031000003278255472
+      ],
+      "max": [
+        3.009999952316284,
+        3.3279999713897706,
+        0.3209999993890524
+      ]
+    },
+    "05_Pavement": {
+      "min": [
+        -9.3100004196167,
+        -0.29000000000000004,
+        -0.024999990463256738
+      ],
+      "max": [
+        9.3100004196167,
+        0.10049999880790711,
+        10.624999790191652
+      ]
+    },
+    "06_Streetlight": {
+      "min": [
+        6.190000006556511,
+        0.02500000000000001,
+        2.060000006556511
+      ],
+      "max": [
+        7.324999994039535,
+        3.9109265651767062,
+        2.479999993443489
+      ]
+    },
+    "07 Ceiling Lights": {
+      "min": [
+        -2.989999997615814,
+        3.396,
+        -4.342999996840954
+      ],
+      "max": [
+        2.989999997615814,
+        3.4925000036358833,
+        -1.5370000031590463
+      ]
+    },
+    "08 Store Shelves": {
+      "min": [
+        -2.730000014305115,
+        0.09800000000000009,
+        -4.552500000342727
+      ],
+      "max": [
+        2.9300000143051146,
+        2.288000057220459,
+        -4.0432999999999995
+      ]
+    },
+    "09 Grocery": {
+      "min": [
+        -2.625624999523163,
+        0.32599999999999996,
+        -4.2564750032424925
+      ],
+      "max": [
+        2.8272690005898475,
+        2.0577305204943612,
+        -4.087522999346256
+      ]
+    },
+    "10 Chest Freezer": {
+      "min": [
+        -3.4860000133514406,
+        0.1005,
+        -1.4464999914169312
+      ],
+      "max": [
+        -1.9139999866485597,
+        1.008499999821186,
+        -0.6519999999525026
+      ]
+    },
+    "11 Checkout": {
+      "min": [
+        0.3730000162124636,
+        0.1025,
+        -1.5255000030994414
+      ],
+      "max": [
+        2.106999983787537,
+        1.3105000023841857,
+        -0.7944999969005584
+      ]
+    },
+    "12 Oden Warmer": {
+      "min": [
+        1.2949999957084655,
+        0.9885,
+        -1.3100000002682208
+      ],
+      "max": [
+        1.9610000042915343,
+        1.5685000121593475,
+        -0.8329999992400408
+      ]
+    },
+    "13 Cozy Details": {
+      "min": [
+        -3.8369999995529653,
+        0.029000000000000005,
+        -5.833499999910593
+      ],
+      "max": [
+        3.825000047683716,
+        3.3464999994933606,
+        0.74299999833107
+      ]
+    },
+    "14 Vending Machine": {
+      "min": [
+        4.335000014305114,
+        0.03,
+        0.30500000834465024
+      ],
+      "max": [
+        5.364999985694885,
+        1.9850000001490116,
+        1.141000000094995
+      ]
+    }
+  },
+  "umbrella_static_support": {
+    "pavement_top_y_m": 0.028999996066093436,
+    "basket_bottom_y_m": 0.029000000000000005,
+    "basket_top_y_m": 0.07400000178813934,
+    "basket_gap_m": 3.933906568553969e-09,
+    "umbrellas": [
+      {
+        "index": 1,
+        "bottom_y_m": 0.074,
+        "support_gap_m": -1.7881393449270533e-09
+      },
+      {
+        "index": 2,
+        "bottom_y_m": 0.074,
+        "support_gap_m": -1.7881393449270533e-09
+      },
+      {
+        "index": 3,
+        "bottom_y_m": 0.074,
+        "support_gap_m": -1.7881393449270533e-09
+      }
+    ]
+  },
+  "printed_label_uv_bounds": {
+    "label_pantry": [
+      [
+        0.0,
+        0.0
+      ],
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "label_back": [
+      [
+        0.0,
+        0.0
+      ],
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "label_snack": [
+      [
+        0.0,
+        0.0
+      ],
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "label_soda": [
+      [
+        0.0,
+        0.0
+      ],
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "label_tea": [
+      [
+        0.0,
+        0.0
+      ],
+      [
+        1.0,
+        1.0
+      ]
+    ]
+  },
+  "maps_expected": "5 seamless surface materials and 5 printed package label materials, each with BaseColor/Normal/ORM at 1024x1024",
+  "group_caps": {
+    "01": 1800,
+    "02": 800,
+    "03": 1200,
+    "04": 500,
+    "05": 700,
+    "06": 600,
+    "07": 640,
+    "08": 1950,
+    "09": 4000,
+    "10": 1300,
+    "11": 600,
+    "12": 1000,
+    "13": 6500,
+    "14": 2600
+  },
+  "animation": {
+    "embedded_glb_animations": 0,
+    "note": "GLB stores closed sliding doors; HTML viewer moves the independent leaf nodes and camera."
+  },
+  "navigation_notes": {
+    "glTF_axes": "Y up; storefront toward +Z",
+    "door_center_world_m": [
+      -0.75,
+      1.28,
+      0.025
+    ],
+    "interior_camera_world_m": [
+      -0.75,
+      1.62,
+      -1.65
+    ],
+    "note": "Navigation is a scripted entry/exit route, preset interior anchor points, and full 360-degree fixed-position look controls; item close-ups use an independent 3D canvas."
+  },
+  "interaction_qa": {
+    "status": "pass",
+    "checked_at": "2026-11-25",
+    "scope": "v2.1 umbrella regression on desktop and mobile-emulated Chrome; previous focused vending results are retained below and were not rerun.",
+    "implemented": [
+      "Vending-machine interactions stay in the main scene and use the existing machine model",
+      "Coin, product-selection, refund, pickup and restock actions are activated by raycasting model parts",
+      "Machine LED displays the current balance and interaction status",
+      "The machine view contains no vending-specific dialog, HTML control panel or floating hotspot",
+      "An orange restock control is part of the vending-machine model"
+    ],
+    "pending_browser_checks": [
+      "Repeat the purchase flow at a desktop-width viewport",
+      "Test touch gestures on a physical mobile device",
+      "Rerun the broad scene suite covering interior navigation and rendering controls"
+    ],
+    "browser_results": [
+      {
+        "name": "售货机近景保留在主场景，独立操作界面不存在",
+        "pass": true,
+        "detail": "售货机视角打开后没有 dialog；vending-panel 和 vend-hotspot DOM 均不存在。"
+      },
+      {
+        "name": "直接点击模型投币口",
+        "pass": true,
+        "detail": "余额从 ¥0 变为 ¥5，机身 LED 显示余额和请选择商品。"
+      },
+      {
+        "name": "直接点击 A1 模型按钮完成出货",
+        "pass": true,
+        "detail": "余额变为 ¥0，A1 库存变为 0，焙茶饮进入取货口；LED 显示请取货。"
+      },
+      {
+        "name": "直接点击模型取货翻板",
+        "pass": true,
+        "detail": "翻板动作完成，取货口清空，已取走记录包含焙茶饮。"
+      },
+      {
+        "name": "直接点击模型橙色补货按钮",
+        "pass": true,
+        "detail": "15 个货道库存恢复，LED 显示已补货 15/15。"
+      },
+      {
+        "name": "浏览器日志",
+        "pass": true,
+        "detail": "交互检查期间未观察到 console error 或 warning。"
+      }
+    ],
+    "known_issues": [
+      "Real-device touch gestures were not tested.",
+      "The previous broad 38-check browser suite describes the older vending interaction and is superseded for vending behavior by these focused results.",
+      "A single model coin slot inserts ¥5 per click; the model does not offer a separate ¥10 coin control."
+    ],
+    "previous_vending_scope": "Chrome over local HTTP, 319x686 CSS-pixel viewport. New vending-machine workflow tested by clicking the main scene canvas. This is a narrow viewport check, not a real-device touch test. The previous broad 38-check suite was not rerun for this change.",
+    "umbrella_qa": {
+      "status": "pass",
+      "checked_at": "2026-11-25",
+      "revision": "2.1-umbrella",
+      "scope": "Chrome headless over local HTTP: desktop 1440x1000 and mobile-emulated 390x844 CSS pixels, raycast-confirmed canvas pointer clicks, on-demand rendering with realtime postprocessing and shadow maps off to avoid software-renderer saturation. A separate 319x686 in-app browser realtime visual check confirmed take and open. Physical-device touch was not tested.",
+      "checks": [
+        "Basket base contacts pavement and each stored umbrella tip contacts basket base in exported GLB",
+        "All three umbrellas: take, open, fold and return through the scene canvas",
+        "Switch from an opened umbrella to another umbrella with automatic return",
+        "Repeat cycles across all three umbrellas and exact final home transforms",
+        "Visible contact gap below 3 mm for stored, taken, opened and folded poses",
+        "Eight canopy panels, eight main ribs, eight stretchers, continuous shaft and J handle",
+        "Finite mesh positions, normals and transforms; legal triangle indices"
+      ],
+      "viewports": [
+        {
+          "name": "desktop",
+          "width": 1440,
+          "height": 1000,
+          "status": "pass",
+          "verified_stages": 17,
+          "recorded_canvas_clicks": 13,
+          "repeat_cycles": 1,
+          "maximum_absolute_contact_gap_m": 0.0010000000000000009,
+          "browser_errors": []
+        },
+        {
+          "name": "mobile",
+          "width": 390,
+          "height": 844,
+          "status": "pass",
+          "verified_stages": 17,
+          "recorded_canvas_clicks": 13,
+          "repeat_cycles": 1,
+          "maximum_absolute_contact_gap_m": 0.0010000000000000009,
+          "browser_errors": []
+        }
+      ],
+      "screenshots": [
+        "qa/desktop/01-rest.png",
+        "qa/desktop/03-open-1.png",
+        "qa/desktop/04-open-rear.png",
+        "qa/mobile/03-open-1.png"
+      ]
+    }
+  }
+}

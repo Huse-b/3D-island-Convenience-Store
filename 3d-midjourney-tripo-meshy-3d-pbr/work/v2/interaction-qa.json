@@ -1,0 +1,100 @@
+{
+  "status": "pass",
+  "checked_at": "2026-11-25",
+  "scope": "v2.1 umbrella regression on desktop and mobile-emulated Chrome; previous focused vending results are retained below and were not rerun.",
+  "implemented": [
+    "Vending-machine interactions stay in the main scene and use the existing machine model",
+    "Coin, product-selection, refund, pickup and restock actions are activated by raycasting model parts",
+    "Machine LED displays the current balance and interaction status",
+    "The machine view contains no vending-specific dialog, HTML control panel or floating hotspot",
+    "An orange restock control is part of the vending-machine model"
+  ],
+  "pending_browser_checks": [
+    "Repeat the purchase flow at a desktop-width viewport",
+    "Test touch gestures on a physical mobile device",
+    "Rerun the broad scene suite covering interior navigation and rendering controls"
+  ],
+  "browser_results": [
+    {
+      "name": "售货机近景保留在主场景，独立操作界面不存在",
+      "pass": true,
+      "detail": "售货机视角打开后没有 dialog；vending-panel 和 vend-hotspot DOM 均不存在。"
+    },
+    {
+      "name": "直接点击模型投币口",
+      "pass": true,
+      "detail": "余额从 ¥0 变为 ¥5，机身 LED 显示余额和请选择商品。"
+    },
+    {
+      "name": "直接点击 A1 模型按钮完成出货",
+      "pass": true,
+      "detail": "余额变为 ¥0，A1 库存变为 0，焙茶饮进入取货口；LED 显示请取货。"
+    },
+    {
+      "name": "直接点击模型取货翻板",
+      "pass": true,
+      "detail": "翻板动作完成，取货口清空，已取走记录包含焙茶饮。"
+    },
+    {
+      "name": "直接点击模型橙色补货按钮",
+      "pass": true,
+      "detail": "15 个货道库存恢复，LED 显示已补货 15/15。"
+    },
+    {
+      "name": "浏览器日志",
+      "pass": true,
+      "detail": "交互检查期间未观察到 console error 或 warning。"
+    }
+  ],
+  "known_issues": [
+    "Real-device touch gestures were not tested.",
+    "The previous broad 38-check browser suite describes the older vending interaction and is superseded for vending behavior by these focused results.",
+    "A single model coin slot inserts ¥5 per click; the model does not offer a separate ¥10 coin control."
+  ],
+  "previous_vending_scope": "Chrome over local HTTP, 319x686 CSS-pixel viewport. New vending-machine workflow tested by clicking the main scene canvas. This is a narrow viewport check, not a real-device touch test. The previous broad 38-check suite was not rerun for this change.",
+  "umbrella_qa": {
+    "status": "pass",
+    "checked_at": "2026-11-25",
+    "revision": "2.1-umbrella",
+    "scope": "Chrome headless over local HTTP: desktop 1440x1000 and mobile-emulated 390x844 CSS pixels, raycast-confirmed canvas pointer clicks, on-demand rendering with realtime postprocessing and shadow maps off to avoid software-renderer saturation. A separate 319x686 in-app browser realtime visual check confirmed take and open. Physical-device touch was not tested.",
+    "checks": [
+      "Basket base contacts pavement and each stored umbrella tip contacts basket base in exported GLB",
+      "All three umbrellas: take, open, fold and return through the scene canvas",
+      "Switch from an opened umbrella to another umbrella with automatic return",
+      "Repeat cycles across all three umbrellas and exact final home transforms",
+      "Visible contact gap below 3 mm for stored, taken, opened and folded poses",
+      "Eight canopy panels, eight main ribs, eight stretchers, continuous shaft and J handle",
+      "Finite mesh positions, normals and transforms; legal triangle indices"
+    ],
+    "viewports": [
+      {
+        "name": "desktop",
+        "width": 1440,
+        "height": 1000,
+        "status": "pass",
+        "verified_stages": 17,
+        "recorded_canvas_clicks": 13,
+        "repeat_cycles": 1,
+        "maximum_absolute_contact_gap_m": 0.0010000000000000009,
+        "browser_errors": []
+      },
+      {
+        "name": "mobile",
+        "width": 390,
+        "height": 844,
+        "status": "pass",
+        "verified_stages": 17,
+        "recorded_canvas_clicks": 13,
+        "repeat_cycles": 1,
+        "maximum_absolute_contact_gap_m": 0.0010000000000000009,
+        "browser_errors": []
+      }
+    ],
+    "screenshots": [
+      "qa/desktop/01-rest.png",
+      "qa/desktop/03-open-1.png",
+      "qa/desktop/04-open-rear.png",
+      "qa/mobile/03-open-1.png"
+    ]
+  }
+}
